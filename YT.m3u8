@@ -3,6 +3,10 @@
 #EXTINF:-1 group-title="YT",BIG BROTHER
 https://www.youtube.com/results?search_query=big+brother&sp=EgJAAQ%253D%253D
 
+#EXTINF:-1 group-title="YT",A FAZENDA
+https://www.youtube.com/results?search_query=a+fazenda+com+imagens&sp=CAMSAkAB
+
+
 #EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4" tvg-logo="https://yt3.ggpht.com/avZl9rOQpeQFrznAQ0N0q9djwICM8fdzB5ZHmZER7XWkbp8JPWg9J0tIjz2psGZa-1Z0VUf-jw=s176-c-k-c0x00ffffff-no-rj" group-title="YT",Canal 4 (Montevideo)
 https://www.youtube.com/@canal4uy/live
 #EXTINF:-1 tvg-id="[CXB10].CANAL.10.uy" tvg-name="Canal 10 Uruguay" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_np0rr7qb_zGRxwTYJXxFGXeVAoGKrlPj8s4SUyJwsRLA=s176-c-k-c0x00ffffff-no-rj" group-title="YT",Canal 10 Uruguay
