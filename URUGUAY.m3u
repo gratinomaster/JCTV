@@ -1,6 +1,15 @@
-#EXTM3U url-tvg="https://iptv-epg.org/files/epg-uy.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-uy.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz"
-#EXTINF:-1 tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png" group-title="URUGUAY - TV Aberta",Canal Más
-#EXTVLCOPT:http-referrer=https://canalmasuruguay.com/
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz"
+# URUGUAY — revisitado em 29/11/2026. Ordem conforme o line-up virtual da TDT uruguaia (ISDB-Tb): 4.1, 5.1, 6.1, 10.1, 12.1. Canais sem número virtual na TDT ficam no fim da lista.
+# EPG: somente epgshare01 UY1 (HTTPS; aberto no navegador Chrome e baixado com gzip íntegro: 8297 programas com início em 20261129). O feed iptv-epg.org/files/epg-uy.xml.gz foi removido: os 10728 programas de hoje dele são todos "No Data".
+# IDs reais (existem no XML e têm programação em 29/11/2026): [TVCIUD].Tv.Ciudad.uy (30 programas) e [CXB10].CANAL.10.uy (15 programas, com "Gran Hermano: Uruguay" às 01:30 UTC). Canal Más, Canal ALMA e TV Universal Uruguay não possuem ID real neste XMLTV; o tvg-id ficou vazio de propósito, sem invenção.
+# Testes com ffmpeg em 29/11/2026: todos os links abaixo decodificam (288-600 frames em 12 s). "Canal 8 Salto" (VERA 2s6nr) foi descartado: decodifica, mas exibe apenas "La señal no está disponible en este momento". Canal 5 e os demais grandes canais exigem login/geo ou não expõem HLS público.
+# Identidade conferida antes de aceitar os nomes: OCR dos primeiros frames e títulos dos sites oficiais — "TV CIUDAD" no canto do frame; "anteltv" + "¿Quién querés que abandone la casa?" no feed de Gran Hermano; "UNIVERSAL" com versos bíblicos (canal local universal.org.uy, NÃO é a Universal TV da NBC, por isso não recebeu o tvg-id Universal.HD.uy); Canal Más com "CANAL URUGUAY" no logo e programação religiosa; Canal ALMA com o título oficial "Canal ALMA". Nenhum stream rotulado como Telefe transmitindo America foi encontrado.
+# Aviso: o link da TV Ciudad é emitido pela API oficial Antel/VERA e expira após algumas horas. Para gerar um novo, abrir https://tv.vera.com.uy/play/2s6r2 (public_id 2s6r2). Os demais links são fixos.
+#EXTINF:-1 tvg-id="[TVCIUD].Tv.Ciudad.uy" tvg-name="TV Ciudad" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/TVCiudad_logo_2020_%28cropped%29.png" group-title="URUGUAY - TV Aberta",TV Ciudad (TDT 6.1)
+https://vxlive.cdn.antel.net.uy/auth_V__TV_Ciudad,vxttoken=cGF0aFVSST0lMkZhdXRoX1ZfX1RWX0NpdWRhZCUyRnZ4Zm10JTNEaGxzJTJGJTJBJmV4cGlyeT0xNzk1OTQ1MDE2JnJhbmRvbT1LS0NKcUdoajRDJmMtaXA9NDguMjAwLjEwNi4xMTYmaWRfcmVmZXJlbmNpYT0maWRfZGlzcG9zaXRpdm89MCZpZF9mcm9udGVuZD0xMTk2JnB1YmxpY19pZD0yczZyMiw2Yjk1Nzk5ZjQzOGVjMGFkYTVjZmQ4OWZhN2M1MDZmZTBhYzhhYzFjMTVlZDdmNWE5YzUwM2U3ZWY5OGZkOWZi/vxfmt=hls/playlist.m3u8
+#EXTINF:-1 tvg-id="[CXB10].CANAL.10.uy" tvg-name="Canal 10 Uruguay" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_np0rr7qb_zGRxwTYJXxFGXeVAoGKrlPj8s4SUyJwsRLA=s176-c-k-c0x00ffffff-no-rj" group-title="URUGUAY - TV Aberta",Canal 10 Uruguay (TDT 10.1) - Gran Hermano 24h
+https://183.giatvcdn.com/ssh101/ssh101/minitv/chunks.m3u8
+#EXTINF:-1 tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
 https://canalmasuruguay.com/hls/master-abr.m3u8
 #EXTINF:-1 tvg-name="Canal ALMA" tvg-logo="https://canalalma.tv/gallery/favicons/favicon-192x192.png" group-title="URUGUAY - TV Aberta",Canal ALMA
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
