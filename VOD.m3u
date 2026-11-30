@@ -1,36 +1,46 @@
 #EXTM3U
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 29 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261129090118e096t0316.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Jornal 2 de 29 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261129220732e328t3961.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Telejornal de 30 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261130205118e334t0543.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Sociedade Civil de 30 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261130150724e174t9157.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 30 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261130105718e217t0314.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Trio d´Ataque Episódio 32 - de 29 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16168/p16168_1_20261129000000e032t9330.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",24 Horas de 29 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261129000000e327t1300.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Trio d´Ataque de 29 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16168/p16168_2_20261129000000e032t5490.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Telejornal de 29 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261129094654et0917.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Jornal 2 de 29 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261129220732e328t3961.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Eurodeputados de 29 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16197/p16197_1_20261129161005e041t1077d_lo.mp4,/h264/512x384/p16197/p16197_1_20261129161005e041t1077d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 29 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261129090118e096t0316.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",24 Horas de 29 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261129000000e327t1300.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Telejornal de 28 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261128205118e332t0580.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 28 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261128090118e095t0497.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Jornal 2 de 28 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261128220736e327t0930.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 28 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261128090118e095t0497.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",24 Horas de 28 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261128000000e326t1168.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 27 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261127105118e216t0453.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",A Prova dos Factos Episódio 35 - de 27 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16129/p16129_1_20261127213118e035t0273.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Sociedade Civil de 27 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261127161004e173t7832d_lo.mp4,/h264/512x384/p16075/p16075_1_20261127161004e173t7832d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Janela Global de 27 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16221/p16221_1_20261127224149e036t8409.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Telejornal de 27 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261127205118e331t0295.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 26 nov 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261126105718e215t0570.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Sociedade Civil de 27 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261127161004e173t7832d_lo.mp4,/h264/512x384/p16075/p16075_1_20261127161004e173t7832d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 27 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261127105118e216t0453.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Janela Global de 27 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16221/p16221_1_20261127224149e036t8409.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",A Prova dos Factos Episódio 35 - de 27 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16129/p16129_1_20261127213118e035t0273.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Sociedade Civil de 26 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261126161004e172t0107d_lo.mp4,/h264/512x384/p16075/p16075_1_20261126161004e172t0107d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 26 nov 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261126105718e215t0570.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Grande Entrevista Episódio 37 - de 25 nov 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16214/p16214_20261125214314et1770.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Tudo é Economia Episódio 40 - de 23 nov 2026
