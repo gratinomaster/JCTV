@@ -13,9 +13,12 @@ import datetime
 import gzip
 import re
 import sys
+import urllib.request
 import xml.sax.saxutils as sax
 
 M3U = "NEWSWORLDNOVOS.m3u"
+M3U_URL = ("https://github.com/gratinomaster/JCTV/raw/refs/heads/main/"
+           "NEWSWORLDNOVOS.m3u")
 OUTPUT = "EPGFULL.xml.gz"
 DAYS = 4  # hoje + amanha + 2 dias
 SLOT_MINUTES = 60
@@ -31,28 +34,37 @@ def escape_attr(value):
 
 
 def parse_m3u():
+    try:
+        req = urllib.request.Request(M3U_URL, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = r.read().decode("utf-8", errors="replace")
+        print("M3U baixada de:", M3U_URL)
+    except Exception as e:
+        print(f"AVISO: falha ao baixar {M3U_URL} ({e}); usando {M3U}",
+              file=sys.stderr)
+        with open(M3U, encoding="utf-8", errors="replace") as f:
+            data = f.read()
     channels = []
-    with open(M3U, encoding="utf-8") as f:
-        for line in f:
-            s = line.strip()
-            if not s.startswith("#EXTINF"):
-                continue
-            tid = re.search(r'tvg-id="([^"]+)"', s)
-            if not tid or not tid.group(1).strip():
-                continue
-            tid = tid.group(1).strip()
-            name = re.search(r'tvg-name="([^"]*)"', s)
-            logo = re.search(r'tvg-logo="([^"]*)"', s)
-            label = s.split(",")[-1].strip()
-            fallback_name, fallback_desc = FALLBACK.get(tid, (label, "Live"))
-            channels.append({
-                "id": tid,
-                "name": (name.group(1).strip() if name and name.group(1).strip()
-                         else fallback_name or label),
-                "label": label or fallback_name,
-                "logo": logo.group(1).strip() if logo else "",
-                "desc": fallback_desc,
-            })
+    for line in data.splitlines():
+        s = line.strip()
+        if not s.startswith("#EXTINF"):
+            continue
+        tid = re.search(r'tvg-id="([^"]+)"', s)
+        if not tid or not tid.group(1).strip():
+            continue
+        tid = tid.group(1).strip()
+        name = re.search(r'tvg-name="([^"]*)"', s)
+        logo = re.search(r'tvg-logo="([^"]*)"', s)
+        label = s.split(",")[-1].strip()
+        fallback_name, fallback_desc = FALLBACK.get(tid, (label, "Live"))
+        channels.append({
+            "id": tid,
+            "name": (name.group(1).strip() if name and name.group(1).strip()
+                     else fallback_name or label),
+            "label": label or fallback_name,
+            "logo": logo.group(1).strip() if logo else "",
+            "desc": fallback_desc,
+        })
     if not channels:
         print("ERRO: nenhum tvg-id encontrado em", M3U, file=sys.stderr)
         sys.exit(1)
