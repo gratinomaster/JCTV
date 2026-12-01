@@ -19,44 +19,28 @@ jobs:
     timeout-minutes: 360
 
     steps:
-      # 1. Baixar o repositório
       - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: true
 
-      # 2. Instalar Python e dependências
-      - name: Preparar ambiente
+      - name: Preparar Python
         run: |
-          sudo apt-get update
-          sudo apt-get install -y python3 python3-pip
-          
           python3 --version
-          pip3 --version
 
-      # 3. Verificar se OPEN.py existe
       - name: Verificar OPEN.py
         run: |
           if [ ! -f "OPEN.py" ]; then
-            echo "::error::Arquivo OPEN.py não encontrado na raiz do repositório."
+            echo "::error::OPEN.py não encontrado na raiz do repositório."
             exit 1
           fi
 
-      # 4. Instalar dependências, se houver
-      - name: Instalar dependências Python
-        run: |
-          if [ -f "requirements.txt" ]; then
-            pip3 install -r requirements.txt
-          fi
-
-      # 5. Executar OPEN.py
       - name: Executar OPEN.py
         run: |
           python3 -u OPEN.py
 
-      # 6. Fazer commit e push
-      - name: Commit e push automático
+      - name: Commit e push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -64,7 +48,7 @@ jobs:
           git add -A
 
           if git diff --cached --quiet; then
-            echo "Nenhuma alteração para salvar."
+            echo "Nenhuma alteração encontrada."
           else
             git commit -m "Atualização automática via OPEN.py"
             git push origin HEAD:${GITHUB_REF_NAME}
