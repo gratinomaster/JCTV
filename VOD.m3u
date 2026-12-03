@@ -2420,3 +2420,33 @@ https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDEN40/mp4/6/9/00000000
 #EXTINF:-1 group-title="VOD",El estrés puede con Paca y Tola
 https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCYTRTV/mp4/3/6/0000000124963.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=92113
 
+
+#EXTINF:-1 group-title="RTP",Jornal da Tarde de 03 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261203135718e337t0424.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal de 02 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261202205118e336t0300.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 03 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261203105118e220t0461.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 11 de 03 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261203112726e331t4304.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 16 de 03 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16169/p16169_1_20261203163135e334t1793.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 15 de 03 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16161/p16161_1_20261203160734e336t2668.mp4,.urlset/master.m3u8
