@@ -1,55 +1,78 @@
-
-name: Executar OPEN.py
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '0 * * * *'
-
+name: Atualizar JP via OPEN
 permissions:
   contents: write
-
 concurrency:
-  group: executar-open
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
   cancel-in-progress: false
-
 jobs:
   executar-open:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
-
+    timeout-minutes: 120
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          persist-credentials: true
-
-      - name: Preparar Python
-        run: |
-          python3 --version
-
-      - name: Verificar OPEN.py
-        run: |
-          if [ ! -f "OPEN.py" ]; then
-            echo "::error::OPEN.py não encontrado na raiz do repositório."
-            exit 1
-          fi
-
-      - name: Executar OPEN.py
-        run: |
-          python3 -u OPEN.py
-
-      - name: Commit e push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add -A
-
-          if git diff --cached --quiet; then
-            echo "Nenhuma alteração encontrada."
-          else
-            git commit -m "Atualização automática via OPEN.py"
-            git push origin HEAD:${GITHUB_REF_NAME}
-          fi
+    - name: Checkout
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Verificar OPEN.py
+      shell: bash
+      run: |
+        set -euo pipefail
+        if [ ! -f "OPEN.py" ]; then
+          echo "::error::OPEN.py não encontrado na raiz do repositório."
+          exit 1
+        fi
+    - name: Executar OPEN.py
+      shell: bash
+      run: |
+        set -uo pipefail
+        set +e
+        python3 -u OPEN.py 2>&1 | tee "${RUNNER_TEMP}/open-output.log"
+        statuses=("${PIPESTATUS[@]}")
+        set -e
+        if [ "${statuses[0]}" -ne 0 ]; then
+          echo "::error::OPEN.py terminou com código ${statuses[0]}."
+          exit "${statuses[0]}"
+        fi
+        if [ "${statuses[1]}" -ne 0 ]; then
+          echo "::error::Falha ao gravar a saída do OPEN.py."
+          exit "${statuses[1]}"
+        fi
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          JP.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: JP.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+  schedule:
+  - cron: 0 * * * *

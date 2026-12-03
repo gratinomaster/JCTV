@@ -1,71 +1,81 @@
-name: Baixando GLOBO
-
-on:
-  schedule:
-    - cron: '0 */2 * * *'  # Executa a cada 3 horas
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
-
+name: Atualizar Globo lista1
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout Repositório
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Configurar Git
-        run: |
-          git config --global user.email "action@github.com"
-          git config --global user.name "GitHub Action"
-
-      - name: Deletar Log
-        run: |
-          rm -f log.txt
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-
-      - name: Instalar dependências
-        run: |
-          python -m pip install --upgrade pip
-          pip install streamlink selenium requests beautifulsoup4 lxml python-dateutil yt-dlp pytz gdown playwright
-
-      - name: Verificar versão do Python
-        run: python --version
-
-      - name: Rodar script GLOBO.py
-        run: python GLOBO.py
-
-      - name: Instalar OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Criar prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          corrija o lista1.m3u para que use url-tvg https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml corrigindo tvg-ids
-          EOF
-
-      - name: Rodar OpenCode
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-
-      - name: Commit e Push
-        run: |
-          git add -A
-          git pull origin main --rebase || echo "Sem atualizações remotas"
-          git commit -m "Atualizar lista baixada" || echo "Nenhuma mudança"
-          git push origin main
+    - name: Checkout Repositório
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Configurar Git
+      run: |
+        git config --global user.email "action@github.com"
+        git config --global user.name "GitHub Action"
+    - name: Verificar versão do Python
+      run: python --version
+    - name: Rodar script GLOBO.py
+      run: |
+        set -euo pipefail
+        if [[ ! -f GLOBO.py ]]; then
+          echo "::error::GLOBO.py não existe no checkout; restaure o script antes de executar este workflow." >&2
+          exit 1
+        fi
+        python GLOBO.py
+    - name: Criar prompt
+      run: |
+        cat << 'EOF' > "$RUNNER_TEMP/globo-prompt.txt"
+        corrija o lista1.m3u para que use url-tvg https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml corrigindo tvg-ids
+        EOF
+    - name: Rodar OpenCode
+      run: |
+        set -euo pipefail
+        echo "Executando OpenCode..."
+        python3 .github/scripts/run_opencode.py -m "opencode/deepseek-v4.1-flash-free" "$(cat "$RUNNER_TEMP/globo-prompt.txt")"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          lista1.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: lista1.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  schedule:
+  - cron: 0 */2 * * *
+  pull_request:
+    branches:
+    - main
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false

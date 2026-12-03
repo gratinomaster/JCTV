@@ -1,54 +1,68 @@
-name: Baixando GLOBO
-
-on:
-  schedule:
-    - cron: '*/45 * * * *'  # Schedule to run every 30 minutes
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
-
+name: Atualizar Globo lista2
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
     - name: Checkout Repositório
       uses: actions/checkout@v4
-
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'false'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
     - name: Configurar Git
       run: |
+        set -euo pipefail
         git config --global user.email "action@github.com"
         git config --global user.name "GitHub Action"
-
-    - name: Deletar Log
-      run: |
-        rm -rf ./log.txt
-
-    - name: Instalando dependências
-      run: |
-        # Install required Python dependencies
-        python3 -m pip install --upgrade pip
-        python3 -m pip install selenium-wire streamlink selenium requests beautifulsoup4 lxml python-dateutil yt-dlp youtube-dl pytz gdown requests streamlink beautifulsoup4 selenium yt_dlp playwright
-
     - name: Verificar versão do Python
-      run: |
-        python3 --version
-
-    - name: Rodar script GLOBO.py
-      run: |
-        python3 GLOBO2.py
-
-    - name: Adicionar Mudanças ao Controle de Versão
-      run: |
-        git add -A
-        git status
-
-    - name: Garantir alterações mais recentes do repositório remoto
-      run: |
-        git pull origin main || echo "Erro ao fazer pull, pode ser que já tenha as últimas alterações."
-
-    - name: Commit e Push
-      run: |
-        git commit -m "Atualizar lista baixada" || echo "Nenhuma mudança para commitar."
-        git push origin main || echo "Erro ao fazer push. Pode ser necessário revisar conflitos."
+      run: python --version
+    - name: Verificar script GLOBO2.py
+      run: test -r GLOBO2.py
+    - name: Rodar script GLOBO2.py
+      run: python GLOBO2.py
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          lista2.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: lista2.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  schedule:
+  - cron: '*/45 * * * *'
+  pull_request:
+    branches:
+    - main
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false

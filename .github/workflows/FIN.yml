@@ -1,64 +1,67 @@
-name: FIN
-
-on:
-  schedule:
-    - cron: '0 */3 * * *' # Executa a cada 6 horas
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
-
+name: Encontrar streams
 permissions:
   contents: write
-
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout Repositório
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Configurar Git
-        run: |
-          git config --global user.email "action@github.com"
-          git config --global user.name "GitHub Action"
-
-      - name: Garantir alterações mais recentes do repositório remoto
-        run: |
-          git pull origin main || true
-
-      - name: Deletar Log
-        run: |
-          rm -f log.txt
-
-      - name: Instalando dependências
-        run: |
-          python3 -m pip install --upgrade pip
-          pip3 install --no-cache-dir crawl4ai selenium-wire streamlink selenium requests beautifulsoup4 lxml python-dateutil yt-dlp youtube-dl pytz gdown playwright
-
-      - name: Instalar navegadores do Playwright
-        run: |
-          playwright install --with-deps chromium
-
-      - name: Verificar versão do Python
-        run: |
-          python3 --version
-
-      - name: Rodar script stream_finder.py
-        run: |
-          python3 stream_finder.py
-
-      - name: Adicionar Mudanças ao Controle de Versão
-        run: |
-          git add -A
-
-      - name: Commit
-        run: |
-          git commit -m "Atualizar lista baixada" || echo "Nenhuma mudança para commitar."
-
-      - name: Push
-        run: |
-          git push origin main
+    - name: Checkout Repositório
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'false'
+        crawl: 'true'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Configurar Git
+      run: |
+        git config --global user.email "action@github.com"
+        git config --global user.name "GitHub Action"
+    - name: Verificar versão do Python
+      run: |
+        python3 --version
+    - name: Rodar script stream_finder.py
+      run: |
+        python3 stream_finder.py
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          lista3.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: lista3.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  schedule:
+  - cron: 0 */3 * * *
+  pull_request:
+    branches:
+    - main
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false

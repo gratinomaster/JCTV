@@ -1,81 +1,66 @@
-name: VOD
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 */8 * * *"
-
+name: Atualizar VOD
 concurrency:
-  group: newsworld-playlist
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
   cancel-in-progress: false
-
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
+    timeout-minutes: 120
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Create prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          acesse https://www.rtve.es/
-          entre em cada um dos links
-          use crawl4ai
-          salve em VOD.m3u e salve só ele 
-          use group-title="VOD" e coloque tvg-logo tambem
-          não salve nenhum .py
-          EOF
-
-      - name: Run OpenCode
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-
-      - name: Check generated files
-        run: |
-          echo "Arquivos no diretório:"
-          ls -la
-
-          if [ -f lista5.m3u ]; then
-            echo "Playlist criada:"
-            cat lista5.m3u
-          else
-            echo "lista5.m3u não foi criado"
-          fi
-
-      - name: Commit and Push safely
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-          git add . || true
-          git commit -m "Atualização automática da playlist" || echo "Nada para commit"
-
-          # tenta sincronizar e enviar sem sobrescrever ninguém
-          for i in {1..10}; do
-            echo "Tentativa $i de push..."
-
-            git fetch origin
-
-            git rebase origin/$(git rev-parse --abbrev-ref HEAD) || {
-              echo "Conflito no rebase, abortando e tentando novamente..."
-              git rebase --abort
-              sleep 5
-              continue
-            }
-
-            git push origin HEAD && break
-
-            echo "Push falhou, tentando novamente em 5s..."
-            sleep 5
-          done
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'true'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Create prompt
+      shell: bash
+      run: "set -euo pipefail\ncat << 'EOF' > \"$RUNNER_TEMP/vod-prompt.txt\"\nacesse https://www.rtve.es/\nentre em cada\
+        \ um dos links\nuse crawl4ai\nsalve em VOD.m3u e salve só ele \nuse group-title=\"VOD\" e coloque tvg-logo tambem\n\
+        não salve nenhum .py\nEOF\n"
+    - name: Run OpenCode
+      shell: bash
+      run: |
+        set -euo pipefail
+        test -s "$RUNNER_TEMP/vod-prompt.txt"
+        echo "Executando OpenCode..."
+        python3 .github/scripts/run_opencode.py --model opencode/deepseek-v4.1-flash-free "$(cat "$RUNNER_TEMP/vod-prompt.txt")"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          VOD.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: VOD.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+  schedule:
+  - cron: 0 */8 * * *
+permissions:
+  contents: write

@@ -1,66 +1,85 @@
-name: ya
-
-on:
-  workflow_dispatch:
-    inputs:
-      prompt:
-        description: "O que você quer gerar"
-        required: true
-        type: string
-      filename:
-        description: "Nome do arquivo de saída (ex: lista.m3u)"
-        required: true
-        type: string
-
+name: Gerar arquivo com OpenCode
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
-
-      - name: Verify installation
-        run: |
-          export PATH="$HOME/.opencode/bin:$PATH"
-          which opencode
-          opencode --version
-
-      - name: Run OpenCode and save output
-        env:
-          PROMPT: ${{ github.event.inputs.prompt }}
-          OUTPUT: ${{ github.event.inputs.filename }}
-        run: |
-          export PATH="$HOME/.opencode/bin:$PATH"
-
-          opencode run "use Crawl4ai, yt-dlp, aria2, caso necessário e ${PROMPT}" > "${OUTPUT}"
-
-          echo "Arquivo gerado:"
-          ls -lh "${OUTPUT}"
-
-      - name: Commit generated file safely
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-          git add "${{ github.event.inputs.filename }}"
-
-          git commit -m "Adiciona arquivo gerado" || echo "Nada para commit"
-
-          for i in 1 2 3; do
-            git pull --rebase origin "${{ github.ref_name }}" && break || sleep 2
-          done
-
-          for i in 1 2 3; do
-            git push origin HEAD:"${{ github.ref_name }}" && break || sleep 2
-          done
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'true'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Gerar o arquivo solicitado (sem misturar logs)
+      env:
+        PROMPT: ${{ inputs.prompt }}
+        OUTPUT: ${{ inputs.filename }}
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import os
+        from pathlib import Path
+        import subprocess
+        import sys
+        sys.path.insert(0, '.github/scripts')
+        from ci_guard import safe_path
+        output = safe_path(os.environ['OUTPUT'])
+        prompt = os.environ['PROMPT'].strip()
+        if not prompt:
+            raise SystemExit('Prompt vazio')
+        Path(output).parent.mkdir(parents=True, exist_ok=True)
+        request = (f'Use Crawl4AI, yt-dlp ou aria2 somente se necessário. {prompt}\n'
+                   f'Crie de fato o arquivo {output!r} com o resultado, usando a ferramenta de escrita. '
+                   'Não salve os logs da CLI nem marcadores Markdown no arquivo. '
+                   'Se o resultado for M3U, gere #EXTM3U e entradas completas com links reais. '
+                   'Se for XMLTV, escreva XML/gzip real, não uma descrição textual.')
+        subprocess.run([sys.executable, '.github/scripts/run_opencode.py', request], check=True)
+        PY
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          ${{ inputs.filename }}
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: ${{ inputs.filename }}
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: O que você quer gerar
+        required: true
+        type: string
+      filename:
+        description: 'Nome do arquivo de saída (ex: lista.m3u)'
+        required: true
+        type: string
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+permissions:
+  contents: write

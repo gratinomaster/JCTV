@@ -1,34 +1,62 @@
-name: ya
-
-on:
-  workflow_dispatch:
-
+name: Atualizar INVEST
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
+    env:
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: INVEST.txt
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Run OpenCode
-        run: |
-          opencode run "LEIA https://timesbrasil.com.br/ https://www.cnnbrasil.com.br/money/ https://valor.globo.com/ https://investnews.com.br/ https://www.bloomberglinea.com.br/ e crie um arquivo INVEST.txt com um resumo consolidado das principais notícias de todos os sites."
-          opencode run "Eu tenho R%100,00 diga o que comprar para receber dividendos mês que vem, quero apenas as boas"
-
-      - name: Commit INVEST.txt
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-          git add INVEST.txt
-          git commit -m "Atualiza resumo de investimentos" || echo "Nada para commit"
-          git push
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        ref: ${{ github.ref_name }}
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Run OpenCode
+      shell: bash
+      run: |
+        set -euo pipefail
+        command -v opencode
+        opencode --version
+        python3 .github/scripts/run_opencode.py --model "$OPENCODE_MODEL" "LEIA https://timesbrasil.com.br/ https://www.cnnbrasil.com.br/money/ https://valor.globo.com/ https://investnews.com.br/ https://www.bloomberglinea.com.br/ e crie um arquivo INVEST.txt com um resumo consolidado das principais notícias de todos os sites."
+        python3 .github/scripts/run_opencode.py --model "$OPENCODE_MODEL" "Eu tenho R%100,00 diga o que comprar para receber dividendos mês que vem, quero apenas as boas"
+        test -s INVEST.txt
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          INVEST.txt
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+permissions:
+  contents: write

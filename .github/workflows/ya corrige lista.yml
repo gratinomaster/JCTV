@@ -1,55 +1,74 @@
-name: YA CORRIGE LISTA
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 */8 * * *"
-
+name: Corrigir lista5
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
+    timeout-minutes: 120
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Create prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          corrija o lista5.m3u 
-          para que todos os canais tenham epg valido, atualizado, teste para ver se o epg funciona, pode ser que seja necessario varios epgs para que todos os canais tenham guia, caso haja sinais de afiliadas, procure o epg para cada afiliada, insira a url do epg no arquivo .m3u,veja se tem a programação do dia de hoje e amanhã, e depois de amanhã, remova canais que não passarem no teste do anti-virus, adcione tvg-logo onde não exista, tem que estar em .jpg, não deixe links de canais sem o # na linha de cima, os que tiverem tvg-logo que não sejam .jpg devem ser trocados para .jpg, teste se funcionam, não gosto de imgur.com
-          EOF
-
-      - name: Run OpenCode
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-
-      - name: Check generated files
-        run: |
-          echo "Arquivos no diretório:"
-          ls -la
-
-          if [ -f lista5.m3u ]; then
-            echo "Playlist criada:"
-            cat lista5.m3u
-          else
-            echo "lista5.m3u não foi criado"
-          fi
-
-      - name: Commit files
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-          git add . || true
-          git commit -m "Atualização automática da playlist" || echo "Nada para commit"
-          git push origin HEAD || echo "Falha ao dar push"
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Verify OpenCode
+      shell: bash
+      run: |
+        set -euo pipefail
+        command -v opencode
+        opencode --version
+    - name: Create prompt
+      shell: bash
+      run: |
+        set -euo pipefail
+        cat > "$RUNNER_TEMP/ya-corrige-lista/prompt.txt" <<'EOF'
+        corrija o lista5.m3u
+        para que todos os canais tenham epg valido, atualizado, teste para ver se o epg funciona, pode ser que seja necessario varios epgs para que todos os canais tenham guia, caso haja sinais de afiliadas, procure o epg para cada afiliada, insira a url do epg no arquivo .m3u,veja se tem a programação do dia de hoje e amanhã, e depois de amanhã, remova canais que não passarem no teste do anti-virus, adcione tvg-logo onde não exista, tem que estar em .jpg, não deixe links de canais sem o # na linha de cima, os que tiverem tvg-logo que não sejam .jpg devem ser trocados para .jpg, teste se funcionam, não gosto de imgur.com
+        EOF
+    - name: Run OpenCode
+      shell: bash
+      run: |
+        set -euo pipefail
+        echo "Executando OpenCode..."
+        python3 .github/scripts/run_opencode.py --model opencode/deepseek-v4.1-flash-free "$(cat "$RUNNER_TEMP/ya-corrige-lista/prompt.txt")"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          lista5.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: lista5.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+  schedule:
+  - cron: 0 */8 * * *
+permissions:
+  contents: write

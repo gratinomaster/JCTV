@@ -2,17 +2,13 @@
 import os
 import subprocess
 import shutil
+import sys
 
 # ================================
 # 1. Instalar OpenCode V2
 # ================================
-print("Instalando OpenCode V2...", flush=True)
-
-subprocess.run(
-    "curl -fsSL https://opencode.ai/v2/install | bash",
-    shell=True,
-    check=True
-)
+if not shutil.which("opencode"):
+    subprocess.run(["npm", "install", "--global", "@opencode/cli@2.4.4"], check=True)
 
 # ================================
 # 2. Definir executável
@@ -76,8 +72,8 @@ print("\nResposta do OpenCode:\n", flush=True)
 # ================================
 subprocess.run(
     [
-        opencode,
-        "run",
+        sys.executable,
+        ".github/scripts/run_opencode.py",
         "-m",
         "opencode/deepseek-v4.1-flash-free",
         pergunta

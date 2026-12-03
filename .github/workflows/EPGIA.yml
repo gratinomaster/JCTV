@@ -1,81 +1,88 @@
-name: EPGFULL
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 */8 * * *"
-
+name: Gerar EPG com IA
 concurrency:
-  group: newsworld-playlist
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
   cancel-in-progress: false
-
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
+    timeout-minutes: 120
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        ref: ${{ github.ref_name }}
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Preserve current EPG output
+      shell: bash
+      run: |
+        set -euo pipefail
+        if [[ -f EPGFULL.xml.gz ]]; then
+          cp --preserve=mode,timestamps EPGFULL.xml.gz "$RUNNER_TEMP/EPGFULL.xml.gz.before"
+        fi
+    - name: Create prompt
+      shell: bash
+      run: |
+        set -euo pipefail
+        cat << 'EOF' > "$RUNNER_TEMP/epgia-prompt.txt"
+        acesse https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u
+        crie EPGFULL.xml.gz sem os canais que não estão no arquivo .m3u, para que o guia não fique maior do que preciso
+        caso este arquivo já exista .xml.gz já exista, sobescreva
+        teste para ver se o novo epg está funcionando e tem as informações dos programas de hoje e amanhã
+        o add-on do kodi do slyguy consegue misturar epgs e funciona muito bem no kodi
+        o epg tem que funcionar no tivimate
 
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/v2/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Create prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          acesse https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u
-          crie EPGFULL.xml.gz sem os canais que não estão no arquivo .m3u, para que o guia não fique maior do que preciso
-          caso este arquivo já exista .xml.gz já exista, sobescreva
-          teste para ver se o novo epg está funcionando e tem as informações dos programas de hoje e amanhã
-          o add-on do kodi do slyguy consegue misturar epgs e funciona muito bem no kodi
-          o epg tem que funcionar no tivimate
-          EOF
-
-      - name: Run OpenCode
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-
-      - name: Check generated files
-        run: |
-          echo "Arquivos no diretório:"
-          ls -la
-
-          if [ -f lista5.m3u ]; then
-            echo "Playlist criada:"
-            cat lista5.m3u
-          else
-            echo "lista5.m3u não foi criado"
-          fi
-
-      - name: Commit and Push safely
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-          git add . || true
-          git commit -m "Atualização automática da playlist" || echo "Nada para commit"
-
-          # tenta sincronizar e enviar sem sobrescrever ninguém
-          for i in {1..10}; do
-            echo "Tentativa $i de push..."
-
-            git fetch origin
-
-            git rebase origin/$(git rev-parse --abbrev-ref HEAD) || {
-              echo "Conflito no rebase, abortando e tentando novamente..."
-              git rebase --abort
-              sleep 5
-              continue
-            }
-
-            git push origin HEAD && break
-
-            echo "Push falhou, tentando novamente em 5s..."
-            sleep 5
-          done
+        Regras obrigatórias para esta execução:
+        - A finalidade é somente regenerar o EPGFULL.xml.gz a partir da NEWSWORLDNOVOS.m3u; não transforme isto em uma atualização genérica do repositório.
+        - Não altere, remova, renomeie ou crie nenhum outro arquivo. Em particular, preserve YT.m3u8, todas as playlists e todas as fontes EPG existentes.
+        - Não edite workflows, scripts, configurações ou arquivos de playlist. Não faça commit nem push.
+        - O EPGFULL.xml.gz final deve ser um gzip não vazio contendo XMLTV válido, com pelo menos um channel e um programme e programação para hoje e amanhã.
+        EOF
+    - name: Run OpenCode
+      shell: bash
+      run: |
+        set -euo pipefail
+        echo "Executando OpenCode..."
+        prompt="$(cat "$RUNNER_TEMP/epgia-prompt.txt")"
+        timeout --signal=TERM --kill-after=30s 30m \
+          python3 .github/scripts/run_opencode.py --model opencode/deepseek-v4.1-flash-free "$prompt"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          EPGFULL.xml.gz
+        if-no-files-found: warn
+        retention-days: 7
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: EPGFULL.xml.gz
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+  schedule:
+  - cron: 0 */8 * * *
+permissions:
+  contents: write

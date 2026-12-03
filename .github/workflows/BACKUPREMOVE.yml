@@ -1,94 +1,56 @@
-
-name: NEWSWORLD
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 */8 * * *"
-
+name: Limpar backups do repositório
 concurrency:
-  group: newsworld-playlist
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
   cancel-in-progress: false
-
 jobs:
   opencode:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          persist-credentials: true
-
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/install | bash
-          echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
-
-      - name: Create prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          remova os arquivos de backup que estão no meu pc
-          EOF
-
-      - name: Run OpenCode
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-
-      - name: Check generated files
-        run: |
-          echo "Arquivos no diretório:"
-          ls -la
-
-          if [ -f lista5.m3u ]; then
-            echo "Playlist criada:"
-            ls -lh lista5.m3u
-          else
-            echo "ERRO: lista5.m3u não foi criado"
-            exit 1
-          fi
-
-      - name: Commit and Push
-        run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
-
-          git add lista5.m3u
-
-          if git diff --cached --quiet; then
-            echo "Nenhuma alteração para commit"
-            exit 0
-          fi
-
-          git commit -m "Atualização automática da playlist"
-
-          BRANCH="${GITHUB_REF_NAME}"
-
-          for i in {1..10}; do
-            echo "Tentativa $i de push..."
-
-            git fetch origin "$BRANCH"
-
-            git rebase "origin/$BRANCH" || {
-              git rebase --abort
-              echo "Falha no rebase"
-              exit 1
-            }
-
-            if git push origin HEAD:"$BRANCH"; then
-              echo "Push realizado com sucesso!"
-              exit 0
-            fi
-
-            sleep 5
-          done
-
-          echo "ERRO: Não foi possível enviar alterações"
-          exit 1
+    - name: Checkout repo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'false'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Limpar somente backups versionados do checkout
+      run: python3 .github/scripts/ci_guard.py cleanup
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/jctv-diagnostics/
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: ''
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+      CI_BACKUP_ONLY: 'true'
+'on':
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+  schedule:
+  - cron: 0 */8 * * *
+permissions:
+  contents: write

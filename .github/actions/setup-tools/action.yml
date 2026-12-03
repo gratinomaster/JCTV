@@ -1,0 +1,44 @@
+name: Ferramentas JCTV
+description: Setup compartilhado para os workflows JCTV
+inputs:
+  opencode:
+    description: Instalar OpenCode CLI
+    default: 'true'
+  crawl:
+    description: Instalar Crawl4AI e Chromium Playwright
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Dependências de mídia e Python
+      shell: bash
+      run: |
+        set -euo pipefail
+        if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || ! command -v aria2c >/dev/null; then
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg aria2
+        fi
+        python -m pip install --disable-pip-version-check requests selenium yt-dlp
+        command -v ffmpeg
+        command -v ffprobe
+    - name: OpenCode não interativo
+      if: inputs.opencode == 'true'
+      shell: bash
+      run: |
+        set -euo pipefail
+        npm install --global @opencode/cli@2.4.4
+        command -v opencode
+        opencode --version
+    - name: Crawl4AI e Playwright
+      if: inputs.crawl == 'true'
+      shell: bash
+      run: |
+        set -euo pipefail
+        python -m pip install --disable-pip-version-check crawl4ai
+        python -m playwright install --with-deps chromium

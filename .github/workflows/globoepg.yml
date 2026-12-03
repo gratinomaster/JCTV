@@ -1,47 +1,65 @@
-name: Executar GLOBOEPG
-
-on:
-  schedule:
-    - cron: '0 13 * * *' # 10h da manhã no horário de Brasília
-  workflow_dispatch:
-
+name: Atualizar Globo EPG
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
 permissions:
   contents: write
-
 jobs:
   rodar-script:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 120
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Instalar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: |
-          python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          fi
-
-      - name: Executar script
-        run: |
-          python GLOBOEPG.py
-
-      - name: Configurar Git
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-
-      - name: Commit de alterações
-        run: |
-          git add -A
-          git commit -m "Atualização automática do GLOBOEPG" || echo "Nenhuma alteração"
-
-      - name: Enviar para o repositório
-        run: |
-          git push
+    - name: Baixar repositório
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'false'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Configurar Git
+      shell: bash
+      run: |
+        set -euo pipefail
+        git config user.name "github-actions"
+        git config user.email "github-actions@github.com"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          GLOBOEPG.xml
+          GLOBOEPG.xml.gz
+          tvg-ids.txt
+        if-no-files-found: warn
+        retention-days: 7
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: |-
+        GLOBOEPG.xml
+        GLOBOEPG.xml.gz
+        tvg-ids.txt
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  schedule:
+  - cron: 0 13 * * *
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false

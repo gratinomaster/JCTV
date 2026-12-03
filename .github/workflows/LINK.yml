@@ -1,78 +1,93 @@
-name: LINK
-
-on:
-  schedule:
-    - cron: '*/35 * * * *'
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
-
+name: Atualizar lista5 via LINK
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout do Repositório
-        uses: actions/checkout@v4
+    - name: Checkout do Repositório
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Preparar ferramentas
+      uses: ./.github/actions/setup-tools
+      with:
+        opencode: 'true'
+        crawl: 'false'
+    - name: Registrar escopo e arquivos protegidos
+      run: python3 .github/scripts/ci_guard.py snapshot
+    - name: Configurar Git
+      run: |
+        git config --global user.email "action@github.com"
+        git config --global user.name "GitHub Action"
+    - name: Verificar versão do Python
+      run: |
+        python3 --version
+    - name: Verificar navegador do Selenium
+      run: |
+        python3 - <<'PY'
+        from selenium import webdriver
+        from selenium.webdriver.chrome.options import Options
 
-      - name: Configurar Git
-        run: |
-          git config --global user.email "action@github.com"
-          git config --global user.name "GitHub Action"
-
-      - name: Deletar log antigo
-        run: |
-          rm -f log.txt
-
-      - name: Instalar dependências Python
-        run: |
-          python3 -m pip install --upgrade pip
-          pip install selenium crawl4ai playwright requests beautifulsoup4 lxml python-dateutil pytz gdown streamlink yt-dlp
-
-      
-      - name: Rodar script Python
-        run: |
-          python3 LINK.py
-          
-          
-      - name: Install OpenCode
-        run: |
-          curl -fsSL https://opencode.ai/install | bash
-          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
-
-      - name: Create prompt
-        run: |
-          cat << 'EOF' > prompt.txt
-          acesse lista5.m3u
-          teste todos os canais dessa lista e exclua canais que não estejam funcionando
-          sobescreva o lista5.m3u
-          EOF      
-      
-      - name: Run OpenCode
-        run: |
-          echo "Executando OpenCode..."
-          opencode run "$(cat prompt.txt)"
-          
-          
-      - name: Instalar browsers do Playwright
-        run: |
-          playwright install chromium
-
-      - name: Verificar versão do Python
-        run: |
-          python3 --version
-
-      - name: Adicionar mudanças ao Git
-        run: |
-          git add -A
-          git status
-
-      - name: Garantir alterações mais recentes do repositório remoto
-        run: |
-          git pull origin main || echo "Erro ao fazer pull, pode ser que já tenha as últimas alterações."
-
-      - name: Commit e Push automático
-        run: |
-          git commit -m "Atualizar lista baixada" || echo "Nenhuma mudança para commitar."
-          git push origin main || echo "Erro ao fazer push. Pode ser necessário revisar conflitos."
+        options = Options()
+        options.add_argument("--headless=new")
+        options.add_argument("--disable-gpu")
+        options.add_argument("--no-sandbox")
+        options.add_argument("--window-size=1280,720")
+        driver = webdriver.Chrome(options=options)
+        driver.quit()
+        print("Selenium Manager/navegador Chrome OK")
+        PY
+    - name: Rodar script Python
+      run: |
+        python3 LINK.py
+    - name: Create prompt
+      run: |
+        cat > "${RUNNER_TEMP}/link-prompt.txt" <<'EOF'
+        acesse lista5.m3u
+        teste todos os canais dessa lista e exclua canais que não estejam funcionando
+        sobescreva o lista5.m3u
+        EOF
+    - name: Run OpenCode
+      run: |
+        echo "Executando OpenCode..."
+        python3 .github/scripts/run_opencode.py -m "opencode/deepseek-v4.1-flash-free" "$(cat "${RUNNER_TEMP}/link-prompt.txt")"
+    - name: Validar saídas, escopo, YT e EPG
+      run: python3 .github/scripts/ci_guard.py validate
+    - name: Publicar somente saídas validadas
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python3 .github/scripts/publish_outputs.py
+    - name: Salvar diagnóstico e saídas do teste
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/jctv-diagnostics/
+          lista5.m3u
+        if-no-files-found: warn
+        retention-days: 7
+    timeout-minutes: 120
+    env:
+      CI: 'true'
+      CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      CI_TARGETS: lista5.m3u
+      OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+'on':
+  schedule:
+  - cron: '*/35 * * * *'
+  pull_request:
+    branches:
+    - main
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar a tarefa completa sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
