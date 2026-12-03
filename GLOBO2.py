@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -42,6 +43,7 @@ ARQUIVO_SAIDA = Path("lista2.m3u")
 # mantenha o runner preso indefinidamente.
 PAGE_LOAD_TIMEOUT = 30
 BODY_WAIT_TIMEOUT = 10
+LIVE_LINK_WAIT_TIMEOUT = 5
 PLAYER_WAIT_TIMEOUT = 10
 PLAY_WAIT_TIMEOUT = 3
 STREAM_WAIT_TIMEOUT = 30
@@ -63,6 +65,9 @@ def criar_driver() -> webdriver.Chrome:
     options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--disable-gpu")
     options.add_argument("--window-size=1920,1080")
+    # O G1 mantém recursos de publicidade/telemetria pendentes; DOMContentLoaded
+    # é suficiente para localizar cards e deixa a captura de Network continuar.
+    options.set_capability("pageLoadStrategy", "eager")
     options.add_argument("--autoplay-policy=no-user-gesture-required")
     options.add_argument("--disable-blink-features=AutomationControlled")
     options.add_argument(
@@ -108,24 +113,114 @@ def _abrir_pagina(driver: Any, url: str) -> bool:
     except TimeoutException as exc:
         _parar_carregamento(driver)
         print(f"  Aviso: timeout ao abrir {url}: {exc}")
+        # G1 mantém requisições de anúncios/telemetria abertas por mais tempo
+        # que o DOM. Se o documento já tem body, ainda é seguro inspecioná-lo;
+        # retornar False aqui descartava páginas úteis após um timeout parcial.
+        try:
+            if driver.find_elements(By.TAG_NAME, "body"):
+                return True
+        except WebDriverException:
+            pass
     except WebDriverException as exc:
         print(f"  Aviso: não foi possível abrir {url}: {exc}")
     return False
 
 
 def _eh_link_ao_vivo(href: str | None) -> bool:
-    """Valida o formato de link G1 ao vivo sem transformar página em stream."""
+    """Valida uma página editorial G1 ao vivo, não um link genérico de menu."""
     if not href:
         return False
     try:
         parsed = urlsplit(href)
     except ValueError:
         return False
-    return "/ao-vivo/" in parsed.path and parsed.path.endswith(".ghtml")
+    host = (parsed.hostname or "").lower().rstrip(".")
+    path = unquote(parsed.path).lower().rstrip("/")
+    return (
+        parsed.scheme in {"http", "https"}
+        and host == "g1.globo.com"
+        and "/ao-vivo/" in path
+        and path.endswith(".ghtml")
+    )
+
+
+def _links_ao_vivo_no_dom(driver: Any) -> list[str]:
+    """Lê âncoras atuais do feed G1, inclusive o atributo ``data-mrf-link``.
+
+    O feed observado em dezembro de 2026 ainda publica cards como
+    ``a.feed-post-link[data-mrf-layout-anchor]``, mas não renderiza mais
+    ``span.bstn-aovivo-label``. A busca é deliberadamente limitada a âncoras
+    e a páginas G1 .ghtml; não transforma JSON, texto ou URL de player em
+    página editorial.
+    """
+    links: list[str] = []
+    try:
+        anchors = driver.find_elements(
+            By.CSS_SELECTOR,
+            "a[href*='/ao-vivo/'], a[data-mrf-link*='/ao-vivo/']",
+        )
+    except WebDriverException:
+        return links
+
+    for anchor in anchors:
+        for atributo in ("href", "data-mrf-link"):
+            try:
+                href = anchor.get_attribute(atributo)
+            except WebDriverException:
+                href = None
+            if _eh_link_ao_vivo(href):
+                links.append(href)
+                break
+    return sorted(set(links))
+
+
+def _avaliar_pagina_ao_vivo(driver: Any) -> tuple[bool | None, str]:
+    """Distingue cobertura textual/encerrada de uma página com player.
+
+    ``None`` significa que o player ainda pode aparecer durante o wait;
+    ``False`` é uma rejeição definitiva. A evidência final continua sendo um
+    manifesto HLS observado em Network, nunca o HTML ou um ``href``.
+    """
+    try:
+        body_text = driver.find_element(By.TAG_NAME, "body").text.lower()
+        source = driver.page_source.lower()
+    except WebDriverException:
+        return None, "DOM ainda indisponível"
+
+    if "encerrada" in body_text or "transmissão encerrada" in body_text:
+        return False, "cobertura textual/encerrada"
+
+    if re.search(
+        r'"cobertura"\s*:\s*\{\s*"islive"\s*:\s*false',
+        source,
+        re.IGNORECASE,
+    ):
+        return False, "cobertura marcada isLive=false"
+
+    # Não usar div[class*=video]: no feed atual há wrappers de vídeo ocultos
+    # também em coberturas sem transmissão. Estes marcadores exigem um player
+    # oficial/custom element, iframe de player ou controle dedicado.
+    seletores_player = (
+        "video",
+        "bs-player",
+        "[data-testid*='player' i]",
+        "[data-component*='player' i]",
+        "[id*='player' i]",
+        "[class*='player' i]",
+        "iframe[src*='player' i]",
+    )
+    for seletor in seletores_player:
+        try:
+            if driver.find_elements(By.CSS_SELECTOR, seletor):
+                return True, f"marcador de player: {seletor}"
+        except WebDriverException:
+            continue
+
+    return None, "aguardando player oficial"
 
 
 def buscar_links_ao_vivo(driver: Any, url: str) -> list[str]:
-    """Encontra links /ao-vivo/*.ghtml na página de um estado G1."""
+    """Encontra âncoras G1 /ao-vivo/*.ghtml na página de um estado."""
     links: list[str] = []
     if not _abrir_pagina(driver, url):
         return links
@@ -138,19 +233,16 @@ def buscar_links_ao_vivo(driver: Any, url: str) -> list[str]:
         print(f"  Aviso: corpo não carregou em {url}: {exc}")
         return links
 
-    spans = driver.find_elements(By.CLASS_NAME, "bstn-aovivo-label")
-    for span in spans:
-        try:
-            # Sobe na árvore DOM para encontrar o link pai, como no fluxo
-            # original do G1.
-            anchor = span.find_element(By.XPATH, "./ancestor::a[@href]")
-            href = anchor.get_attribute("href")
-            if _eh_link_ao_vivo(href):
-                links.append(href)
-        except Exception:
-            # Alguns labels não estão dentro de um link navegável.
-            pass
+    # O feed é preenchido depois do body. Aguarde somente alguns segundos e
+    # siga vazio quando o estado não publica cobertura ao vivo no momento.
+    try:
+        WebDriverWait(driver, LIVE_LINK_WAIT_TIMEOUT).until(
+            lambda current: _links_ao_vivo_no_dom(current)
+        )
+    except TimeoutException:
+        pass
 
+    links.extend(_links_ao_vivo_no_dom(driver))
     return sorted(set(links))
 
 
@@ -419,12 +511,16 @@ def main() -> int:
 
             try:
                 WebDriverWait(driver, PLAYER_WAIT_TIMEOUT).until(
-                    EC.presence_of_element_located(
-                        (By.CSS_SELECTOR, "div[id*='video'], div[class*='video']")
-                    )
+                    lambda current: _avaliar_pagina_ao_vivo(current)[0] is not None
                 )
-            except Exception as exc:
-                print(f"  Aviso: player não localizado em {link}: {exc}")
+            except TimeoutException:
+                estado, motivo = _avaliar_pagina_ao_vivo(driver)
+                print(f"  Aviso: página sem player ao vivo em {link}: {motivo}")
+                continue
+
+            estado, motivo = _avaliar_pagina_ao_vivo(driver)
+            if estado is not True:
+                print(f"  Aviso: candidato rejeitado em {link}: {motivo}")
                 continue
 
             clicar_play(driver)
