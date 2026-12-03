@@ -3,7 +3,9 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import TimeoutException, WebDriverException
 import concurrent.futures
+import json
 import time
 from pathlib import Path
 import os
@@ -17,6 +19,9 @@ options.add_argument("--no-sandbox")
 options.add_argument("--disable-gpu")
 options.add_argument("--window-size=1280,720")
 options.add_argument("--disable-infobars")
+# window.performance não enxerga de forma confiável requisições iniciadas em
+# iframes. Os eventos Network do Chrome cobrem a navegação e os frames do player.
+options.set_capability("goog:loggingPrefs", {"performance": "ALL"})
 
 # URLs dos vídeos Globoplay
 globoplay_urls = [
@@ -64,46 +69,143 @@ globoplay_urls = [
 ]
 
 
+def _network_messages(driver):
+    """Retorna mensagens Network do Chrome, sem depender do contexto do frame."""
+    try:
+        entries = driver.get_log("performance")
+    except WebDriverException as exc:
+        print(f"[GLOBO] Não foi possível ler logs Network: {exc}")
+        return []
+
+    messages = []
+    for entry in entries:
+        try:
+            message = json.loads(entry["message"])["message"]
+        except (KeyError, TypeError, ValueError):
+            continue
+        if message.get("method", "").startswith("Network."):
+            messages.append(message)
+    return messages
+
+
+def _network_url(message):
+    params = message.get("params", {})
+    request = params.get("request", {})
+    response = params.get("response", {})
+    return request.get("url", "") or response.get("url", "")
+
+
+def _is_http_hls(url):
+    """Aceita apenas HLS real: HTTP(S) cujo path termina em .m3u8."""
+    if not url:
+        return False
+    parts = urlsplit(url)
+    return parts.scheme in {"http", "https"} and parts.path.lower().endswith(".m3u8")
+
+
+def _click_official_play(driver):
+    """Clica somente em controles reconhecíveis do player oficial."""
+    selectors = (
+        "button.poster__play-wrapper",
+        "button.media-control-button.play",
+        "button[aria-label*='play' i]",
+        "button[data-testid*='play' i]",
+        "[role='button'][aria-label*='play' i]",
+    )
+    for selector in selectors:
+        try:
+            for element in driver.find_elements(By.CSS_SELECTOR, selector):
+                if element.is_displayed() and element.is_enabled():
+                    driver.execute_script("arguments[0].click();", element)
+                    return selector
+        except WebDriverException:
+            continue
+    return "none"
+
+
+def _diagnostic_markers(driver):
+    try:
+        body_text = driver.find_element(By.TAG_NAME, "body").text.lower()
+    except WebDriverException:
+        return []
+
+    marker_terms = (
+        "assine",
+        "assinatura",
+        "entrar",
+        "login",
+        "não encontrado",
+        "indisponível",
+        "bad gateway",
+    )
+    return [term for term in marker_terms if term in body_text]
+
+
 def extract_globoplay_data(url):
     driver = None
     try:
         driver = webdriver.Chrome(options=options)
         driver.set_page_load_timeout(40)
         driver.set_script_timeout(20)
-        driver.get(url)
 
-        wait = WebDriverWait(driver, 20)
-
-        # tenta clicar no botão play se existir
         try:
-            play_button = wait.until(
-                EC.element_to_be_clickable((By.CSS_SELECTOR, "button.poster__play-wrapper"))
+            driver.get(url)
+        except TimeoutException:
+            print(f"[GLOBO] Timeout de navegação: {url}")
+            try:
+                driver.execute_script("window.stop();")
+            except WebDriverException:
+                pass
+
+        try:
+            WebDriverWait(driver, 20).until(
+                EC.presence_of_element_located((By.TAG_NAME, "body"))
             )
-            play_button.click()
-        except:
+        except TimeoutException:
             pass
 
-        # aguarda o player carregar
+        clicked_selector = _click_official_play(driver)
+        # Dá tempo para o player oficial iniciar e para o evento Network chegar
+        # ao buffer do Chrome; não tenta acessar login, DRM ou conteúdo protegido.
         time.sleep(10)
 
         title = driver.title
-
-        # captura requisições da página
-        log_entries = driver.execute_script(
-            "return window.performance.getEntriesByType('resource');"
-        )
-
+        messages = _network_messages(driver)
         m3u8_url = None
         thumbnail_url = None
+        document_statuses = []
 
-        for entry in log_entries:
-            name = entry.get("name", "")
+        for message in messages:
+            method = message.get("method", "")
+            candidate = _network_url(message)
+            if method in {"Network.requestWillBeSent", "Network.responseReceived"}:
+                if _is_http_hls(candidate) and not m3u8_url:
+                    m3u8_url = candidate
 
-            if urlsplit(name).path.lower().endswith(".m3u8") and not m3u8_url:
-                m3u8_url = name
+                if candidate and urlsplit(candidate).scheme in {"http", "https"}:
+                    path = urlsplit(candidate).path.lower()
+                    if path.endswith((".jpg", ".jpeg", ".png")) and not thumbnail_url:
+                        thumbnail_url = candidate
 
-            if ".jpg" in name and not thumbnail_url:
-                thumbnail_url = name
+            if method == "Network.responseReceived":
+                params = message.get("params", {})
+                if params.get("type") == "Document":
+                    response = params.get("response", {})
+                    status = response.get("status")
+                    if status is not None:
+                        document_statuses.append(status)
+
+        if not m3u8_url:
+            try:
+                frame_count = len(driver.find_elements(By.TAG_NAME, "iframe"))
+            except WebDriverException:
+                frame_count = -1
+            print(
+                f"[GLOBO] Sem HLS: {url} | title={title!r} | "
+                f"docs={document_statuses} | iframes={frame_count} | "
+                f"network_events={len(messages)} | play={clicked_selector} | "
+                f"markers={_diagnostic_markers(driver)}"
+            )
 
         return title, m3u8_url, thumbnail_url
 
@@ -192,6 +294,7 @@ def generate_m3u():
         raise SystemExit("Nenhum stream Globo disponível sem login; lista1.m3u anterior preservada.")
     os.replace(temp_name, destination)
     print(f"Playlist salva com {count} streams.")
+
 
 # Executa
 if __name__ == "__main__":
