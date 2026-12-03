@@ -1,24 +1,22 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
-# UMA — realities em andamento. Sem reprises de temporadas antigas.
-# Informações do bbb.txt (panorama de 31/10/2026) conferidas em 30/11/2026:
-# 🇺🇾 Gran Hermano Uruguay — NO AR. Estreia 20/09/2026, final prevista dez/2026; Canal 10 (TDT 10.1), Eduardo "Colo" Gianarelli, 21 participantes, casa em Buenos Aires. Galas dom-qui 21h15; debate sex 21h15. 24h na Antel TV, DirecTV 106 e DGO (inclusive plano gratuito). Prêmio: casa pré-fabricada + automóvel.
-#    O link incluído é o feed 24h "Gran Hermano Uruguay - Espiando la casa" da Antel TV, verificado em 30/11/2026: h264 1280x720 50 fps + AAC, 30s decodificados sem erro e OCR do frame com "ENVIA VOTO / ¿Quién querés que abandone la casa?". O caminho antigo ssh101/ssh101/minitv/chunks.m3u8 passou a devolver 404; o URL ativo é o master playlist abaixo.
-#    Este feed 24h NÃO é a programação da TDT 10.1. O ID real [CXB10].CANAL.10.uy do EPG UY1 é a grade do Canal 10 (que exibe GH em horários específicos), então não foi usado para não desalinhar o EPG. Não existe ID real para o feed 24h; tvg-id fica vazio de propósito, sem invenção.
-# 🇮🇹 Grande Fratello VIP 9 — NO AR; final prevista 11/12/2026. Canale 5 (TDT 5) / Mediaset Infinity, Ilary Blasi, Cesara Buonamici e Selvaggia Lucarelli, 18 participantes, Lumina Studios (Roma), prêmio € 100 mil. Feed 24h é pago (Infinity); por isso entra a emissora aberta que exibe a temporada atual, sem reprise. EPG real Canale.5.it, com 31 programas em 30/11.
-# 🇨🇱 Gran Hermano Chile 3 — PRÓXIMA ESTREIA (fim de novembro/início de dezembro/2026) na Chilevisión (TDT 11.1), com José Miguel Viñuela. Não entrou: a emissora ainda não exibe o reality e o link público estável encontrado é HTTP; a playlist fica só com realities no ar e streams HTTPS.
-# 🇦🇺 Big Brother 17 — NO AR (Network 10, Mel Tracina, 14 participantes, Brisbane, prêmio A$ 100 mil). Sem HLS livre; a API do 10 Play devolve 403, então não incluído.
-# 🇬🇧 Big Brother 23 — ENCERRADO em 05/11/2026 (ITV2/ITVX). Excluído para não exibir reprise.
-# 🇲🇽 La Granja VIP 2 — NO AR no Azteca Uno/Disney+; feed 24h exclusivo do Disney+ (conta) e sem HLS livre. O sinal HTTPS do Azteca Uno encontrado é a versão +1h e estava em tela de "REGRESAMOS" (loop), então não entrou.
-# 🇵🇹 Big Brother All Stars — NO AR até 31/12/2026 na TVI/TVI Reality; o HLS oficial (video-auth7.iol.pt) devolve 403 fora da origem e não é estável. Não incluído.
-# 🇮🇳 Bigg Boss — NO AR em 6 edições (Colors, Star Vijay, Star Maa, Colors Kannada, Asianet, Star Jalsha); feed no JioHotstar exige conta. Não incluído.
-# 🇵🇭 Pinoy Big Brother Collab 3.0 — NO AR na GMA/iWant; o All-Access virou iWant PBB Extra e exige conta/geo. Não incluído.
-# Próximas estreias sem link enquanto não estiverem no ar: Espanha GH VIP 9 (nov/2026, Telecinco/Infinity), Finlândia BB Suomi (27/12/2026, MTV3/Katsomo), Albânia BB VIP 6 (2026-27), Argentina GH 14 (2027), Paraguai GH Paraguay (2027).
-# Ordem: line-up virtual da TDT em ordem crescente — 5 (Canale 5) e o feed 24h do GH Uruguay (associado ao 10.1, mas sem numeração TDT própria).
-# EPG HTTPS testado em Chromium headless e por download gzip íntegro em 30/11/2026: epgshare01 IT1 tem programação de hoje. O ID real Canale.5.it tem 31 programas em 30/11, incluindo "Grande Fratello Vip".
-# Testes com ffmpeg em 30/11/2026: a Canale 5 decodifica 1920x1080 e o OCR mostra "GRANDE FRATELLO VIP - FINALE STASERA IN PRIMA SERATA"; o feed 24h do GH decodifica 1280x720 50 fps + AAC e o OCR mostra o telão de votação do Gran Hermano. Nenhum link aponta para executável/HTML: são playlists HLS e segmentos de vídeo.
-# Logos raster atuais (PNG, sem .svg, sem i.imgur.com), com HTTP 200, formato de imagem e OCR conferidos: logo atual da Canale 5 e logo do Gran Hermano Uruguay.
-# Sem #EXTINF sem link; nenhum tvg-id inventado; todos os streams e todos os EPGs são HTTPS.
-#EXTINF:-1 tvg-id="Canale.5.it" tvg-chno="5" tvg-name="Canale 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/canale5-it.png" group-title="REALITY",Canale 5 (TDT 5) - Grande Fratello VIP 9
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f1/Gran_Hermano_Uruguay.png" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz"
+# UMA — canais relacionados a Big Brother / Gran Hermano.
+# Reprodução dos três sinais confirmada com FFmpeg em 03/12/2026.
+# A fonte italiana de EPG existente foi preservada; PT1 foi acrescentada para TVI e TVI Reality.
+# Os IDs TVI.HD.pt e TVI.Reality.HD.pt existem no XMLTV PT1, com programação em 03/12/2026.
+# TVI e TVI Reality são sinais de emissoras: a grade inclui outros programas e pode incluir reprises.
+# Não são apresentados como câmeras ininterruptas da casa. O feed do Gran Hermano Uruguay é 24h.
+# O feed 24h do Uruguay não usa o EPG da programação regular do Canal 10; tvg-id vazio é intencional.
+# Os manifestos públicos da TVI são atualizados na origem para renovar os links assinados; não foram copiados tokens para esta lista.
+# Canale 5 foi retirada após falhas repetidas na reprodução; a fonte italiana de EPG não foi removida.
+# Fontes: https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/programa/big-brother/5eb3f47e0cf2a58834209072
+# Gran Hermano Uruguay: https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html
+# Fonte dos manifestos portugueses: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u
+
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI - Big Brother (Portugal)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+
+#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality - Big Brother (Portugal)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://raw.githubusercontent.com/gratinomaster/JCTV/main/assets/gran-hermano-uruguay.jpg" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
 https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8

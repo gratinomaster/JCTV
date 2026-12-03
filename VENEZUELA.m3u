@@ -1,36 +1,18 @@
 #EXTM3U url-tvg="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz" x-tvg-url="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz"
-#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/Venezolana_de_Television_%282018%29.png/revision/latest?cb=20211116165346" group-title="VENEZUELA",VTV
-http://181.78.8.199:8000/play/a0jl/index.m3u8
 
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/TeleSUR.png/500px-TeleSUR.png" group-title="VENEZUELA",Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVes.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TVes_logo.PNG/500px-TVes_logo.PNG" group-title="VENEZUELA",TVes
-http://181.78.8.199:8000/play/a0ft/index.m3u8
 
-#EXTINF:-1 tvg-id="LaTeleTuya.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tele_Tuya_Logo_%282026%29.png/500px-Tele_Tuya_Logo_%282026%29.png" group-title="VENEZUELA",La Tele Tuya
-http://181.78.8.199:8000/play/a0fs/index.m3u8
 
-#EXTINF:-1 tvg-id="MeridianoTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Meridiano_Televisi%C3%B3n.png/500px-Meridiano_Televisi%C3%B3n.png" group-title="VENEZUELA",Meridiano TV
-http://181.78.8.199:8000/play/a0fr/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalI.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Canal_i_logo_2026.png/500px-Canal_i_logo_2026.png" group-title="VENEZUELA",Canal I
-http://181.78.8.199:8000/play/a0jk/index.m3u8
 
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Showven.png/250px-Showven.png" group-title="VENEZUELA",ShowVen TV
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
-#EXTINF:-1 tvg-id="ConCienciaTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/ConcienciaTV_logo_letras.png/330px-ConcienciaTV_logo_letras.png" group-title="VENEZUELA",ConCiencia TV
-http://181.78.8.199:8000/play/a0fq/index.m3u8
 
-#EXTINF:-1 tvg-id="Colombeia.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Logo_Colombeia.png/330px-Logo_Colombeia.png" group-title="VENEZUELA",Colombeia
-http://181.78.8.199:8000/play/a0fn/index.m3u8
 
-#EXTINF:-1 tvg-id="ANTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ANTV_Logo_2023.webp/500px-ANTV_Logo_2023.webp.png" group-title="VENEZUELA",ANTV Asamblea Nacional
-http://181.78.8.199:8000/play/a0fo/index.m3u8
 
-#EXTINF:-1 tvg-id="TVFANB.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/TVFANB_Logo_2021.png/500px-TVFANB_Logo_2021.png" group-title="VENEZUELA",TV FANB
-http://181.78.8.199:8000/play/a0fp/index.m3u8
 
 #EXTINF:-1 tvg-id="Globovision.ve" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA",Globovision
 http://181.78.8.199:8000/play/a09k/index.m3u8
@@ -44,8 +26,6 @@ https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 #EXTINF:-1 tvg-id="VepacoTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo-Vepaco-TV.png" group-title="VENEZUELA",Vepaco TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 
-#EXTINF:-1 tvg-id="VenevisionInternacional.ve" tvg-logo="https://w2-venevision-com.s3.amazonaws.com/public/media/seo/logo-venevision_600x600.png" group-title="VENEZUELA",Venevision Internacional
-https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 
 #EXTINF:-1 tvg-id="LatinaTV.ve" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="VENEZUELA",Latina TV
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
