@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from urllib.parse import urlsplit
 
 ROOT = Path.cwd().resolve()
 STATE = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "jctv-diagnostics" / "inputs.json"
@@ -81,6 +82,12 @@ def validate_m3u(path):
         elif pending:
             if not re.match(r"^(https?|rtmp|rtsp)://", line):
                 raise ValueError(f"{path}:{num}: link de transmissão inválido")
+            parsed = urlsplit(line)
+            if parsed.path.lower().endswith((".html", ".htm", ".ghtml")) or (
+                parsed.hostname == "globoplay.globo.com" and not
+                parsed.path.lower().endswith((".m3u8", ".mpd", ".mp4", ".ts", ".m4a", ".mp3"))
+            ):
+                raise ValueError(f"{path}:{num}: página HTML/player não é link de transmissão: {line}")
             pending = False
             count += 1
         else:

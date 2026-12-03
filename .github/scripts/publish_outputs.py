@@ -28,6 +28,9 @@ def main():
     if os.environ.get("CI_DRY_RUN") == "true":
         print("TESTE OPERACIONAL: tarefa e saídas validadas; commit/push de conteúdo desativados.")
         return
+    if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
+        print("Pull request: saídas validadas, sem publicar na ref temporária do PR.")
+        return
     if not validation["changed_outputs"]:
         print("Nenhuma alteração nas saídas autorizadas para publicar.")
         return

@@ -27,6 +27,8 @@ jobs:
         set -euo pipefail
         git config user.name "github-actions"
         git config user.email "github-actions@github.com"
+    - name: Gerar programação Globo a partir de XMLTV real
+      run: python3 -u GLOBOEPG.py
     - name: Validar saídas, escopo, YT e EPG
       run: python3 .github/scripts/ci_guard.py validate
     - name: Publicar somente saídas validadas

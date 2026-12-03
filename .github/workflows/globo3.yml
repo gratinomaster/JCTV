@@ -20,6 +20,17 @@ jobs:
       with:
         opencode: 'true'
         crawl: 'false'
+    - name: Definir saídas reais e verificar entrada para correção EPG
+      id: playlist
+      run: |
+        set -euo pipefail
+        if [ -f lista1.m3u ] && grep -q '^#EXTINF:' lista1.m3u; then
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+          printf 'CI_TARGETS<<TARGETS\nlista1.m3u\ncanais_ao_vivo.txt\ncanais_ao_vivo.json\nTARGETS\n' >> "$GITHUB_ENV"
+        else
+          echo 'ready=false' >> "$GITHUB_OUTPUT"
+          echo '::notice::lista1.m3u não tem transmissões para corrigir. O índice de canais será extraído em TXT/JSON; páginas do Globoplay nunca serão inseridas no M3U.'
+        fi
     - name: Registrar escopo e arquivos protegidos
       run: python3 .github/scripts/ci_guard.py snapshot
     - name: Configurar Git
@@ -41,6 +52,7 @@ jobs:
         corrija o lista1.m3u para que use url-tvg https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml corrigindo tvg-ids
         EOF
     - name: Rodar OpenCode
+      if: steps.playlist.outputs.ready == 'true'
       env:
         OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
       run: |
@@ -70,7 +82,6 @@ jobs:
       CI: 'true'
       CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
       CI_TARGETS: |-
-        lista1.m3u
         canais_ao_vivo.txt
         canais_ao_vivo.json
       OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free

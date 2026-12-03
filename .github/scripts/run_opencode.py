@@ -33,6 +33,9 @@ def main():
         "git pull ou git rebase: a publicação será feita pelo workflow depois da validação. "
         "Não escreva scripts, prompts ou relatórios auxiliares dentro do checkout; use /tmp. "
         "Se uma fonte exigir login ou não funcionar, informe o problema, não finja ter testado. "
+        "A ferramenta websearch está desativada em CI porque requer seleção interativa de provedor. "
+        "Pesquise e leia fontes reais via webfetch, requests/curl ou navegador headless, sem pedir entrada humana. "
+        "Uma página HTML de canal, login ou vídeo não é um link de transmissão e nunca deve entrar no M3U. "
         "Não instale nem selecione modelos pagos."
     )
     if targets:

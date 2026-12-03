@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "websearch": false,
+  "permissions": [
+    { "action": "question", "resource": "*", "effect": "deny" }
+  ],
+  "agents": {
+    "build": {
+      "permissions": [
+        { "action": "question", "resource": "*", "effect": "deny" }
+      ]
+    }
+  }
+}
