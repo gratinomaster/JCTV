@@ -44,7 +44,7 @@ subprocess.run(
 # 4. Fazer pergunta
 # ================================
 pergunta = """
-          sobre NEWSWORLDNOVOS.m3u
+          sobre JP.m3u
           veja quais canais estão offline e veja se consegue novos links online
           coloque os canais na ordem do line-up do tdt
           adcione 2 canais do mesmo estilo dos que já estão na lista, canal de mais relevancia, tv aberta caso for necessario
