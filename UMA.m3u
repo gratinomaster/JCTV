@@ -1,22 +1,26 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz"
-# UMA — canais relacionados a Big Brother / Gran Hermano.
-# Reprodução dos três sinais confirmada com FFmpeg em 03/12/2026.
-# A fonte italiana de EPG existente foi preservada; PT1 foi acrescentada para TVI e TVI Reality.
-# Os IDs TVI.HD.pt e TVI.Reality.HD.pt existem no XMLTV PT1, com programação em 03/12/2026.
-# TVI e TVI Reality são sinais de emissoras: a grade inclui outros programas e pode incluir reprises.
-# Não são apresentados como câmeras ininterruptas da casa. O feed do Gran Hermano Uruguay é 24h.
-# O feed 24h do Uruguay não usa o EPG da programação regular do Canal 10; tvg-id vazio é intencional.
-# Os manifestos públicos da TVI são atualizados na origem para renovar os links assinados; não foram copiados tokens para esta lista.
-# Canale 5 foi retirada após falhas repetidas na reprodução; a fonte italiana de EPG não foi removida.
-# Fontes: https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/programa/big-brother/5eb3f47e0cf2a58834209072
-# Gran Hermano Uruguay: https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html
-# Fonte dos manifestos portugueses: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u
+# UMA — Big Brother / Gran Hermano: somente edições em exibição em 03/12/2026, conforme bbb.txt.
+# Edições atuais: Uruguai (Gran Hermano Uruguay, Canal 10/Antel TV), Portugal (Big Brother All Stars, TVI/TVI Reality), Itália (Grande Fratello VIP 9, Canale 5) e México (La Granja VIP 2, Azteca Uno).
+# Austrália, Reino Unido, Índia e Filipinas também têm edições atuais no bbb.txt, mas não foi encontrado HLS público livre e verificável; nenhum link foi inventado. O Reino Unido não tem live feed 24h nesta edição.
+# Reprises de temporadas antigas não são incluídas: todos os feeds abaixo são dos sinais/edições atuais.
+# Ordem pelo line-up da TDT de cada país: México 1.1, Portugal 3, Itália 5; o feed 24h uruguaio (Antel TV) não tem número TDT e fica no fim.
+# EPG preservado: IT1 e PT1. Os IDs Canale.5.it, TVI.HD.pt e TVI.Reality.HD.pt têm programação em 03/12/2026.
+# Azteca Uno e o feed 24h do Gran Hermano ficam com tvg-id vazio de propósito: o único feed público estável da Azteca Uno é o sinal -1h, que não tem EPG próprio, e o feed 24h da casa não usa a grade regular do Canal 10. Nenhum tvg-id foi inventado.
+# Testes ffmpeg em 03/12/2026: Gran Hermano Uruguay 24/7, Canale 5 e Azteca Uno -1h decodificam vídeo. TVI e TVI Reality usam os manifestos oficiais do TVI Player; o CI (EUA) recebe 403 por geo-bloqueio, então a reprodução não pôde ser confirmada fora de Portugal.
+# Logos oficiais/atuais servidos em PNG/JPG/WEBP (renders PNG, não arquivos SVG); nenhum i.imgur.com.
+# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html ; https://www.mediasetinfinity.mediaset.it/ ; https://www.tvazteca.com/aztecauno/
 
-#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI - Big Brother (Portugal)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azteca Uno -1h" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno -1h (México, TDT 1.1) - La Granja VIP 2
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 
-#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality - Big Brother (Portugal)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 3) - Big Brother All Stars
+https://video-auth8.iol.pt/live_tvi/live_tvi/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
+https://video-auth5.iol.pt/live_tvi_direct/live_tvi_direct/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canale.5.it" tvg-name="Canale 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/500px-Canale_5_-_2018_logo.svg.png" group-title="REALITY",Canale 5 (Itália, DTT 5) - Grande Fratello VIP 9
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://raw.githubusercontent.com/gratinomaster/JCTV/main/assets/gran-hermano-uruguay.jpg" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
 https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8
