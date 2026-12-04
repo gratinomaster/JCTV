@@ -49,13 +49,11 @@ jobs:
           cat > "$RUNNER_TEMP/jctv-prompt.txt" <<'PROMPT_EOF'
           Atualize exclusivamente as seguintes playlists:
 
-          UMA.m3u
-          NEWSWORLDNOVOS.m3u
 
           Leia bbb.txt e adicione as informações à UMA.m3u.
           Não quero transmissões de reprises de temporadas antigas.
 
-          Atualize NEWSWORLDNOVOS.m3u seguindo os mesmos critérios de qualidade.
+          Atualize JP.m3u seguindo os mesmos critérios de qualidade.
 
           PARA AS DUAS PLAYLISTS:
 
