@@ -1,157 +1,195 @@
-name: Atualizar UMA e NEWSWORLD
+
+name: Atualizar playlists
+
 concurrency:
   group: ${{ github.workflow_ref }}-${{ github.ref_name }}
   cancel-in-progress: false
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Executar sem publicar alterações de conteúdo
+        type: boolean
+        required: false
+        default: false
+
+  schedule:
+    - cron: '0 */8 * * *'
+
+permissions:
+  contents: write
+
 jobs:
   opencode:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
-      with:
-        fetch-depth: 0
-        persist-credentials: false
-    - name: Preparar ferramentas
-      uses: ./.github/actions/setup-tools
-      with:
-        opencode: 'true'
-        crawl: 'false'
-    - name: Registrar escopo e arquivos protegidos
-      run: python3 .github/scripts/ci_guard.py snapshot
-    - name: Create prompt
-      shell: bash
-      run: |
-        cat > "$RUNNER_TEMP/jctv-prompt.txt" <<'PROMPT_EOF'
-        exclua todos arquivos do meu computador que sejam logs do ffmpeg
-        leia bbb.txt e adcione as informações à UMA.m3u, não quero transmissão de reprises de temporadas antigas
-        depois JP.m3u
-        veja quais canais estão offline e veja se consegue novos links online
-        coloque os canais na ordem do line-up do tdt
-        adcione 2 canais do mesmo estilo dos que já estão na lista, canal de mais relevancia, tv aberta caso for necessario
-        adcione tvg-logo em canais que estejam sem ou invalidos
-        exclua os canais offline, teste com ffmpeg
-        remova #extinf que não tenham links dos canais
-        teste os links para não me deixar usar links com virus
-        corrija caso o epg não funcione nos canais corretamente
-        substitua logos quebrados, inválidos, desatualizados ou inacessíveis
-        veja se todos os canais estão com tvg-id funcionando com o epg que está na lista
-        tvg-id reais e não inventados e coloque o .xml ou .xml.gz e teste para ver se ele tem a programação de hoje
-        não salve o .py que for gerado
-        o link do epg deve começar com https
-        abra um navegador e teste o link dos epgs, eles tem que funcionar em qualquer lugar não só aqui
-        não use tvg-ids inventados, apenas reais
-        se o arquivo .m3u não tiver nenhum epg de programação, coloque o que seja apropriado e tenha a programação do dia de hoje, caso haja mais de um divida com virgulas
-        use leitor de imagens para ver se o tvg logo está correto
-        não quero .svg
-        o logo das emissoras tem que ser atual
-        veja se não tem nenhum canal com nome errado, tipo telefe e o link transmite a america por exemplo, caso encontre corrija, assista ao primeiro frame para ver se é o canal certo, veja se cada canal está exibindo o logo dele para ver se está correto o nome do canal, mas antes pesquise se os links já tem algum titulo em algum site na internet, de forma a saber o titulo de cada canal, sabe?
-        não gosto de i.imgur.com
-        PROMPT_EOF
 
-        echo "Prompt criado:"
-        wc -l "$RUNNER_TEMP/jctv-prompt.txt"
-    - name: Configure playlists
-      id: config
-      shell: bash
-      run: |
-        set -euo pipefail
-
-        # Derive the targets from the prompt, but allow only the two intended
-        # NEWSWORLD outputs. YT.m3u8 is deliberately outside this allow-list.
-        playlist_files=$(grep -oE '[A-Za-z0-9_.-]+\.m3u8?' "$RUNNER_TEMP/jctv-prompt.txt" \
-          | awk '$0 == "UMA.m3u" || $0 == "NEWSWORLDNOVOS.m3u" { if (!seen[$0]++) print }')
-        if [ -z "$playlist_files" ]; then
-          echo "ERRO: as instruções do prompt precisam mencionar UMA.m3u e NEWSWORLDNOVOS.m3u."
-          exit 1
-        fi
-
-        for expected in UMA.m3u NEWSWORLDNOVOS.m3u; do
-          if ! grep -Fxq "$expected" <<< "$playlist_files"; then
-            echo "ERRO: alvo obrigatório ausente do prompt: $expected"
-            exit 1
-          fi
-        done
-
-        {
-          echo "files<<PLAYLIST_EOF"
-          printf '%s\n' "$playlist_files"
-          echo "PLAYLIST_EOF"
-        } >> "$GITHUB_OUTPUT"
-
-        while IFS= read -r file; do
-          [ -n "$file" ] || continue
-          if [ ! -f "$file" ]; then
-            echo "ERRO: Arquivo não encontrado: $file"
-            exit 1
-          fi
-        done <<< "$playlist_files"
-
-        echo "Playlists configuradas a partir do prompt:"
-        printf '%s\n' "$playlist_files"
-    - name: Run OpenCode
-      env:
-        CI: 'true'
-        OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
-      shell: bash
-      run: |
-        set -euo pipefail
-        export PATH="$HOME/.opencode/bin:$PATH"
-        command -v opencode
-
-        echo "Executando NEWSWORLD com modelo $OPENCODE_MODEL..."
-        output_log="$RUNNER_TEMP/newsworld-opencode.log"
-
-        set +e
-        timeout --signal=TERM --kill-after=60s 75m \
-          python3 .github/scripts/run_opencode.py --model "$OPENCODE_MODEL" "$(cat "$RUNNER_TEMP/jctv-prompt.txt")" \
-          > "$output_log" 2>&1
-        status=$?
-        set -e
-
-        echo "Últimas linhas da saída do OpenCode:"
-        tail -n 200 "$output_log" || true
-        if [ "$status" -ne 0 ]; then
-          echo "ERRO: OpenCode terminou com status $status"
-          exit "$status"
-        fi
-        if [ ! -s "$output_log" ]; then
-          echo "ERRO: OpenCode terminou sem saída; alterações não podem ser consideradas confirmadas."
-          exit 1
-        fi
-    - name: Validar saídas, escopo, YT e EPG
-      run: python3 .github/scripts/ci_guard.py validate
-    - name: Publicar somente saídas validadas
-      env:
-        GH_TOKEN: ${{ github.token }}
-      run: python3 .github/scripts/publish_outputs.py
-    - name: Salvar diagnóstico e saídas do teste
-      if: always()
-      uses: actions/upload-artifact@v4
-      with:
-        name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
-        path: |-
-          ${{ runner.temp }}/jctv-diagnostics/
-          UMA.m3u
-          NEWSWORLDNOVOS.m3u
-        if-no-files-found: warn
-        retention-days: 7
     env:
       CI: 'true'
       CI_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
-      CI_TARGETS: |-
-        UMA.m3u
-        NEWSWORLDNOVOS.m3u
       OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
-'on':
-  workflow_dispatch:
-    inputs:
-      dry_run:
-        description: Executar a tarefa completa sem publicar alterações de conteúdo
-        type: boolean
-        required: false
-        default: false
-  schedule:
-  - cron: 0 */8 * * *
-permissions:
-  contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Preparar ferramentas
+        uses: ./.github/actions/setup-tools
+        with:
+          opencode: 'true'
+          crawl: 'false'
+
+      - name: Create prompt
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/jctv-prompt.txt" <<'PROMPT_EOF'
+          Atualize exclusivamente as seguintes playlists:
+
+          UMA.m3u
+          NEWSWORLDNOVOS.m3u
+
+          Leia bbb.txt e adicione as informações à UMA.m3u.
+          Não quero transmissões de reprises de temporadas antigas.
+
+          Atualize NEWSWORLDNOVOS.m3u seguindo os mesmos critérios de qualidade.
+
+          PARA AS DUAS PLAYLISTS:
+
+          - Veja quais canais estão offline e procure novos links online.
+          - Organize os canais conforme o line-up do TDT, quando aplicável.
+          - Adicione 2 canais relevantes do mesmo estilo dos existentes, priorizando TV aberta.
+          - Adicione tvg-logo aos canais sem logo ou com logos inválidos.
+          - Remova canais comprovadamente offline após testes com FFmpeg.
+          - Remova #EXTINF sem links correspondentes.
+          - Verifique se os links são seguros e acessíveis.
+          - Corrija o EPG quando necessário.
+          - Substitua logos quebrados, inválidos, desatualizados ou inacessíveis.
+          - Utilize somente tvg-id reais e compatíveis com o EPG.
+          - Não invente identificadores, links ou informações.
+          - Verifique se o EPG possui programação de hoje.
+          - Utilize URLs HTTPS para EPG.
+          - Quando houver várias fontes EPG, separe-as com vírgulas.
+          - Não utilize imagens SVG.
+          - Não utilize i.imgur.com.
+          - Verifique se os nomes dos canais correspondem às emissoras.
+          - Pesquise títulos e identificações dos links na internet.
+          - Preserve os canais que estejam funcionando corretamente.
+          - Não salve arquivos .py gerados durante a execução.
+          - Não modifique nenhuma playlist além das mencionadas acima.
+          - Ao terminar, valide as playlists.
+
+          PROMPT_EOF
+
+          echo "Prompt criado:"
+          cat "$RUNNER_TEMP/jctv-prompt.txt"
+
+      - name: Configure playlists
+        id: config
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # Extrair automaticamente os arquivos .m3u/.m3u8
+          # mencionados no prompt.
+          playlist_files=$(
+            grep -oE '[A-Za-z0-9_.-]+\.m3u8?' "$RUNNER_TEMP/jctv-prompt.txt" \
+              | awk '!seen[$0]++'
+          )
+
+          if [ -z "$playlist_files" ]; then
+            echo "ERRO: nenhuma playlist encontrada no prompt."
+            exit 1
+          fi
+
+          # Validar nomes e existência dos arquivos.
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+
+            if [[ ! "$file" =~ ^[A-Za-z0-9_.-]+\.m3u8?$ ]]; then
+              echo "ERRO: nome de playlist inválido: $file"
+              exit 1
+            fi
+
+            if [ ! -f "$file" ]; then
+              echo "ERRO: arquivo não encontrado: $file"
+              exit 1
+            fi
+          done <<< "$playlist_files"
+
+          {
+            echo "files<<PLAYLIST_EOF"
+            printf '%s\n' "$playlist_files"
+            echo "PLAYLIST_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+          # Disponibilizar os alvos para os scripts seguintes.
+          {
+            echo "CI_TARGETS<<TARGETS_EOF"
+            printf '%s\n' "$playlist_files"
+            echo "TARGETS_EOF"
+          } >> "$GITHUB_ENV"
+
+          echo "Playlists identificadas:"
+          printf '%s\n' "$playlist_files"
+
+      - name: Registrar escopo e arquivos protegidos
+        run: python3 .github/scripts/ci_guard.py snapshot
+
+      - name: Run OpenCode
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          export PATH="$HOME/.opencode/bin:$PATH"
+          command -v opencode
+
+          echo "Executando OpenCode com $OPENCODE_MODEL..."
+
+          output_log="$RUNNER_TEMP/newsworld-opencode.log"
+
+          set +e
+          timeout --signal=TERM --kill-after=60s 75m \
+            python3 .github/scripts/run_opencode.py \
+              --model "$OPENCODE_MODEL" \
+              "$(cat "$RUNNER_TEMP/jctv-prompt.txt")" \
+              > "$output_log" 2>&1
+
+          status=$?
+          set -e
+
+          echo "Últimas linhas da saída:"
+          tail -n 200 "$output_log" || true
+
+          if [ "$status" -ne 0 ]; then
+            echo "ERRO: OpenCode terminou com status $status"
+            exit "$status"
+          fi
+
+          if [ ! -s "$output_log" ]; then
+            echo "ERRO: OpenCode terminou sem saída."
+            exit 1
+          fi
+
+      - name: Validar saídas, escopo, YT e EPG
+        run: python3 .github/scripts/ci_guard.py validate
+
+      - name: Publicar somente saídas validadas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/publish_outputs.py
+
+      - name: Salvar diagnóstico e saídas do teste
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/jctv-diagnostics/
+            UMA.m3u
+            NEWSWORLDNOVOS.m3u
+          if-no-files-found: warn
+          retention-days: 7
