@@ -1,71 +1,69 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 04/12/2026 14:20:18
+Data de extração: 04/12/2026 22:19:43
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 12
+A12
 
-Autoclassificação etária: 10
-A10
-
-Encontro Com Patrícia Poeta
+Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Conexão GloboNews
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 14
+14
 
-Vila, A
+Sessão Nostalgia - Toma Lá Da
 
-Concurso De Moda
+Olha a Cobra
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Redação sportv
+Tá Na Área
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Campeonato Brasileiro De Futebol
+6. Ao vivo
 
-Santos X Botafogo
+Superliga Feminina De Vôlei
+
+Sesi Bauru X Praia Clube
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Santos X Botafogo
+Bragantino X Fluminense
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Lugar De Criança
+Cozinha Prática Com Rita Lobo
 
-Quarto de Astronauta
+Polenta Cremosa Na Pressão Com Cogumelos Salteados
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: livre
+L
 
-Escolha Do Público (Batalha De Novelas)
-
-O Cravo E A Rosa
+Tropicaliente
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Classificação etária: livre
+L
 
-Malhação Id
+Malhação - Múltipla Escolha
 
-Temp. 17 - Ep. 157
+Temp. - Ep. 2629
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -73,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Planta Misteriosa
+Concurso De Marchinhas
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
