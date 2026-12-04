@@ -1,20 +1,15 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
-# UMA — Big Brother / Gran Hermano: somente edições em exibição em 04/12/2026, com base no bbb.txt e confirmadas nos EPGs.
-# Edições atuais: México (La Granja VIP 2, Azteca Uno), Portugal (Big Brother All Stars, TVI/TVI Reality; TVI Internacional como feed FTA), Itália (Grande Fratello VIP 9, Canale 5), Espanha (GH VIP 9, Telecinco/Divinity; sem HLS público estável), Índia (Bigg Boss Telugu 10, Star Maa; Bigg Boss Kannada 13, Colors Kannada; Bigg Boss Bangla, Star Jalsha; Bigg Boss Malayalam 8, Asianet; Bigg Boss Tamil 10, Star Vijay) e Uruguai (Gran Hermano Uruguay 24/7, Antel TV).
-# Austrália e Filipinas têm edições atuais no bbb.txt, mas não foi encontrado HLS público livre e verificável; nenhum link foi inventado. O Reino Unido está fora: o Big Brother 23 terminou em 05/11/2026 e não há live feed 24h nesta edição.
-# Espanha: o EPG ES1 mostra GH VIP 9 na Telecinco/Divinity em 03/12/2026, mas os HLS públicos da Mediaset retornam 400/403 (DRM, geo-bloqueio e login); nenhum link não verificado foi adicionado.
-# Chile: o GH 3 não aparece na grade CL1 de 04/12/2026 e os HLS públicos da Chilevisión falham; não foi incluído sem confirmação.
-# Reprises de temporadas antigas não entram como canais: os feeds abaixo são dos sinais/edições atuais. TVI e TVI Reality são sinais de emissora e a grade pode incluir outros programas, compacts e reprises; não são apresentados como câmera 24h ininterrupta.
-# Colors Hindi ficou de fora: o único HLS público encontrado é o feed Colors Asia Pacific, cujo frame não confere com a grade indiana do IN1; Star Maa, Colors Kannada, Star Jalsha, Asianet e Star Vijay conferem com o IN4.
-# Star Vijay usa o feed internacional/UK (starvijayuk), que exibe o selo Vijay TV e a faixa de Bigg Boss Tamil; por ser feed internacional, os horários podem diferir alguns minutos da grade IN4.
-# TVI Internacional é o feed FTA internacional da TVI, verificado com frame "tvi internacional"; a programação pode não ser idêntica à da TVI doméstica.
-# Ordem pelo line-up da TDT de cada país: México 1.1, Portugal 3, Itália 5; os canais indianos (sem numeração TDT nacional) e os feeds internacionais/24h ficam no fim.
-# EPG preservado: IT1, PT1, MX1 e IN4. Os IDs Canale.5.it, TVI.HD.pt, TVI.Reality.HD.pt, TVI.Internacional.pt, Canal.Azteca.Uno.mx, STAR.MAA.HD.in, COLORS.KANNADA.HD.in, STAR.JALSHA.HD.in, ASIANET.HD.in e VIJAY.HD.in têm programação em 04/12/2026.
-# Azteca Uno: o manifesto público é o sinal principal (o frame confere com a grade do MX1), então usa o ID real Canal.Azteca.Uno.mx; o rótulo antigo "-1h" foi corrigido. O feed 24/7 do Gran Hermano não tem ID real de EPG e fica com tvg-id vazio para não exibir uma grade errada.
-# Testes ffmpeg em 04/12/2026: Azteca Uno, Canale 5, Star Maa, Colors Kannada, Star Jalsha, Asianet, Star Vijay, TVI, TVI Reality, TVI Internacional e Gran Hermano Uruguay 24/7 decodificam vídeo; TVI Reality exibiu o selo Big Brother All Stars, TVI Internacional exibiu a marca tvi internacional e a grade PT1 confirma Big Brother All Stars na TVI (Star Jalsha exibiu o selo Bigg Boss Bangla; Star Vijay exibiu o selo Vijay TV).
-# TVI, TVI Reality e TVI Internacional usam mirrors públicos que renovam o token wmsAuthSign do master oficial iol.pt a cada 4 h. Os manifestos oficiais sem token retornam 403 fora de Portugal; os mirrors foram testados e entregaram vídeo em 04/12/2026.
-# Logos oficiais/atuais servidos em formatos raster PNG/JPG/WEBP, sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://github.com/thomraider12/canaistvpt ; https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html ; https://www.mediasetinfinity.mediaset.it/ ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/star-jalsha ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz"
+# UMA — Big Brother / Gran Hermano: edições em exibição e estreia anunciada em 04/12/2026, conforme bbb.txt.
+# Em exibição: México (La Granja VIP 2, Azteca Uno), Portugal (Big Brother All Stars, TVI/TVI Reality; TVI Internacional), Índia (Bigg Boss Hindi 20, feed 24h Colors MENA; Telugu 10, Star Maa; Kannada 13, Colors Kannada; Bangla 3, Star Jalsha; Malayalam 8, Asianet; Tamil 10, Star Vijay) e Uruguai (Gran Hermano Uruguay 24/7).
+# Itália: o Grande Fratello VIP 9 terminou em 30/11/2026. O Canale 5 foi removido para não exibir reprises da temporada encerrada; o EPG IT1 permanece no cabeçalho por regra do job, mas não é usado por nenhum canal atual.
+# Espanha (GH VIP 9, Telecinco/Divinity), Austrália (Big Brother 17, Network 10) e Filipinas (PBB Collab 3.0, GMA/ABS-CBN) seguem em exibição, mas os HLS públicos verificáveis exigem login, geobloqueio ou DRM; nenhum link foi inventado.
+# Chile: o Gran Hermano 3 ainda não estreou. A Chilevisión (TDT 11) entra como emissora do programa, sem feed 24h; o stream público testado é um mirror HTTP, pois a rota oficial HTTPS bloqueia fora do Chile.
+# Ordem: México (TDT 1.1), Portugal (TDT 3), Chile (TDT 11), Índia (sem numeração TDT nacional) e feeds 24h no fim.
+# EPG: IT1, PT1, MX1, IN4 e CL1. Os IDs Canal.Azteca.Uno.mx, TVI.HD.pt, TVI.Reality.HD.pt, TVI.Internacional.pt, STAR.MAA.HD.in, COLORS.KANNADA.HD.in, STAR.JALSHA.HD.in, ASIANET.HD.in, VIJAY.HD.in e Canal.Chilevisión.(CHV).cl têm programação em 04/12/2026.
+# Bigg Boss Hindi 20 (24h) usa o feed Colors MENA e fica com tvg-id vazio porque não há ID real de EPG para esse feed 24h; não foi associado a COLORS.HD.in para não exibir uma grade errada.
+# Testes ffmpeg em 04/12/2026: Azteca Uno, TVI, TVI Reality, TVI Internacional, Star Maa, Colors Kannada, Star Jalsha, Asianet, Star Vijay, Chilevisión, Bigg Boss Hindi 20 (24h) e Gran Hermano Uruguay 24/7 decodificam vídeo. O feed Colors MENA exibiu a casa do Bigg Boss Hindi 20 (DAY 89) e a Chilevisión exibiu "Contigo en la mañana".
+# Logos oficiais/atuais em PNG, WEBP ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
+# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://github.com/thomraider12/canaistvpt ; https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/star-jalsha ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.chilevision.cl/ ; https://www.aljazeera.net/
 
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
@@ -28,8 +23,8 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.
 #EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tviinternacional.png" group-title="REALITY",TVI Internacional (Portugal, feed FTA) - Big Brother All Stars
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tviint.m3u8
 
-#EXTINF:-1 tvg-id="Canale.5.it" tvg-name="Canale 5" tvg-logo="https://static.epg.best/it/Canale5.it.png" group-title="REALITY",Canale 5 (Itália, DTT 5) - Grande Fratello VIP 9
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://media.chilevision.cl/logo.png" group-title="REALITY",Chilevisión (Chile, TDT 11) - Gran Hermano 3 (estreia em breve)
+http://15.204.246.24:8080/CHVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="STAR.MAA.HD.in" tvg-name="Star Maa HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Maa.png" group-title="REALITY",Star Maa (Índia) - Bigg Boss Telugu 10
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
@@ -45,6 +40,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1
 
 #EXTINF:-1 tvg-id="VIJAY.HD.in" tvg-name="Star Vijay HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="REALITY",Star Vijay (Índia, feed internacional) - Bigg Boss Tamil 10
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Bigg Boss Hindi 20 24h" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="REALITY",Bigg Boss Hindi 20 (24h, feed Colors MENA)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://raw.githubusercontent.com/gratinomaster/JCTV/main/assets/gran-hermano-uruguay.jpg" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
 https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8
