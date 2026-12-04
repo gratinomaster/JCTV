@@ -1,11 +1,11 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz" x-tvg-url="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
-# NEWS WORLD — feeds oficiais dos EUA, revisados em 03/12/2026.
-# Ordem: governo dos EUA (Casa Branca, Capitólio, Pentágono) e depois as redes nacionais de notícias (ABC, CBS, NBC, Bloomberg TV e Newsmax TV).
-# EPG preservado: EPGFULL (WhiteHouse.us, USCapitol.us, Pentagon.us, ABCNewsLive.us, NBCNewsNow.us) + US2 (CBS.News.National.Stream.us2, Bloomberg.HD.us2, Newsmax.TV.HD.us2). Todos com programação em 03/12/2026.
-# Adicionados Bloomberg TV (manifesto no domínio oficial bloomberg.com) e Newsmax TV (feed público OTA via Akamai): gratuitos e sem login.
-# Testes ffmpeg em 03/12/2026: os 8 links decodificam vídeo; frames conferidos (Casa Branca, Capitólio, Pentágono/Department of War, ABC News Live, CBS News 24/7, NBC News Now, Bloomberg TV e Newsmax TV).
-# Logos atuais servidos em PNG/JPG (arquivos PNG, não SVG); nenhum i.imgur.com.
-# Fontes: https://www.whitehouse.gov/live/ ; https://www.senate.gov/ ; https://www.defense.gov/ ; https://abcnews.go.com/Live ; https://www.cbsnews.com/live/ ; https://www.nbcnews.com/now ; https://www.bloomberg.com/live/us ; https://www.newsmax.com/live/
+# NEWS WORLD — feeds oficiais dos EUA, revisados em 04/12/2026.
+# Ordem: governo dos EUA (Casa Branca, Capitólio, Pentágono) e depois as redes nacionais de notícias (ABC, CBS, NBC, Bloomberg TV, Newsmax TV, Scripps News e Cheddar News).
+# EPG preservado: EPGFULL (WhiteHouse.us, USCapitol.us, Pentagon.us, ABCNewsLive.us, NBCNewsNow.us) + US2 (CBS.News.National.Stream.us2, Bloomberg.HD.us2, Newsmax.TV.HD.us2, Scripps.News.us2, Cheddar.us2). Todos com programação em 04/12/2026.
+# Adicionados Scripps News (feed público OTA/Fast, frame confere com o selo Scripps News) e Cheddar News (feed público; a grade NYC Revealed confere com o Cheddar.us2): gratuitos e sem login.
+# Testes ffmpeg em 04/12/2026: os 10 links decodificam vídeo; frames conferidos (Casa Branca, Capitólio, Pentágono/Department of War, ABC News Live, CBS News 24/7, NBC News Now, Bloomberg TV, Newsmax TV, Scripps News e Cheddar News).
+# Logos atuais servidos em formatos raster PNG/JPG/WEBP, sem vetores e sem hospedagem de imagens bloqueada.
+# Fontes: https://www.whitehouse.gov/live/ ; https://www.senate.gov/ ; https://www.defense.gov/ ; https://abcnews.go.com/Live ; https://www.cbsnews.com/live/ ; https://www.nbcnews.com/now ; https://www.bloomberg.com/live/us ; https://www.newsmax.com/live/ ; https://www.scrippsnews.com/live ; https://www.cheddar.com/
 
 #EXTINF:-1 tvg-id="WhiteHouse.us" tvg-name="The White House" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_White_House_%28USA%29_2025.png" group-title="NEWS WORLD",CASA BRANCA (WHITE HOUSE)
 https://d3r7ms2cd6ecbc.cloudfront.net/out/v1/302f9e67d0524c55a01f2aece2e77872/index.m3u8
@@ -30,3 +30,9 @@ https://bloomberg.com/media-manifest/streams/us.m3u8
 
 #EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-name="Newsmax TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png" group-title="NEWS WORLD",NEWSMAX TV (EUA)
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Scripps.News.us2" tvg-name="Scripps News" tvg-logo="https://cdn.scrippscloud.com/web/images/ScrippsNewsGroup-Vertical_rev1_264x83.webp" group-title="NEWS WORLD",SCRIPPS NEWS (EUA)
+https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
+
+#EXTINF:-1 tvg-id="Cheddar.us2" tvg-name="Cheddar News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f2/Cheddar_2019.png" group-title="NEWS WORLD",CHEDDAR NEWS (EUA)
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
