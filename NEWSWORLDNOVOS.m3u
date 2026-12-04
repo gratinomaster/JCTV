@@ -7,13 +7,13 @@
 # Logos atuais servidos em formatos raster PNG/JPG/WEBP, sem vetores e sem hospedagem de imagens bloqueada.
 # Fontes: https://www.whitehouse.gov/live/ ; https://www.senate.gov/ ; https://www.defense.gov/ ; https://abcnews.go.com/Live ; https://www.cbsnews.com/live/ ; https://www.nbcnews.com/now ; https://www.bloomberg.com/live/us ; https://www.newsmax.com/live/ ; https://www.scrippsnews.com/live ; https://www.cheddar.com/
 
-#EXTINF:-1 tvg-id="WhiteHouse.us" tvg-name="The White House" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_White_House_%28USA%29_2025.png" group-title="NEWS WORLD",CASA BRANCA (WHITE HOUSE)
+#EXTINF:-1 tvg-id="WhiteHouse.us" tvg-name="The White House" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_White_House_%28USA%29_2025.png" group-title="NEWS WORLD",WHITE HOUSE
 https://d3r7ms2cd6ecbc.cloudfront.net/out/v1/302f9e67d0524c55a01f2aece2e77872/index.m3u8
 
-#EXTINF:-1 tvg-id="USCapitol.us" tvg-name="US Capitol Cam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/500px-United_States_Capitol_-_west_front.jpg" group-title="NEWS WORLD",CAPITOLIO EUA (AO VIVO)
+#EXTINF:-1 tvg-id="USCapitol.us" tvg-name="US Capitol Cam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/500px-United_States_Capitol_-_west_front.jpg" group-title="NEWS WORLD",CAPITOLIO EUA
 https://www-senate-gov-media-srs.akamaized.net/hls/live/2036784/capcam/capcam/master.m3u8?DVR
 
-#EXTINF:-1 tvg-id="Pentagon.us" tvg-name="Pentagon / Department of War News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg/500px-The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg" group-title="NEWS WORLD",PENTAGONO (DEPARTMENT OF WAR NEWS)
+#EXTINF:-1 tvg-id="Pentagon.us" tvg-name="Pentagon / Department of War News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg/500px-The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg" group-title="NEWS WORLD",PENTAGONO
 https://do7ujvb4kwqvb.cloudfront.net/out/v1/434726d616804d87ae523d226d2b6afd/index.m3u8
 
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="NEWS WORLD",ABC NEWS LIVE
