@@ -1,43 +1,94 @@
 #EXTM3U
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/hansi-flick-sobre-lesion-lamine-yamal-no-facil-perder-mejor-delantero-del-mundo-pero-parte-del-juego/01796387860878.jpg",Hansi Flick, sobre la lesión de Lamine Yamal: "No es fácil perder al mejor delantero del mundo, pero es parte del juego"
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SFUTBOL/mp4/3/7/1796387318873.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344705
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-041226/1796395974851.jpg",Informatiu Balear 2 - 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/9/5/1796395978959.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345256
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/informativo-madrid-1-041226/1796396928005.jpg",Informativo Madrid 1 – 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/3/2/1796396933823.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345342
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/informativo-telerioja-2-041226/1796395836184.jpg",Informativo Telerioja 2 - 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRIOCOM/mp4/2/1/1796395840312.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345246
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/nunca-visto-ni-oido-mujeres-volante/1796207328760.jpg",Lo nunca visto ni oído: Mujeres al volante
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLAAVE/mp4/9/1/1796207331919.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17340691
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/plegaria-voz-propia-mas-decada-despues-ruega-nosotras/01796229168783.jpg",De la plegaria a la voz propia: más de una década después de 'Ruega por nosotras'
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STERI01/mp4/4/1/1796228229014.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341645
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-2-041226/1796396803062.jpg",L'informatiu Comunitat Valenciana 2 - 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SVALCOM/mp4/5/5/1796396807255.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345323
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-04122026/01796399729422.jpg",L'Informatiu 2 - 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/0/9/1796396554090.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345369
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/noticias-andalucia-2-04122026/1796395782468.jpg",Noticias Andalucía 2 - 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SANDA01/mp4/9/9/1796395786099.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345275
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/noticias-aragon-2-04122026/01796398308024.png",Noticias Aragón 2 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SARGO01/mp4/6/3/1796397753036.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345425
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-mancha-2-4122026/1796395880220.jpg",Noticias de Castilla-La Mancha 2 - 4/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAST01/mp4/8/6/1796395884468.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345251
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-leon-2/1796396597968.jpg",Noticias de Castilla y León 2 - 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCYLCOM/mp4/1/8/1796396601881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345317
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/noticias-extremadura-2-04122026/1796396142319.jpg",Noticias de Extremadura 2 - 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SEXTR01/mp4/1/4/1796396146141.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345284
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/panorama-regional-2-031226/01796310297487.jpg",Panorama Regional 2 - 03/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPANO01/mp4/1/3/1796310207131.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343377
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-04122026/1796414266974.jpg",Telecanarias Tarde - 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/1/2/1796414271521.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345764
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telecantabria2-041226/1796396447777.jpg",TeleCantabria2 - 04/12/26
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCNTCOM/mp4/0/7/1796396451670.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345315
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telenavarra-2-4122026/1796396011590.jpg",Telenavarra 2 - 4/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SNAVCOM/mp4/5/6/1796396018965.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345260
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telediario-matinal-cuatro-minutos-290111/1296283386579.jpg",Telediario Matinal en 4' - 29/01/11
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDEN40/mp4/6/9/0000000015596.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=1000976
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/ale-galan-sobre-juan-lebron-no-tenemos-relacion/01796333038829.jpg",Ale Galán, sobre Juan Lebrón: "No tenemos relación"
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_DEPINF/mp4/5/5/1796331243955.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343865
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telenorte-2-pais-vasco-04122026/01796396771750.png",Telenorte 2 País Vasco - 04/12/2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPVACOM/mp4/9/5/1796396437059.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345304
-#EXTINF:-1 group-title="VOD" tvg-logo="https://img.rtve.es/imagenes/telexornal-galicia-2-04-12-2026/1796396061398.jpg",Telexornal Galicia 2 04-12-2026
-https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SGALCOM/mp4/0/5/1796396065250.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345295
+
+#EXTINF:-1 group-title="RTP",24 Horas de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261204000000e332t2267.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",24 Horas de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261203000000e331t3405.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261204105118e221t0585.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261203105118e220t0461.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261204090118e242t0356.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261203090118e241t0366.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 11 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261204112727e332t1003.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 11 de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261203112726e331t4304.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 10 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261204102725e289t5668.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 10 de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261203102727e288t0631.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261204093724e235t8290.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261203093724e234t9034.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Mundo Automóvel de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d_lo.mp4,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Mundo Automóvel de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d_lo.mp4,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",O Segredo dos Números de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d_lo.mp4,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",O Segredo dos Números de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d_lo.mp4,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261204000000e246t7939.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261203235800e244t6676.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Dossier de Imprensa Episódio 35 - de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16183/p16183_1_20261203233153e035t6104.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Estado da Arte Episódio 40 - de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16207/p16207_1_20261203230746e040t2717.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Grande Debate de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16293/p16293_1_20261203230952et1205.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Jornal 2 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261204220733e333t6550.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Jornal 2 de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261203220734e332t0101.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal Açores de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261204211750et9854.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal Açores de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261203212348et6480.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 21 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261204220148e332t2571.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 21 de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261203220145e331t4827.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 4 - de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d_lo.mp4,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 3 - de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d_lo.mp4,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261204203118e338t0551.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal de 03 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261203205118e337t0421.mp4,.urlset/master.m3u8
