@@ -5,12 +5,16 @@
 # Não há feeds públicos estáveis para Sun TV, KTV, Sun Music, Sun News, Sun Bangla, Udaya e Surya; nenhum link foi inventado. Sun Gemini foi mantido via relay público verificado.
 # Ordem: Hindi (entretenimento/filmes), Gujarati, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, notícias e canais FTA do DD.
 # EPG: IN4 (principal) e IN1 (DD Bangla, DD Saptagiri, DD Kisan e Surya Samachar), ambos em HTTPS. Todos os tvg-id têm programação em 05/12/2026.
-# Canais FTA relevantes incluídos (DD India e DD News) e dois complementos de estilo (Colors Cineplex e Colors Gujarati). Logos em PNG/WEBP por HTTPS, sem vetores e sem hospedagem de imagens bloqueada.
+# Canais FTA relevantes incluídos (DD India e DD News) e complementos de estilo (Colors Cineplex, Colors Gujarati, Star Plus HD e Zee Marathi HD). Logos em PNG/WEBP por HTTPS, sem vetores e sem hospedagem de imagens bloqueada.
+# Star Plus HD e Zee Marathi HD foram adicionados em 05/12/2026; ambos decodificam vídeo e têm programação de 05/12/2026 no EPG IN4.
 # DD National foi omitido: todos os feeds públicos testados exibem o canal "Suryan National", não o DD National.
 # Fontes: https://www.hotstar.com/in/ ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://prasarbharati.gov.in/ ; https://www.sony.com/en/ ; https://epgshare01.online/
 
 #EXTINF:-1 tvg-id="COLORS.in" tvg-name="Colors" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/ILlLhGoA.png" tvg-language="Hindi" group-title="INDIA",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
+
+#EXTINF:-1 tvg-id="STAR.PLUS.HD.in" tvg-name="Star Plus HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" tvg-language="Hindi" group-title="INDIA",Star Plus HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:starplusuk1.smil/chunklist_b2628000.m3u8
 
 #EXTINF:-1 tvg-id="SONY.MAX.in" tvg-name="Sony Max" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/UBYYWK17.png" tvg-language="Hindi" group-title="INDIA",Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
@@ -74,6 +78,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/in
 
 #EXTINF:-1 tvg-id="COLORS.MARATHI.HD.in" tvg-name="Colors Marathi HD" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/KMxloEfD.png" tvg-language="Marathi" group-title="INDIA",Colors Marathi HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZEE.MARATHI.HD.in" tvg-name="Zee Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-marathi-hd-in.png" tvg-language="Marathi" group-title="INDIA",Zee Marathi HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeemarathi.smil/chunklist_b2628000.m3u8
 
 #EXTINF:-1 tvg-id="DD.NEWS.in" tvg-name="DD News" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/QYyzgnaZ.png" tvg-language="Hindi" group-title="INDIA",DD News
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
