@@ -1,64 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 05/12/2026 17:45:17
+Data de extração: 05/12/2026 23:51:10
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Taça Das Favelas Feminino
+2. Autoclassificação etária: livre
+AL
+
+Jornal Nacional
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Cidades e Soluções
+3. Fernando Gabeira
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Blogueirinha Entrevista
+Vai Que Cola
 
-Deborah Secco
+Vai Que Cola - Pensão Mal Assombrada - 1ª temporada
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Campeonato Alemão De Futebol
-
-Eintracht Frankfurt X Werder Bremen - 12ª Rodada
+Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Feminina De Vôlei
+6. Nfl
 
-Sesi Bauru X Praia Clube
+Kansas City Chiefs X Los Angeles Rams
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-PR X Remo
+Grêmio X Bahia
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 14
-A14
-
-Angélica Ao Vivo T2
-
-Ivete Sangalo + Lázaro Ramos + Convidado Surpresa
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Autoclassificação etária: 10
+8. Autoclassificação etária: 10
 A10
 
-Final Feliz
+Chef De Alto Nível
+
+Episódio 14
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: 10
+10
+
+Rock Story
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
+Malhação Id
 
-Temp. - Ep. 2628
+Temp. 17 - Ep. 160
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -66,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Haja Creme
+Baquetas Nervosas
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
