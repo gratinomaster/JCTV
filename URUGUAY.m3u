@@ -1,11 +1,12 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz"
-# URUGUAY — revisado em 29/11/2026. Ordem conforme line-up virtual da TDT uruguaia (ISDB-Tb): 4.1, 5.1, 6.1, 10.1, 12.1. Canais sem número virtual na TDT ficam no fim da lista.
-# EPG: somente epgshare01 UY1 (HTTPS; aberto em Chrome headless e baixado com gzip íntegro: 8297 programas com início em 20261129). O feed iptv-epg.org/files/epg-uy.xml.gz foi removido: todos os seus programas de hoje são "No Data".
-# tvg-id reais com programação em 29/11/2026 neste XMLTV: [TVCIUD].Tv.Ciudad.uy (30 programas) e [CXB10].CANAL.10.uy (15 programas, com "Gran Hermano: Uruguay" às 01:30 UTC). Canal Más, Canal ALMA, TV Universal Uruguay, 33 TV e Cardinal TV não possuem ID real neste XMLTV: tvg-id vazio de propósito, sem invenção.
-# Testes com ffmpeg em 29/11/2026: todos os links abaixo decodificam (4-6 s de vídeo). "Canal 8 Salto" (VERA 2s6nr) foi descartado: exibe "La señal no está disponible en este momento". Canal 5 da API Antel (2s6nd) está geo-bloqueado ("SOLOUY") e não serve para uso fora do Uruguai; os canais 4 e 12 não expõem HLS público livre.
+# URUGUAY — revisado em 05/12/2026. Ordem conforme line-up virtual da TDT uruguaia (ISDB-Tb): 4.1, 5.1, 6.1, 10.1, 12.1. Canais sem número virtual na TDT ficam no fim da lista.
+# EPG: somente epgshare01 UY1 (HTTPS; baixado com gzip íntegro). IDs reais com programação em 05/12/2026: [MONTTV].Canal.4.uy (14 programas), [CXB10].CANAL.10.uy (21), [TELED].TELEDOCE.uy (21) e [TVCIUD].Tv.Ciudad.uy (23). Teledoce e TV Ciudad têm EPG, mas não foi encontrado HLS público estável (token assinado/geobloqueio); por isso não entram. Canal Más, Canal ALMA, TV Universal Uruguay e Canal Once (Maldonado) não possuem ID real neste XMLTV: tvg-id vazio de propósito, sem invenção.
+# Testes com ffmpeg em 05/12/2026: todos os links abaixo decodificam vídeo. Canal 4 (TDT 4.1) confere com o logo "4" e o programa "Vamo Arriba"; Canal 10 (TDT 10.1) exibe Gran Hermano; Canal Once (Maldonado) é o sinal oficial de canal11.uy. "Canal 8 Salto" (VERA 2s6nr) foi descartado: "La señal no está disponible en este momento". Canal 5 da API Antel (2s6nd) está geo-bloqueado ("SOLOUY"). Nenhum link foi inventado.
+# Canal 4 usa mirror HTTP público (a rota oficial Antel é restrita); Canal 10 usa o CDN já testado; Canal Once usa o HLS oficial do site. Nenhum link atual depende de token Antel/VERA.
 # Identidade conferida antes dos nomes: títulos oficiais da API Antel (2s6r2=TV CIUDAD, 2s6pw=Cardinal TV, 2s6r5=33 TV) e OCR/títulos dos sites oficiais dos demais. "TV Universal Uruguay" é o canal local universal.org.uy (NÃO é a Universal TV da NBC, por isso não recebeu o tvg-id Universal.HD.uy). Nenhum stream rotulado como Telefe transmitindo America foi encontrado.
-# Aviso: os links da API Antel/VERA são tokens assinados que expiram em algumas horas; para renovar, abrir https://anteltv.com.uy/play/2s6r2 , /play/2s6pw e /play/2s6r5 (sessão anônima). Os demais links são fixos.
-# Logos: oficiais e atualizados — os da API Antel (2026), site oficial de cada emissora e o canal oficial do Canal 10 no YouTube. Sem .svg, sem i.imgur.com.
+# Logos: oficiais e atualizados — site oficial de cada emissora e o canal oficial do Canal 10 no YouTube, em PNG ou JPEG.
+#EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4 Uruguay" tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="URUGUAY - TV Aberta",Canal 4 Uruguay (TDT 4.1)
+http://186.33.57.100:8000/play/a2s8/index.m3u8
 #EXTINF:-1 tvg-id="[CXB10].CANAL.10.uy" tvg-name="Canal 10 Uruguay" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_np0rr7qb_zGRxwTYJXxFGXeVAoGKrlPj8s4SUyJwsRLA=s176-c-k-c0x00ffffff-no-rj" group-title="URUGUAY - TV Aberta",Canal 10 Uruguay (TDT 10.1) - Gran Hermano 24h
 https://183.giatvcdn.com/ssh101/ssh101/minitv/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
@@ -14,3 +15,5 @@ https://canalmasuruguay.com/hls/master-abr.m3u8
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal Uruguay" tvg-logo="https://universal.org.uy/wp-content/uploads/2024/11/logo-universal-header.png" group-title="URUGUAY - TV Aberta",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal Once" tvg-logo="https://canal11.uy/static/img/apple-touch-icon.png?v=db95db1f90" group-title="URUGUAY - TV Aberta",Canal Once (Maldonado)
+https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
