@@ -1,94 +1,35 @@
 #EXTM3U
-
-#EXTINF:-1 group-title="RTP",24 Horas de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261204000000e332t2267.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",24 Horas de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261203000000e331t3405.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261204105118e221t0585.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261203105118e220t0461.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261204090118e242t0356.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261203090118e241t0366.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 11 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261204112727e332t1003.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 11 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261203112726e331t4304.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 10 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261204102725e289t5668.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 10 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261203102727e288t0631.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261204093724e235t8290.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261203093724e234t9034.mp4,.urlset/master.m3u8
-
+#EXTINF:-1 group-title="RTP",Mundo Automóvel de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d_lo.mp4,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Mundo Automóvel de 04 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d_lo.mp4,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Mundo Automóvel de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d_lo.mp4,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",O Segredo dos Números de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d_lo.mp4,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",O Segredo dos Números de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d_lo.mp4,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261204000000e246t7939.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261203235800e244t6676.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Dossier de Imprensa Episódio 35 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16183/p16183_1_20261203233153e035t6104.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Estado da Arte Episódio 40 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16207/p16207_1_20261203230746e040t2717.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Grande Debate de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16293/p16293_1_20261203230952et1205.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Jornal 2 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261204220733e333t6550.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Jornal 2 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261203220734e332t0101.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261204211750et9854.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261203212348et6480.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 21 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261204220148e332t2571.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Notícias 21 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261203220145e331t4827.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 4 - de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d_lo.mp4,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 3 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d_lo.mp4,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d.mp4,.urlset/master.m3u8
-
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261204090118e242t0356.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Telejornal de 04 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261204203118e338t0551.mp4,.urlset/master.m3u8
-
-#EXTINF:-1 group-title="RTP",Telejornal de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261203205118e337t0421.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",24 Horas de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261204000000e332t2267.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 10 de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261205103123e290t6389.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 10 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261204102725e289t5668.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 11 de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261205113125e333t0865.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 11 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261204112727e332t1003.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 21 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261204220148e332t2571.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261204000000e246t7939.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261204105118e221t0585.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Telejornal Açores de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261204211750et9854.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Jornal 2 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261204220733e333t6550.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261204093724e235t8290.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",O Segredo dos Números de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d_lo.mp4,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261205090118e097t0295.mp4,.urlset/master.m3u8
