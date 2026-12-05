@@ -1,69 +1,70 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 04/12/2026 22:19:43
+Data de extração: 05/12/2026 06:04:34
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Ao vivo
 
-Lá Na Minha Terra
+Autoclassificação etária: livre
+AL
+
+Futebol: Amistoso Feminino 2026 - Japão X Brasil
+
+Amistoso Feminino 2026 - Japão X Brasil
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-Jornal GloboNews Edição das 18h
+3. Globo Repórter
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 14
-14
+4. Ao vivo
 
-Sessão Nostalgia - Toma Lá Da
-
-Olha a Cobra
+Multishow
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Tá Na Área
+Amistoso Internacional Feminino De Futebol
+
+Japão X Brasil - Okoyama,Japão
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Ao vivo
 
-Superliga Feminina De Vôlei
+Amistoso Internacional De Futebol
 
-Sesi Bauru X Praia Clube
+Japão X Brasil - Okoyama,Japão
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Bragantino X Fluminense
+Santos X Botafogo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Cozinha Prática Com Rita Lobo
+Bem Juntinhos
 
-Polenta Cremosa Na Pressão Com Cogumelos Salteados
+Adição
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Autoclassificação etária: 14
+A14
 
-Tropicaliente
+As Filhas Da Senhora Garcia
+
+A Loucura Por Um Filho
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2629
+Malhação - 1997
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +72,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Concurso De Marchinhas
+Todos Presos
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
