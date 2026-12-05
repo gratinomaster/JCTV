@@ -1,8 +1,7 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
-#EXTVLCOPT:http-referrer=https://mov3.co/
-https://nhk4.mov3.co/hls/nhk.m3u8
+http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
 
 #EXTINF:-1 tvg-id="NHK東京・教育_jp" tvg-name="NHK Eテレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE1-021-400x400.png" group-title="JAPÃO",NHK Eテレ
 http://103.255.250.188:5002/gd02.m3u8?channel=zhongying&gid=gd02&token=guoziyun
@@ -27,7 +26,7 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 
-#EXTINF:-1 tvg-id="rch_92" tvg-name="TOKYO MX チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx_002.png" group-title="JAPÃO",TOKYO MX チャンネル
+#EXTINF:-1 tvg-id="rch_92" tvg-name="TOKYO MX チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7E87-091-400x400.png" group-title="JAPÃO",TOKYO MX チャンネル
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
 
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
@@ -63,6 +62,9 @@ http://103.255.250.188:5002/bs02.m3u8?channel=zhongying&gid=bs02&token=guoziyun
 #EXTINF:-1 tvg-id="BS朝日_jp" tvg-name="BS朝日" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-151-400x400.png" group-title="JAPÃO",BS朝日
 http://103.255.250.188:5002/bs03.m3u8?channel=zhongying&gid=bs03&token=guoziyun
 
+#EXTINF:-1 tvg-id="BS-TBS_jp" tvg-name="BS-TBS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-161-400x400.png" group-title="JAPÃO",BS-TBS
+http://103.255.250.188:5002/bs04.m3u8?channel=zhongying&gid=bs04&token=guoziyun
+
 #EXTINF:-1 tvg-id="BSテレ東_jp" tvg-name="BSテレ東" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-171-400x400.png" group-title="JAPÃO",BSテレ東
 http://103.255.250.188:5002/bs05.m3u8?channel=zhongying&gid=bs05&token=guoziyun
 
@@ -84,6 +86,9 @@ http://103.255.250.188:5002/bs31.m3u8?channel=zhongying&gid=bs31&token=guoziyun
 #EXTINF:-1 tvg-id="BS10プレミアム_jp" tvg-name="BS10プレミアム" tvg-logo="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" group-title="JAPÃO",BS10プレミアム
 http://103.255.250.188:5002/bs08.m3u8?channel=zhongying&gid=bs08&token=guoziyun
 
+#EXTINF:-1 tvg-id="J-SPORTS-1_jp" tvg-name="J SPORTS 1" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/69/jsports1_logo.jpg" group-title="JAPÃO",J SPORTS 1
+http://103.255.250.188:5002/bs18.m3u8?channel=zhongying&gid=bs18&token=guoziyun
+
 #EXTINF:-1 tvg-id="ディズニー・チャンネル_jp" tvg-name="Disney Channel" tvg-logo="https://lumiere-a.akamaihd.net/v1/images/tv_dc_logo_2a392203.png" group-title="JAPÃO",Disney Channel
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 
@@ -93,7 +98,7 @@ http://103.255.250.188:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
 #EXTINF:-1 tvg-id="ショップチャンネル_jp" tvg-name="ショップチャンネル" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" group-title="JAPÃO",ショップチャンネル
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 
-#EXTINF:-1 tvg-id="QVC_jp" tvg-name="QVC" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/117_qvc_002.png" group-title="JAPÃO",QVC
+#EXTINF:-1 tvg-id="QVC_jp" tvg-name="QVC" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-172-400x400.png" group-title="JAPÃO",QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 
 #EXTINF:-1 tvg-id="rch_45" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/107_whethernews.png" group-title="JAPÃO",ウェザーニュースLiVE
@@ -117,17 +122,11 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestl
 #EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro_002.png" group-title="JAPÃO",手塚プロダクションTV
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV（宝石専門ch）" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/118_gstv_002.png" group-title="JAPÃO",GSTV（宝石専門ch）
+#EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV（宝石専門ch）" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-192-400x400.png" group-title="JAPÃO",GSTV（宝石専門ch）
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
 
-#EXTINF:-1 tvg-id="fishing" tvg-name="釣りチャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/198_fishing_002.png" group-title="JAPÃO",釣りチャンネル
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fishinghlscmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="shogi" tvg-name="将棋チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shogi/logo.png" group-title="JAPÃO",将棋チャンネル
+#EXTINF:-1 tvg-id="shogi" tvg-name="将棋チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-196-400x400.png" group-title="JAPÃO",将棋チャンネル
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="mahjong" tvg-name="麻雀チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/206_mahjong.png" group-title="JAPÃO",麻雀チャンネル
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Free TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Free TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
