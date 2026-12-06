@@ -1,26 +1,56 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="RTP",RTP1
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 05 dez 2026
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-live.rtp.pt/liverepeater/smil:rtpClean1HD.smil/playlist.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261205090118e097t0295.mp4,.urlset/master.m3u8
 
-#EXTINF:-1 group-title="RTP",RTP Notícias
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 06 dez 2026
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261206090118e098t0359.mp4,.urlset/master.m3u8
 
-#EXTINF:-1 group-title="RTP",RTP África
+#EXTINF:-1 group-title="RTP",Telejornal de 05 dez 2026
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261205204718e339t0331.mp4,.urlset/master.m3u8
 
-#EXTINF:-1 group-title="RTP",RTP Açores
+#EXTINF:-1 group-title="RTP",24 Horas de 05 dez 2026
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261205000000e333t9347.mp4,.urlset/master.m3u8
 
-#EXTINF:-1 group-title="RTP",RTP Madeira
+#EXTINF:-1 group-title="RTP",Notícias 10 de 05 dez 2026
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261205103123e290t6389.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 11 de 05 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261205113125e333t0865.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 11 de 06 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261206112726e334t0712.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Notícias 21 de 05 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261205215748e333t9201.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Telejornal Açores de 05 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261205212953et4060.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Jornal 2 de 05 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261205220732e334t2589.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 group-title="RTP",Mundo Automóvel de 05 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d_lo.mp4,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d.mp4,.urlset/master.m3u8
