@@ -1,183 +1,138 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz"
+# MÉXICO — canais nacionais e locais verificados com FFmpeg em 06/12/2026.
+# IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais locais sem ID real ficam com tvg-id vazio.
+# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta) e Sistema Michoacano (barras SMPTE).
+# Adicionados canais FTA relevantes: Imagen TV e Canal Once. O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
+# Logos em PNG, WEBP ou JPEG por HTTPS; sem SVG e sem i.imgur.com.
 
-
-
-#EXTINF:-1 tvg-id="Canal5.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Canal 5 TV Cozumel (1080p)
-https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
-
-#EXTINF:-1 tvg-id="Canal14.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Canal 14 (1080p)
+#EXTINF:-1 tvg-id="Canal14.mx" tvg-logo="https://iptv-epg.org/images/DfXkxV-939ociQQ4tpVZqPl1yVPs9UyQbCFg5SjPbW5q7_BQUXcmT9R9oe15MAPzaEuv6O9-L_e1-aX2vLRI5-y6qPWhAXx1yuDwX7im-to" group-title="MÉXICO",Canal 14
 https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="TVUNAM.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",TV UNAM (1080p)
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="https://iptv-epg.org/images/Rs82drCMaij586gjO4z8cFXgHPsBXeH4Fmp1MzBijzab4QJWwTVQPDN0RsLnPXQsB4QbF5SpH6JQmPadokgtpFQeD4GjH4PfjGg8TgA5ksjT3w" group-title="MÉXICO",Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVUNAM.mx" tvg-logo="https://iptv-epg.org/images/IHAVUMFN89vWiz1l-YAB3u7BGg8pAtaa29Mbvhvyc2YOym8j_WMkPBj8pHSetg7Yia7tfnItcOpTXT3jIcIS0C3gdYuKzYU6Jjrhlv1wXw" group-title="MÉXICO",TV UNAM
 https://5fc584f3f19c9.streamlock.net/tvunam/videotvunam/chunklist_w372205069_DVR.m3u8
 
-
-#EXTINF:-1 tvg-id="JusticiaTV.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Justicia TV
+#EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://iptv-epg.org/images/pr7qhMKmdm81CfsvT8ZdhRcjg8BdQf7i9xWWGcf1Egq7yk52-YNYMrP5EK9ETAQoU9chHFvKcqi0Oa7RTgQ4HF4_vlP3YVgN7MkhM9gIe_2BVPc" group-title="MÉXICO",Justicia TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalMexiquense.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Mexiquense TV (720p)
-https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+#EXTINF:-1 tvg-id="ImagenTV.mx" tvg-logo="https://iptv-epg.org/images/k_qE8E3YzXDXKm8ZH1W3-j8wccP95nzhrEZvPGa6tX5_FIorFOexUqaeEGY8DT_jD_mwbzzpixZne1-jE4OW4O7_h0LooeEXfN-mBDLgcoGx" group-title="MÉXICO",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 
-#EXTINF:-1 tvg-id="TVCuatro.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",TV Cuatro 4.1
+#EXTINF:-1 tvg-id="TVCuatro.mx" tvg-logo="https://iptv-epg.org/images/FL5YjD7fNOgMDqrzqGsOk3cWdBXsX5QOVXymne_gvLwDbl9UZPExgh93x8FPjSrw1qP5NOLoiM1642gXaQHDQImFwbwJsnQ2qRTwcumFJ6g2" group-title="MÉXICO",TV Cuatro 4.1
 https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanalMexiquense.mx" tvg-logo="https://iptv-epg.org/images/pBgXgzgBBKEJZ1BJmHkzqrAmehH9AHhYMJnU0ILxr_x3gOr8WU5RdgCoMRjvPKMh0j_aAJOzgeq4zL9iust_GDXN22vaa0f2dbR4Odn6daTMDxuSFFWhog" group-title="MÉXICO",Mexiquense TV
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal44-udgtv.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",CANAL 44 Chihuahua
-https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Canal44-udgtv.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Canal 44 Ciudad Juárez (720p) [Not 24/7]
-https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Canal4.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Jalisco TV (720p)
-https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
-
-
-#EXTINF:-1 tvg-id="Sony.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Cine Sony
-https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
-
-
-#EXTINF:-1 tvg-id="Telemundo.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Telemundo
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-
-
-
-
-
-
-#EXTINF:-1 tvg-id="RussiaToday.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",RT Noticias (1080p)
-https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
-
-#EXTINF:-1 tvg-id="Canal12TelevisaTijuana.mx" group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Canal 33 Tijuana (720p)
-https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
-
-
-
-
-#EXTINF:-1 group-title="MÉXICO",8NTV (1080p)
-https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
-
-
-#EXTINF:-1 group-title="MÉXICO",TVP Culiacán (720p) [Not 24/7]
-https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TVP Los Mochis (720p) [Not 24/7]
-https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TVP Mazatlán (720p) [Not 24/7]
-https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
-
-
-
-#EXTINF:-1 group-title="MÉXICO",TV Mar Los Cabos (1080p)
-https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TV Mar Puerto Vallarta (1080p)
-https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Canal_26_Argentina.png",SET Televisión Canal 26.1 (720p) [Not 24/7]
-https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Canal_26_Argentina.png",SET Televisión Canal 26.2 (720p) [Not 24/7]
-https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",RCG TV (1080p)
-https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
-
-
-#EXTINF:-1 group-title="MÉXICO",Nueve TV San Luís Potosí (720p)
-https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",SIZART Canal 24 (XHZHZ-TDT) (720p)
-https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",Nayarit Comunica (1080p)
-https://live.iplanay.gob.mx/hls/nayarittv.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",IERTBCS Canal 8 La Paz (1080p) [Not 24/7]
-https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",IERTBCS Canal 8.2 La Paz (1080p) [Not 24/7]
-https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TV UG (1080p) [Not 24/7]
-https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
-
-
-#EXTINF:-1 group-title="MÉXICO",Conecta TV (720p)
-https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",CreaLaTV (1080p)
-https://stream.crealatv.com/live.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",Lobo TV (720p)
-https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
-
-
-
-#EXTINF:-1 group-title="MÉXICO",RTQ Querétaro (1080p)
-https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8?PlaylistM3UCL
-
-
-#EXTINF:-1 group-title="MÉXICO",PSN
-https://srspsn.live/live/livestream.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",AMX Noticias (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="" tvg-logo="https://iptv-epg.org/images/pBgXgzgBBKEJZ1BJmHkzqrAmehH9AHhYMJnU0ILxr_x3gOr8WU5RdgCoMRjvPKMh0j_aAJOzgeq4zL9iust_GDXN22vaa0f2dbR4Odn6daTMDxuSFFWhog" group-title="MÉXICO",Mexiquense TV 2
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Sony.mx" tvg-logo="https://iptv-epg.org/images/WUFWtvOJlFBzBoyfUWYgK0T5i4GgMvCIGq3FqTDn0-sCb9U0d6PBUXAEJH9DOwqtfOFTS6UA6fzHebpE9iax2i_mvPVs4TLIXcDRnvY" group-title="MÉXICO",Sony Cine
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Telemundo.pr" tvg-logo="https://iptv-epg.org/images/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="MÉXICO",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",Antena TV
-https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
+#EXTINF:-1 tvg-id="MilenioTV.mx" tvg-logo="https://iptv-epg.org/images/2eGmh8SKNh4f8rZnFsple8cQaAVwddRPA0AeJI25ocb4yFfrwTSqJG_nlpGVxt97qSgUl9NSpdVYUy9ep3cVQVTISbtkiQRed9AN1p9MxM73KA" group-title="MÉXICO",Milenio Televisión
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",B15 Fresnillo (1080p)
-https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
+#EXTINF:-1 tvg-id="RussiaToday.mx" tvg-logo="https://iptv-epg.org/images/zuvPQTsHPVWTnzz8SgZsLV50CWsACZtou3n5ZzFxzkPFeyqGzKsCeo1IIPSudXHihBi8GZ9mbDXj8BfiL1qLn5IsKU23DdC-7x7WuZtjqDff_tKL" group-title="MÉXICO",RT en Español
+https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",QOO: SIPSE
-https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://tvcozumel.mx/wp-content/uploads/2025/09/logo-v1.png" group-title="MÉXICO",TV Cozumel (Canal 5)
+https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",YUC: SIPSE
-https://webprod.sipse.com.mx:8080/show/merida.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mPwQzMqpYHtjW2RtQ3fYpiwGHXOuD7GcDexCgA4JBl3g=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Canal 44 Chihuahua
+https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",CAM TRC
-https://5f1af61612fb5.streamlock.net/trc/videotrc/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mPwQzMqpYHtjW2RtQ3fYpiwGHXOuD7GcDexCgA4JBl3g=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Canal 44 Ciudad Juárez
+https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",CHIAP CANAL 10
-https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://jaliscotv.com/wp-content/uploads/2020/04/jaliscotv-logo.webp" group-title="MÉXICO",Jalisco TV
+https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/ANup-wgMc4Effe5T8jSpsuZ9kdTZZXdeuUqjvgKzkSD6rPT9jWSdwxbmJTPihFgFKrUm1iQUQV0=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Canal 33 Tijuana
+https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",Tele Yucatán (1080p)
-https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",Canal 28 Nuevo León (720p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Logo_Canal_28_2020_png.png" group-title="MÉXICO",Canal 28 Nuevo León
 https://s5.mexside.net:1936/canal28/canal28/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/L437vY2aQWEQ7dE_E4Biqetsf20JTnEruEYrStXHlbTZ5b8W87THU7NgV9XJv4RqUnh4b1fsVg=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",8NTV
+https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",Sistema Michoacano de TV (1080p)
-https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/hrka1zNT0HFkSdmnEQLnwim0Uhn_bVkjoqpQE96yZ1tZHmd_n-AlzmuU_nqQW6Kwp3zp_j0_=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TVP Culiacán
+https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Telemax_logo.png/200px-Telemax_logo.png",Telemax (XEWH-TDT) (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/hrka1zNT0HFkSdmnEQLnwim0Uhn_bVkjoqpQE96yZ1tZHmd_n-AlzmuU_nqQW6Kwp3zp_j0_=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TVP Mazatlán
+https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/6R0Bjx5f04h1WPVEd5DiGs7Iw72jhhy5jaJZEitiI1ZlxaEGoAkYGoLUrMsvahFVexMaG02cWQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Mar Los Cabos
+https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/6R0Bjx5f04h1WPVEd5DiGs7Iw72jhhy5jaJZEitiI1ZlxaEGoAkYGoLUrMsvahFVexMaG02cWQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Mar Puerto Vallarta
+https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/RL7daqvs0KmWx5jZqiCAtE4Q8RKBQVJ_glToGjSbbmhSOdHZInE5qE8IlXWfCsLZKLbiy_KJBQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",SICOM Televisión (Puebla)
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/RL7daqvs0KmWx5jZqiCAtE4Q8RKBQVJ_glToGjSbbmhSOdHZInE5qE8IlXWfCsLZKLbiy_KJBQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",SICOM Televisión 2 (Puebla)
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/VO6Ch8B5wpIbtmEw_md8smzMKZ-6-2JF3rJDJTM_ntkzGY6W_QBHmapNP9m9qNQ12nxFL6gyywY=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",RCG TV (Saltillo)
+https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/M6H4YRRuOiVmq9EGu2rCbcFHKeMcy5AS5tvVYDZaExYPIkI-VgFA1ld3xIfHOjTWsMR-zRFSJw=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Nueve TV San Luis Potosí
+https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/mCJDT9cwe7rbka0rBmPtq_IWXETBOjGvkDRKdbIsDRB4nKLQxnKX4r2-DwJr5lrwO_sopbB2EQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",SIZART Canal 24 (Zacatecas)
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/FsUszrUnYY_-RfeEcgDkpDoIFQ82lvsAeANpNRC1K5VLBD-hTd6Fnxne3asAnWB9cH9dU5Ht=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Nayarit Comunica
+https://live.iplanay.gob.mx/hls/nayarittv.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/IERTBCS/picture?width=512&height=512" group-title="MÉXICO",IERTBCS Canal 8.1 La Paz
+https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/IERTBCS/picture?width=512&height=512" group-title="MÉXICO",IERTBCS Canal 8.2 La Paz
+https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/4r_QOWtWhFJtiwhjp3Wn8QuwbCzT0vtuaqQJF6UxfvaS1L6LuBuI8_sx5NCh9wYNjMHzmZjEkw=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV UG (Guanajuato)
+https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="MÉXICO",Conecta TV
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/CreaLaTV/picture?width=512&height=512" group-title="MÉXICO",CreaLaTV
+https://stream.crealatv.com/live.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.lobotv.com.mx/images/2023/01/24/el-lobo-prueba.png" group-title="MÉXICO",Lobo TV
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.rtq.mx/rtq-resources/2022/03/ICONORTQ.png" group-title="MÉXICO",RTQ Querétaro
+https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/vSV8mjnctBimlU197G7QZFyqlGCQmia7gVGuhn5FT_0YMpJFAfi15s5SGYsLApKuYEtl_NzV6Q=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",PSN (Tijuana)
+https://srspsn.live/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="MÉXICO",Antena TV
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://b15.com.mx/wp-content/uploads/2026/01/Icon-B15-Digital.png" group-title="MÉXICO",B15 Fresnillo
+https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logotipo_del_Sistema_Chiapaneco_de_Radio%2C_Televisi%C3%B3n_y_Cinematograf%C3%ADa.png/960px-Logotipo_del_Sistema_Chiapaneco_de_Radio%2C_Televisi%C3%B3n_y_Cinematograf%C3%ADa.png" group-title="MÉXICO",Canal 10 Chiapas
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Telemax_2022.png" group-title="MÉXICO",Telemax (Sonora)
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/KT7XU6IlzE4Q_vrjT_qJr3FkUQd6538K5Svv5Gl9uN4jzI0oJEj8RovIrHR-so0iMNST0rcK=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TRC Televisión (Campeche)
+https://5f1af61612fb5.streamlock.net/trc/videotrc/playlist.m3u8
 
-#EXTINF:-1 group-title="MÉXICO",TRC Televisión (720p)
-https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TV Lobo Durango (720p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k2YskGn6lXODBlzdbq37p2vtI_duQyH00xupfBxN7D4w=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Lobo Durango
 https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
 
-
-
-
-
-#EXTINF:-1 group-title="MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/240px-No-Image-Placeholder.svg.png",Milenio Televisión (MDX)
-https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TV BUAP (1080p)
-https://tvenvivo.buap.mx/livestream/stream/index.m3u8
-
-#EXTINF:-1 group-title="MÉXICO",TV Migrante (720p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/ahOsoPf1VnBPRPRcI1hV08fmNJ-MYMeMzHGaSLBlW8TwEOesHbVzsNn5ST48pSBaV3-VuoQq1sQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Migrante
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
-
-
-#EXTINF:-1 group-title="MÉXICO",Teleritmo (720p)
-https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
