@@ -22,11 +22,6 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 
-#EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tviinternacional.png" group-title="REALITY",TVI Internacional (Portugal, feed FTA) - Big Brother All Stars
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tviint.m3u8
-
-#EXTINF:-1 tvg-id="V+TVI.pt" tvg-name="V+ TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/vmaistvi.png" group-title="REALITY",V+ TVI (Portugal, canal da TVI)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://img.ilcdn.fi/Lf0mY6TvMDe3zoOHSdf2SHK7t-w=/0x40/smart/filters:quality(86)/il-telkku-image.prod.il.fi%2F1787766620474" group-title="REALITY",MTV3 (Finlândia, TDT 3) - Big Brother 2026 (estreia 27/12)
 https://live-fi.tvkaista.net/mtv3/live.m3u8
