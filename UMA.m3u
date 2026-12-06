@@ -35,8 +35,6 @@ https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, FTA) - reality/entretenimento
 https://live-fi.tvkaista.net/nelonen/live.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://media.chilevision.cl/logo.png" group-title="REALITY",Chilevisión (Chile, TDT 11) - Gran Hermano 3 (estreia em breve)
-http://181.78.88.113:9800/play/a05h/index.m3u8
 
 #EXTINF:-1 tvg-id="STAR.MAA.HD.in" tvg-name="Star Maa HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Maa.png" group-title="REALITY",Star Maa (Índia) - Bigg Boss Telugu 10
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
