@@ -26,7 +26,7 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 
-#EXTINF:-1 tvg-id="rch_92" tvg-name="TOKYO MX チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7E87-091-400x400.png" group-title="JAPÃO",TOKYO MX チャンネル
+#EXTINF:-1 tvg-id="TOKYO・MX_jp" tvg-name="TOKYO MX チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7E87-091-400x400.png" group-title="JAPÃO",TOKYO MX チャンネル
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
 
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
@@ -53,7 +53,7 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04&isp=10&b
 #EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
 http://103.255.250.188:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
 
-#EXTINF:-1 tvg-id="NHK・BSP_jp" tvg-name="NHK BSP4K" tvg-logo="https://www.nhk.or.jp/bs/assets/images/common/icn-bsp4k.png" group-title="JAPÃO",NHK BSP4K
+#EXTINF:-1 tvg-id="NHK・BSP_jp" tvg-name="NHK BSP4K" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-000b-101-400x400.png" group-title="JAPÃO",NHK BSP4K
 http://103.255.250.188:5002/bs01.m3u8?channel=zhongying&gid=bs01&token=guoziyun
 
 #EXTINF:-1 tvg-id="BS日テレ_jp" tvg-name="BS日テレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-141-400x400.png" group-title="JAPÃO",BS日テレ
@@ -89,6 +89,12 @@ http://103.255.250.188:5002/bs08.m3u8?channel=zhongying&gid=bs08&token=guoziyun
 #EXTINF:-1 tvg-id="J-SPORTS-1_jp" tvg-name="J SPORTS 1" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/69/jsports1_logo.jpg" group-title="JAPÃO",J SPORTS 1
 http://103.255.250.188:5002/bs18.m3u8?channel=zhongying&gid=bs18&token=guoziyun
 
+#EXTINF:-1 tvg-id="J-SPORTS-2_jp" tvg-name="J SPORTS 2" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-169-400x400.png" group-title="JAPÃO",J SPORTS 2
+http://103.255.250.188:5002/bs19.m3u8?channel=zhongying&gid=bs19&token=guoziyun
+
+#EXTINF:-1 tvg-id="J-SPORTS-3_jp" tvg-name="J SPORTS 3" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-158-400x400.png" group-title="JAPÃO",J SPORTS 3
+http://103.255.250.188:5002/bs21.m3u8?channel=zhongying&gid=bs21&token=guoziyun
+
 #EXTINF:-1 tvg-id="ディズニー・チャンネル_jp" tvg-name="Disney Channel" tvg-logo="https://lumiere-a.akamaihd.net/v1/images/tv_dc_logo_2a392203.png" group-title="JAPÃO",Disney Channel
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 
@@ -110,31 +116,10 @@ https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="CNNj_jp" tvg-name="CNNj" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-180-400x400.png" group-title="JAPÃO",CNNj
 http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 
-#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn_002.png" group-title="JAPÃO",FNNプライムオンライン
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="JAPÃO",MBSニュース
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="rch_101" tvg-name="日テレNEWSセレクト" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/110_ntvnewsselect.png" group-title="JAPÃO",日テレNEWSセレクト
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄 街ネタ" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/188_kyushu_002.png" group-title="JAPÃO",九州・沖縄 街ネタ
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="rch_97" tvg-name="日テレプロレス" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/124_ntvprowrestling.png" group-title="JAPÃO",日テレプロレス
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro_002.png" group-title="JAPÃO",手塚プロダクションTV
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-
 #EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV（宝石専門ch）" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-192-400x400.png" group-title="JAPÃO",GSTV（宝石専門ch）
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
 
-#EXTINF:-1 tvg-id="shogi" tvg-name="将棋チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-196-400x400.png" group-title="JAPÃO",将棋チャンネル
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Free TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Free TV NEWS Powered by 17LIVE
+#EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Fast TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Fast TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_tokai" tvg-name="東海ロキポch" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/tokai/channel_logo" group-title="JAPÃO",東海ロキポch
@@ -143,7 +128,7 @@ https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_hokkaido" tvg-name="丸ごと北海道ch" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/hokkaido/channel_logo" group-title="JAPÃO",丸ごと北海道ch
 https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_goshogi" tvg-name="F囲碁・将棋ライト" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo" group-title="JAPÃO",F囲碁・将棋ライト
+#EXTINF:-1 tvg-id="FastTV_goshogi" tvg-name="囲碁・将棋ライト" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo" group-title="JAPÃO",囲碁・将棋ライト
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_jpthp" tvg-name="ぴあ落語ざんまい" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/jpthp/channel_logo" group-title="JAPÃO",ぴあ落語ざんまい
