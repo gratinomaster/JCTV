@@ -1,64 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 06/12/2026 15:16:19
+Data de extração: 06/12/2026 23:56:16
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Globo Repórter
+2. Autoclassificação etária: livre
+AL
+
+Domingão Do Huck
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews - Edição do Meio-dia
+GloboNews Internacional
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 16
-16
+4. Classificação etária: 12
+12
 
-O Verão Que Mudou A Minha Vida
+Vai Que Cola
 
-Triângulo Amoroso
+Vai Que Cola - Quem Dá Mais - 1ª temporada
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Alemão De Futebol
+5. Copa Do Brasil De Futebol
 
-Bayern De Munique X Paderborn 07 - 12ª Rodada
+Grêmio X Palmeiras
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Campeonato Brasileiro De Futebol
 
-Superliga Masculina De Vôlei
-
-São José X Monte Carmelo
+Palmeiras X Vasco - Semifinal - Jogo Ida
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro De Futebol
 
-Internacional X Athletico-PR
+Atlético-MG X Palmeiras
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Classificação etária: 14
+14
 
-Que Marravilha!
+Que História É Essa, Porchat?
 
-Joaquim Lopes
+Rafael Saraiva + Any Gabrielly + Jonas Bloch
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: 14
+14
 
-Rock Story
+Amor À Vida
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Classificação etária: livre
+L
 
-Malhação - 1997
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2628
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -66,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Varinha Mágica
+Restaurante Português
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
