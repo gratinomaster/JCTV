@@ -1,24 +1,33 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz"
 # MÉXICO — canais nacionais e locais verificados com FFmpeg em 06/12/2026.
+# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Imagen TV 3.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1 e ADN40), depois emissoras estaduais/locais e feeds internacionais.
 # IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais locais sem ID real ficam com tvg-id vazio.
+# Adicionados canais FTA relevantes: Canal 22 (TDT 22.1) e ADN40. Logos adicionados a Conecta TV e Antena TV.
 # Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta) e Sistema Michoacano (barras SMPTE).
-# Adicionados canais FTA relevantes: Imagen TV e Canal Once. O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
-# Logos em PNG, WEBP ou JPEG por HTTPS; sem SVG e sem i.imgur.com.
+# O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
+# Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
+# EPG: epg-mx e epg-us em HTTPS; todos os tvg-id usados têm programação em 06/12/2026.
 
-#EXTINF:-1 tvg-id="Canal14.mx" tvg-logo="https://iptv-epg.org/images/DfXkxV-939ociQQ4tpVZqPl1yVPs9UyQbCFg5SjPbW5q7_BQUXcmT9R9oe15MAPzaEuv6O9-L_e1-aX2vLRI5-y6qPWhAXx1yuDwX7im-to" group-title="MÉXICO",Canal 14
-https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
+#EXTINF:-1 tvg-id="ImagenTV.mx" tvg-logo="https://iptv-epg.org/images/k_qE8E3YzXDXKm8ZH1W3-j8wccP95nzhrEZvPGa6tX5_FIorFOexUqaeEGY8DT_jD_mwbzzpixZne1-jE4OW4O7_h0LooeEXfN-mBDLgcoGx" group-title="MÉXICO",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 
 #EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="https://iptv-epg.org/images/Rs82drCMaij586gjO4z8cFXgHPsBXeH4Fmp1MzBijzab4QJWwTVQPDN0RsLnPXQsB4QbF5SpH6JQmPadokgtpFQeD4GjH4PfjGg8TgA5ksjT3w" group-title="MÉXICO",Canal Once
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal14.mx" tvg-logo="https://iptv-epg.org/images/DfXkxV-939ociQQ4tpVZqPl1yVPs9UyQbCFg5SjPbW5q7_BQUXcmT9R9oe15MAPzaEuv6O9-L_e1-aX2vLRI5-y6qPWhAXx1yuDwX7im-to" group-title="MÉXICO",Canal 14
+https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
+
 #EXTINF:-1 tvg-id="TVUNAM.mx" tvg-logo="https://iptv-epg.org/images/IHAVUMFN89vWiz1l-YAB3u7BGg8pAtaa29Mbvhvyc2YOym8j_WMkPBj8pHSetg7Yia7tfnItcOpTXT3jIcIS0C3gdYuKzYU6Jjrhlv1wXw" group-title="MÉXICO",TV UNAM
 https://5fc584f3f19c9.streamlock.net/tvunam/videotvunam/chunklist_w372205069_DVR.m3u8
 
+#EXTINF:-1 tvg-id="Canal22.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-22-mx.png" group-title="MÉXICO",Canal 22
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="adn40.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/adn-noticias-mx.png" group-title="MÉXICO",ADN40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
 #EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://iptv-epg.org/images/pr7qhMKmdm81CfsvT8ZdhRcjg8BdQf7i9xWWGcf1Egq7yk52-YNYMrP5EK9ETAQoU9chHFvKcqi0Oa7RTgQ4HF4_vlP3YVgN7MkhM9gIe_2BVPc" group-title="MÉXICO",Justicia TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ImagenTV.mx" tvg-logo="https://iptv-epg.org/images/k_qE8E3YzXDXKm8ZH1W3-j8wccP95nzhrEZvPGa6tX5_FIorFOexUqaeEGY8DT_jD_mwbzzpixZne1-jE4OW4O7_h0LooeEXfN-mBDLgcoGx" group-title="MÉXICO",Imagen TV
-https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 
 #EXTINF:-1 tvg-id="TVCuatro.mx" tvg-logo="https://iptv-epg.org/images/FL5YjD7fNOgMDqrzqGsOk3cWdBXsX5QOVXymne_gvLwDbl9UZPExgh93x8FPjSrw1qP5NOLoiM1642gXaQHDQImFwbwJsnQ2qRTwcumFJ6g2" group-title="MÉXICO",TV Cuatro 4.1
 https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8
@@ -101,7 +110,7 @@ https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/4r_QOWtWhFJtiwhjp3Wn8QuwbCzT0vtuaqQJF6UxfvaS1L6LuBuI8_sx5NCh9wYNjMHzmZjEkw=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV UG (Guanajuato)
 https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="MÉXICO",Conecta TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://conectatv.com.mx/wp-content/uploads/2023/10/logo-conecta-tv-transp-e1728111064406.png" group-title="MÉXICO",Conecta TV
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/CreaLaTV/picture?width=512&height=512" group-title="MÉXICO",CreaLaTV
@@ -116,7 +125,7 @@ https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8?Playlis
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/vSV8mjnctBimlU197G7QZFyqlGCQmia7gVGuhn5FT_0YMpJFAfi15s5SGYsLApKuYEtl_NzV6Q=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",PSN (Tijuana)
 https://srspsn.live/live/livestream.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="MÉXICO",Antena TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/antenaFMTV/picture?width=512&height=512" group-title="MÉXICO",Antena TV
 https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://b15.com.mx/wp-content/uploads/2026/01/Icon-B15-Digital.png" group-title="MÉXICO",B15 Fresnillo
