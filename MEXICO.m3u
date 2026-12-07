@@ -1,12 +1,13 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz"
-# MÉXICO — canais nacionais e locais verificados com FFmpeg em 06/12/2026.
-# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Imagen TV 3.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1 e ADN40), depois emissoras estaduais/locais e feeds internacionais.
-# IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais locais sem ID real ficam com tvg-id vazio.
-# Adicionados canais FTA relevantes: Canal 22 (TDT 22.1) e ADN40. Logos adicionados a Conecta TV e Antena TV.
+# MÉXICO — canais nacionais e locais verificados com FFmpeg em 07/12/2026.
+# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Imagen TV 3.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
+# IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais sem ID real ficam com tvg-id vazio.
+# Adicionados nesta atualização: Canal del Congreso 45.1 (TDT) e Azteca Internacional (feed oficial em HTTPS; a TV aberta nacional restante está geobloqueada ou só em HTTP).
+# Multimedios (TDT 6.1) não foi incluído: os streams oficiais retornam 403/geobloqueio para este ambiente.
 # Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta) e Sistema Michoacano (barras SMPTE).
 # O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
 # Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# EPG: epg-mx e epg-us em HTTPS; todos os tvg-id usados têm programação em 06/12/2026.
+# EPG: epg-mx e epg-us em HTTPS; todos os tvg-id usados têm programação em 07/12/2026.
 
 #EXTINF:-1 tvg-id="ImagenTV.mx" tvg-logo="https://iptv-epg.org/images/k_qE8E3YzXDXKm8ZH1W3-j8wccP95nzhrEZvPGa6tX5_FIorFOexUqaeEGY8DT_jD_mwbzzpixZne1-jE4OW4O7_h0LooeEXfN-mBDLgcoGx" group-title="MÉXICO",Imagen TV
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
@@ -25,6 +26,9 @@ https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="adn40.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/adn-noticias-mx.png" group-title="MÉXICO",ADN40
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
+#EXTINF:-1 tvg-id="CanalDelCongreso.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Logo_CC_Texto_Negro.png/500px-Logo_CC_Texto_Negro.png" group-title="MÉXICO",Canal del Congreso 45.1
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 
 #EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://iptv-epg.org/images/pr7qhMKmdm81CfsvT8ZdhRcjg8BdQf7i9xWWGcf1Egq7yk52-YNYMrP5EK9ETAQoU9chHFvKcqi0Oa7RTgQ4HF4_vlP3YVgN7MkhM9gIe_2BVPc" group-title="MÉXICO",Justicia TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
@@ -49,6 +53,9 @@ https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 
 #EXTINF:-1 tvg-id="RussiaToday.mx" tvg-logo="https://iptv-epg.org/images/zuvPQTsHPVWTnzz8SgZsLV50CWsACZtou3n5ZzFxzkPFeyqGzKsCeo1IIPSudXHihBi8GZ9mbDXj8BfiL1qLn5IsKU23DdC-7x7WuZtjqDff_tKL" group-title="MÉXICO",RT en Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="MÉXICO",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://tvcozumel.mx/wp-content/uploads/2025/09/logo-v1.png" group-title="MÉXICO",TV Cozumel (Canal 5)
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8

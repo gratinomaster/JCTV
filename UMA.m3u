@@ -1,14 +1,15 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz"
-# UMA — Big Brother / Gran Hermano: edições em exibição, encerradas e estreias anunciadas, conforme o panorama de 04/12/2026 do bbb.txt.
-# Em exibição: México (La Granja VIP 2, Azteca Uno), Portugal (Big Brother All Stars, TVI/TVI Reality; V+TVI; TVI Internacional), Uruguai (Gran Hermano Uruguay 24/7; a grade do Canal 10 não tem stream público verificado), Índia (Bigg Boss Hindi 20, Colors; Telugu 10, Star Maa; Kannada 13, Colors Kannada; Bangla 3, Star Jalsha; Malayalam 8, Asianet; Tamil 10, Star Vijay) e Austrália/Espanha/Filipinas (em exibição, mas sem stream público verificável: 10 Play, Telecinco/Mediaset Infinity e GMA/ABS-CBN exigem login, geobloqueio ou DRM).
+# UMA — Big Brother / Gran Hermano: emissoras e edições em exibição, encerradas e estreias anunciadas, conforme o bbb.txt (panorama de 04/12/2026) e testes de 07/12/2026.
+# Em exibição: México (La Granja VIP 2, Azteca Uno; final não confirmada), Portugal (Big Brother All Stars até 31/12/2026, TVI/TVI Reality; V+TVI; TVI Internacional), Uruguai (Gran Hermano Uruguay 24/7, final prevista para dezembro/2026; a grade do Canal 10 não tem stream público verificado), Índia (Bigg Boss Hindi 20 em semana de semifinal, Colors; Telugu 10, Star Maa; Kannada 13, Colors Kannada; Malayalam 8, Asianet; Tamil 10, Star Vijay; Bangla 3 encerrada em 06/12/2026, Star Jalsha) e Austrália/Espanha/Filipinas (em exibição, mas sem stream público verificável: 10 Play, Telecinco/Mediaset Infinity e GMA/ABS-CBN exigem login, geobloqueio ou DRM).
 # Encerradas: Itália (Grande Fratello VIP 9, 30/11/2026) e Reino Unido (Big Brother 23, 05/11/2026). Nenhum canal dessas edições foi incluído para não exibir reprises de temporadas antigas.
-# Próximas: Finlândia (Big Brother 2026, estreia 27/12/2026 na MTV3), Argentina (Gran Hermano 14 previsto para 2027 na Telefe), Chile (Gran Hermano 3 sem data; Chilevisión não tem stream público verificado), Albânia e Paraguai (sem data).
-# Ordem: México (TDT 1.1), Portugal (TDT 4 e canais da TVI), Finlândia (Liv, JIM e MTV3), Argentina (Telefe), Índia (sem numeração TDT nacional) e feeds 24h no fim.
-# EPG: IT1, PT1, MX1, IN4, CL1, FI1 e AR1. Os IDs Canal.Azteca.Uno.mx, TVI.HD.pt, TVI.Reality.HD.pt, TVI.Internacional.pt, V+TVI.pt, Liv.fi, JIM.fi, MTV3.fi, Telefe.ar, STAR.MAA.HD.in, COLORS.KANNADA.HD.in, STAR.JALSHA.HD.in, ASIANET.HD.in, VIJAY.HD.in e COLORS.HD.in têm programação em 06/12/2026.
-# Bigg Boss Hindi 20 (24h) usa o feed Colors MENA e fica com tvg-id vazio porque não há ID real de EPG para esse feed 24h; a grade correta de Bigg Boss Hindi 20 fica no canal Colors, associado a COLORS.HD.in. O Gran Hermano Uruguay 24/7 também fica sem tvg-id por não haver ID real de EPG.
-# Testes ffmpeg em 06/12/2026: Azteca Uno, TVI, TVI Reality, V+TVI, TVI Internacional, Liv, JIM, MTV3, Telefe, Star Maa, Colors Kannada, Star Jalsha, Asianet, Star Vijay, Colors, Bigg Boss Hindi 20 (24h) e Gran Hermano Uruguay 24/7 decodificam vídeo.
+# Próximas: Finlândia (Big Brother 2026, estreia 27/12/2026 na MTV3), Argentina (Gran Hermano 14 previsto para 2027 na Telefe), Chile (Gran Hermano 3 sem data confirmada; a Chilevisión não tem stream público em HTTPS verificado e os espelhos HTTP encontrados exibem o Canal 13, então foram descartados), Albânia e Paraguai (sem data).
+# Ordem: México (TDT 1.1), Portugal (TDT 4 e canais da TVI), Finlândia (Liv, JIM, MTV3, MTV Sub e Nelonen), Argentina (Telefe), Índia (sem numeração TDT nacional) e feeds 24h no fim.
+# EPG: IT1, PT1, MX1, IN4, CL1, FI1 e AR1. Os IDs Canal.Azteca.Uno.mx, TVI.HD.pt, TVI.Reality.HD.pt, TVI.Internacional.pt, V+TVI.pt, Liv.fi, JIM.fi, MTV3.fi, MTV.Sub.fi, Nelonen.fi, Telefe.ar, STAR.MAA.HD.in, COLORS.KANNADA.HD.in, STAR.JALSHA.HD.in, ASIANET.HD.in, VIJAY.HD.in e COLORS.HD.in têm programação em 07/12/2026.
+# Conforme o bbb.txt: a final da Austrália estava prevista para 07/12/2026 sem confirmação oficial; as finais do México e das Filipinas também não estavam confirmadas, e o livestream 24h do PBB terminou em 21/11/2026.
+# O Gran Hermano Uruguay 24/7 fica sem tvg-id por não haver ID real de EPG para o feed 24h da Antel TV.
+# Testes ffmpeg em 07/12/2026: Azteca Uno, TVI, TVI Reality, V+TVI, TVI Internacional, Liv, JIM, MTV3, MTV Sub, Nelonen, Telefe, Star Maa, Colors Kannada, Star Jalsha, Asianet, Star Vijay, Colors e Gran Hermano Uruguay 24/7 decodificam vídeo.
 # Logos oficiais/atuais em PNG, WEBP ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://tviplayer.iol.pt/direto/vmaistvi ; https://github.com/thomraider12/canaistvpt ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://www.canal10.com.uy/contenidos/vivo.html ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/star-jalsha ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.mtv.fi/ ; https://www.telefe.com/ ; https://www.jimtv.fi/ ; https://www.tvkaista.net/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
+# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://tviplayer.iol.pt/direto/vmaistvi ; https://github.com/thomraider12/canaistvpt ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://www.canal10.com.uy/contenidos/vivo.html ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/star-jalsha ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.mtv.fi/ ; https://www.nelonen.fi/ ; https://www.telefe.com/ ; https://www.jimtv.fi/ ; https://www.tvkaista.net/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
 
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
@@ -34,6 +35,12 @@ https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother 2026 (estreia 27/12)
 https://live-fi.tvkaista.net/mtv3/live.m3u8
 
+#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - entretenimento/reality
+https://live-fi.tvkaista.net/sub/live.m3u8
+
+#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - entretenimento/reality
+https://live-fi.tvkaista.net/nelonen/live.m3u8
+
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 
@@ -43,7 +50,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628
 #EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada (Índia) - Bigg Boss Kannada 13
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="STAR.JALSHA.HD.in" tvg-name="Star Jalsha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png" group-title="REALITY",Star Jalsha HD (Índia) - Bigg Boss Bangla
+#EXTINF:-1 tvg-id="STAR.JALSHA.HD.in" tvg-name="Star Jalsha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png" group-title="REALITY",Star Jalsha HD (Índia) - emissora do Bigg Boss Bangla (3ª temporada encerrada em 06/12/2026)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 tvg-id="ASIANET.HD.in" tvg-name="Asianet HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" group-title="REALITY",Asianet HD (Índia) - Bigg Boss Malayalam 8
@@ -52,11 +59,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1
 #EXTINF:-1 tvg-id="VIJAY.HD.in" tvg-name="Star Vijay HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="REALITY",Star Vijay (Índia, feed internacional) - Bigg Boss Tamil 10
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - Bigg Boss Hindi 20
+#EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - Bigg Boss Hindi 20 (semana de semifinal)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Bigg Boss Hindi 20 24h" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="REALITY",Bigg Boss Hindi 20 (24h, feed Colors MENA)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://raw.githubusercontent.com/gratinomaster/JCTV/main/assets/gran-hermano-uruguay.jpg" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
 https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8
