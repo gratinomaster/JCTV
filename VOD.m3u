@@ -1,46 +1,1236 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="RTP",Telejornal de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/buenas-noches-arranques-70-anos-del-telediario-boca-rostros-historicos/01792428557755.jpg" group-title="VOD","Buenas noches": los arranques de 70 años del Telediario, en boca de sus rostros históricos
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261206201718e340t0477.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/4/7/1792437371474.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273563
 
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/espana-se-vende-ya-solo-estamos-viendo-quien-escritura-discutiendo-precio/01790906957608.jpg" group-title="VOD","España se vende, ya solo estamos viendo quién la escritura y discutiendo el precio"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261206090118e098t0359.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/9/8/1790899434789.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17250202
 
-#EXTINF:-1 group-title="RTP",24 Horas de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-hay-nada-mas-serio-humor/01794527468152.jpg" group-title="VOD","No hay nada más serio que el humor"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261206000000e334t8003.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/4/7/1794527387974.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311890
 
-#EXTINF:-1 group-title="RTP",Eucaristia Dominical Episódio 45 - de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/fin-todo-distinto-fin-espiritu-democratico-conocio-navidad-manu-sanchez/01796350153589.jpg" group-title="VOD","Por fin todo es distinto, por fin el espíritu democrático conoció al de la Navidad" Manu Sánchez
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16135/p16135_1_20261206113118e015t0578.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/7/9/1796346698897.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344004
 
-#EXTINF:-1 group-title="RTP",Notícias 11 de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sin-trucos-ni-tratos-reflexion-sobre-dolor-responsabilidad-politica-tragedia-ferroviaria-urda-manu-sanchez/01793666141046.jpg" group-title="VOD","Sin trucos ni tratos": una reflexión sobre el dolor, la responsabilidad política y la tragedia ferroviaria de Urda por Manu Sánchez
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261206112726e334t0712.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/6/3/1793661103536.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17296853
 
-#EXTINF:-1 group-title="RTP",Notícias 21 de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/he-fallado-perro-perro/01792720339214.jpg" group-title="VOD","¿En qué te he fallado?" De perro a perro
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261206215145e334t4028.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/5/4/1792720386545.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17279569
 
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-entrevista-daniel-sama/01794253223275.jpg" group-title="VOD",'Teleplanistas' - Entrevista a Daniel Sama
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261206212748et9362.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/2/9/1793872937592.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305578
 
-#EXTINF:-1 group-title="RTP",Jornal 2 de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-entrevista-daniel-sama-pablo-trivino-irene-silva/01794252931523.jpg" group-title="VOD",'Teleplanistas' - Entrevista a Daniel Sama, Pablo Triviño e Irene Silva
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261206220731e335t5157.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/0/9/1793868164290.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305582
 
-#EXTINF:-1 group-title="RTP",Eurodeputados de 06 dez 2026
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-entrevista-marina-rivers/01796135911037.jpg" group-title="VOD",'Teleplanistas' - Entrevista a Marina Rivers
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16197/p16197_1_20261206161004e042t5099d_lo.mp4,/h264/512x384/p16197/p16197_1_20261206161004e042t5099d.mp4,.urlset/master.m3u8
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMTEL2/mp4/7/9/1796138108597.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339592
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-entrevista-martin-barreiro/01796135967075.jpg" group-title="VOD",'Teleplanistas' - Entrevista a Martín Barreiro
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMTEL2/mp4/1/1/1796129451811.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339604
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-entrevista-ricard-garcia-boume-errafai/01794253701035.jpg" group-title="VOD",'Teleplanistas' - Entrevista con Ricard García y Boume Errafai
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/8/0/1793868423608.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305588
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/teleplanistas-juegos-elenco-estupido-cupido/01794252434144.jpg" group-title="VOD",'Teleplanistas' - Juegos con el elenco de 'Estúpido Cupido'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/8/9/1793868228498.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305590
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alba-paul-estoy-deseando-hacer-photocall-salir-corriendo/01796237153816.jpg" group-title="VOD",Alba Paul: "Estoy deseando hacer el photocall y salir corriendo"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/6/9/1796237089896.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341818
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alejandro-rojas-marcos-del-4d-presente-del-andalucismo/01796350030265.jpg" group-title="VOD",Alejandro Rojas-Marcos, del 4D al presente del andalucismo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/3/8/1796347279083.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344006
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alex-roca-pone-pie-premios-idolo-2026-su-emotiva-dedicatoria-su-mujer-mari-carme-maza-ella-idolo/01796246455102.jpg" group-title="VOD",Álex Roca pone en pie a los Premios Ídolo 2026 con su emotiva dedicatoria a su mujer Mari Carme Maza: "Ella es mi ídolo"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/6/4/1796245958446.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342028
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alfon-rocha-confiesa-secreto-comodidad-yo-he-presentado-sin-calzoncillos/01794326483811.jpg" group-title="VOD",Alfon de la Rocha confiesa el secreto de la comodidad: "Yo he presentado sin calzoncillos"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/1/8/1794321363881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308441
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/andrea-compton-yo-he-congelado-ligues-fotografo/01796238412309.jpg" group-title="VOD",Andrea Compton: "Yo he congelado a ligues y a un fotógrafo"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/1/1796238325219.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341843
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/angels-barcelo-se-sincera-manu-sanchez-su-primera-entrevista-television-tras-dejar-ser/01795056719041.jpg" group-title="VOD",Àngels Barceló se sincera con Manu Sánchez en su primera entrevista en televisión tras dejar la SER
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/3/6/1795056635563.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320871
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/antonia-san-juan-kike-perez-canarias-clave-humor/01795664983577.jpg" group-title="VOD",Antonia San Juan y Kike Pérez: Canarias en clave de humor
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/0/3/1795664882030.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331483
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/antonia-san-juan-petite-lorena-reencuentro-cine-canarias/01795664742125.jpg" group-title="VOD",Antonia San Juan y Petite Lorena: un reencuentro de cine en Canarias
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/2/3/1795664648532.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331481
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/antonia-san-juan-vida-mas-alla-personajes/01795664507134.jpg" group-title="VOD",Antonia San Juan, una vida más allá de los personajes
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/0/7/1795664402070.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331479
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/antonio-reguera-regresa-perro-andaluz-participa-confesionario-manu-sanchez/1794528330983.jpg" group-title="VOD",Antonio Reguera regresa a 'El perro andaluz' y participa en el confesionario de Manu Sánchez
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/5/3/1794528334935.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311905
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/auron-play-ganador-premio-idolo-categoria-streamer/01796245441210.jpg" group-title="VOD",Auron Play, ganador al Premio Ídolo en la categoría Streamer
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/7/0/1796245384907.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342010
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/beatriz-perez-aranda-recupera-clasico-este-telediario-ido-como-pepino/01792499448523.jpg" group-title="VOD",Beatriz Pérez-Aranda recupera un clásico: "Este Telediario ha ido... como un pepino"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/4/8/1792497668884.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17274886
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/begona-vargas-conquista-escenario-premios-idolo-2026-gris/01796245111068.jpg" group-title="VOD",Begoña Vargas conquista el escenario de los Premios Ídolo 2026 con "Gris"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/5/1/1796244819615.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341991
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/begona-vargas-premios-idolo-2026-voy-cantar-gris-cancion-lanzare-semana-viene/01796237640062.jpg" group-title="VOD",Begoña Vargas, en los Premios Ídolo 2026: "Voy a cantar 'Gris', una canción que lanzaré la semana que viene"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/6/1796237439060.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341830
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/blanca-benlloch-lucia-vinaixa-presentadoras-loterias-visitan-control-central/01793717472593.jpg" group-title="VOD",Blanca Benlloch y Lucía Vinaixa, presentadoras de Loterías, visitan 'Control Central'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/0/6/1793715570160.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298038
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-01122026/1796137041018.jpg" group-title="VOD",Canarias en 2' - 01/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/6/1/1796137045216.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339691
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-02122026/1796223137667.jpg" group-title="VOD",Canarias en 2' - 02/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/4/4/1796223142044.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341406
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-03122026/1796309736134.jpg" group-title="VOD",Canarias en 2' - 03/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/9/1/1796309740519.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343328
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-04122026/1796395997904.jpg" group-title="VOD",Canarias en 2' - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/9/1/1796396002219.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345264
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-05122026/1796478167178.jpg" group-title="VOD",Canarias en 2' - 05/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/1/6/1796478170061.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346230
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-06122026/1796564422910.jpg" group-title="VOD",Canarias en 2' - 06/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/8/4/1796564425348.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346886
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-16112026/1794840725505.jpg" group-title="VOD",Canarias en 2' - 16/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/5/6/1794840729865.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17316488
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-17112026/1794926968379.jpg" group-title="VOD",Canarias en 2' - 17/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/2/0/1794926973002.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17318436
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-18112026/01795022407806.jpg" group-title="VOD",Canarias en 2' - 18/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/6/1/1795015860316.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320563
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-19112026/1795100108515.jpg" group-title="VOD",Canarias en 2' - 19/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/1/2/1795100112921.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322004
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-20112026/1795186311332.jpg" group-title="VOD",Canarias en 2' - 20/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/5/5/1795186315755.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17323883
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-21112026/1795267196490.jpg" group-title="VOD",Canarias en 2' - 21/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/6/9/1795267198896.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17324890
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-22112026/1795353439266.jpg" group-title="VOD",Canarias en 2' - 22/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/9/3/1795353441939.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17325502
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-23112026/1795445403585.jpg" group-title="VOD",Canarias en 2' - 23/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/6/9/1795445408096.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17327028
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-24112026/1795531862688.jpg" group-title="VOD",Canarias en 2' - 24/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/2/8/1795531867182.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329011
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-260112026/1795704685266.jpg" group-title="VOD",Canarias en 2' - 26/011/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/5/3/1795704690035.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17332506
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-26112026/1795618230994.jpg" group-title="VOD",Canarias en 2' - 26/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/1/2/1795618235521.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17330821
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-27112026/1795791498654.jpg" group-title="VOD",Canarias en 2' - 27/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/5/8/1795791502785.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334538
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/canarias-2-28112026/1795872237059.jpg" group-title="VOD",Canarias en 2' - 28/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/4/7/1795872239774.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17335413
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/carlos-franganillo-vuelve-plato-del-telediario-para-recordar-pandemia-paralizo-mundo/01791375967073.jpg" group-title="VOD",Carlos Franganillo vuelve al plató del Telediario para recordar la pandemia que paralizó al mundo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/1/3/1792437635331.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273685
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/carlos-roca-premios-idolo-2026-no-guionizo-nunca-entrevistas-intento-estar-suficientemente-informado/01796234963970.jpg" group-title="VOD",Carlos Roca, en los Premios Ídolo 2026: "No guionizo nunca las entrevistas e intento estar suficientemente informado"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/2/1796234714820.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341767
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chenoa-lidia-san-jose-reflexionan-sobre-papel-mujeres-sociedad/01796349937634.jpg" group-title="VOD",Chenoa y Lidia San José reflexionan sobre el papel de las mujeres en la sociedad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/7/5/1796347801057.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344008
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chenoa-25-anos-bajo-foco-mediatico-musica-television-igualdad/01796349976281.jpg" group-title="VOD",Chenoa, 25 años bajo el foco mediático: música, televisión e igualdad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/2/2/1796347600322.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344007
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chiara-ferragni-premio-idolo-internacional/01796249420230.jpg" group-title="VOD",Chiara Ferragni, Premio Ídolo Internacional
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796247897032.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342054
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cibercampamento-clan-juega-aprende-protegete-internet/01788360651743.jpg" group-title="VOD",Cibercampamento Clan: juega, aprende y protégete en internet
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCOCHEV/mp4/4/3/1788361417834.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17210085
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/ciencia-sobre-atraccion-sexual-hacia-menores/01796120974251.jpg" group-title="VOD",Ciencia sobre la atracción sexual hacia menores
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPF56X/mp4/2/2/1796120965322.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17338916
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/close-friends-quien-quien-paula-ibanez-conseguira-adivinar-personaje-famoso/01794848601411.jpg" group-title="VOD",Close Friends - Quién es quién, con Paula Ibáñez: ¿Conseguirá adivinar el personaje famoso?
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/7/1794842851770.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17316832
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/control-central-tarot-promesa-depara-futuro-serie/01794502999171.png" group-title="VOD",Control Central - El tarot de 'La Promesa': ¿Qué nos depara el futuro de la serie?
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/6/3/1794504864336.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311440
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/control-central-leticia-sabater-estoy-haciendo-200-conciertos-ano/01796134760127.jpg" group-title="VOD",Control Central - Leticia Sabater: "Estoy haciendo 200 conciertos al año"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/5/4/1796133541345.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339541
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/control-central-ricardo-moure-aranas-parecen-muy-feministas/01794504650883.jpg" group-title="VOD",Control Central - Ricardo Moure: "Las arañas me parecen muy feministas"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/8/8/1794504950588.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311469
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cuerpo-apuesta-restablecer-confianza-alta-velocidad-tras-asumir-transportes/01793824128958.jpg" group-title="VOD",Cuerpo apuesta por "restablecer la confianza en la alta velocidad" tras asumir Transportes
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CP/mp4/1/2/1793823032521.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17300465
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dani-gordo-alfon-rocha-presentadores-close-friends-premios-idolo/01796234932093.jpg" group-title="VOD",Dani Gordo y Alfon de la Rocha, presentadores de 'Close Friends' en los Premios Ídolo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796234881832.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341768
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/debate-cara-cara-entre-pedro-sanchez-alberto-nunez-feijoo/01795128536332.jpg" group-title="VOD",Debate cara a cara entre Pedro Sánchez y Alberto Núñez Feijóo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/6/5/1795128262056.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322618
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/del-mapa-huevos-fritos-cambio-climatico-asi-cambiado-informacion-meteorologica-estos-ultimos-70-anos/01792428556318.jpg" group-title="VOD",Del mapa de 'los huevos fritos' al cambio climático: así ha cambiado la información meteorológica en estos últimos 70 años
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/1/2/1792439266821.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273737
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dona-carmen-se-convierte-reina-del-carnaval-gran-canaria/01795665181319.jpg" group-title="VOD",Doña Carmen se convierte en reina del Carnaval de Gran Canaria
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/6/7/1795665099176.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331485
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dulceida-alfombra-roja-premios-idolo-este-ano-son-mas-grandes-nunca/01796240178676.jpg" group-title="VOD",Dulceida, en la alfombra roja: "Los Premios Ídolo de este año son más grandes que nunca"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/8/4/1796240189348.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341901
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/edu-lopez-su-lucha-volver-campo-rugby/01796139851000.jpg" group-title="VOD",Edu López y su lucha por volver a un campo de rugby
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRUGBYY/mp4/5/5/1796130355455.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339782
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/11-s-unos-atentados-vimos-directo-uno-telediarios-mas-largos-historia/01792428554903.jpg" group-title="VOD",El 11-S, unos atentados que vimos en directo en uno de los Telediarios más largos de la historia
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/3/5/1792438166353.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273582
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/elenco-estupido-cupido-presenta-serie-cuenta-secretos-del-rodaje/01793819368510.jpg" group-title="VOD",El elenco de 'Estúpido Cupido' presenta la serie y cuenta los secretos del rodaje
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ESTSER/mp4/3/1/1793819099513.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17300389
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/nacimiento-expres-musica-si-pleno-vuelo/01793107728872.jpg" group-title="VOD",El nacimiento exprés de 'Música Sí' en pleno vuelo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/8/8/1793107311888.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17285536
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/poder-del-dinero-apertura-economica-entrada-ue-impacto-del-covid/01792428557785.jpg" group-title="VOD",El poder del dinero: la apertura económica, la entrada en la UE y el impacto del COVID
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CE/mp4/6/4/1792438312646.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273838
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/primer-presentador-del-telediario-vuelve-tve-para-decir-nuevo-buenas-noches/01792441319471.jpg" group-title="VOD",El primer presentador del Telediario vuelve a TVE para decir de nuevo: "Buenas noches"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/8/9/1792437210098.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273820
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/semaforo-fomo-total-programa-3/01793120689050.jpg" group-title="VOD",El Semáforo de 'FOMO TOTAL' (programa 3)
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/1/1/1793118189511.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17286171
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/td-nuestras-vidas-barbarie-eta/1350663040223.jpg" group-title="VOD",El TD de nuestras vidas: la barbarie de ETA
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CP/mp4/7/4/1792437970947.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273626
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-nuestras-vidas-especial-70-aniversario-tve/01792428557755.jpg" group-title="VOD",El Telediario de nuestras vidas - Especial por el 70 aniversario de TVE
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/6/1/1792439551816.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17274014
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-nuestras-vidas-11m-dia-traumatico-marco-historia-espana-para-siempre/01792428557793.jpg" group-title="VOD",El Telediario de nuestras vidas: el 11M, un día traumático que marcó la historia de España para siempre
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CS/mp4/9/6/1792438073069.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273657
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-nuestras-vidas-llegada-luna-avances-cientificos-cambiaron-humanidad/01792428556256.jpg" group-title="VOD",El Telediario de nuestras vidas: la llegada a la Luna y los avances científicos que cambiaron la humanidad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CS/mp4/9/9/1792438264199.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273965
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-nuestras-vidas-sin-cultura-no-se-podria-vivir/01792428559065.jpg" group-title="VOD",El Telediario de nuestras vidas: sin cultura no se podría vivir
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/6/1/1792438753016.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273676
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-01122026/1796134398777.jpg" group-title="VOD",El tiempo en Canarias - 01/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/6/8/1796134401386.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339544
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-02122026/1796221916396.jpg" group-title="VOD",El tiempo en Canarias - 02/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAN2M/mp4/1/8/1796221919081.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341339
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-03122026/1796307206711.jpg" group-title="VOD",El tiempo en Canarias - 03/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/5/7/1796307208975.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343186
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-04122026/1796393085943.jpg" group-title="VOD",El tiempo en Canarias - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/7/9/1796393088597.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345079
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-05112026/1793887445024.jpg" group-title="VOD",El tiempo en Canarias - 05/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/5/9/1793887447595.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17301615
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-05122026/1796478390199.jpg" group-title="VOD",El tiempo en Canarias - 05/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/9/9/1796478392899.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346233
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-06122026/1796564614551.jpg" group-title="VOD",El tiempo en Canarias - 06/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/4/6/1796564617064.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346902
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-10112026/1794320450438.jpg" group-title="VOD",El tiempo en Canarias - 10/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/7/1/1794320452817.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308178
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-12112026/1794491992605.jpg" group-title="VOD",El tiempo en Canarias - 12/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/9/5/1794491994959.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311022
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-13112026/1794578823918.jpg" group-title="VOD",El tiempo en Canarias - 13/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/9/1/1794578826419.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312885
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-16112026/1794837649258.jpg" group-title="VOD",El tiempo en Canarias - 16/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/2/3/1794837651732.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17316305
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-17112026/1794923818160.jpg" group-title="VOD",El tiempo en Canarias - 17/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/6/2/1794923820626.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17318300
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-18112026/1795010409170.jpg" group-title="VOD",El tiempo en Canarias - 18/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/5/3/1795010411935.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320051
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-19112026/1795096767789.jpg" group-title="VOD",El tiempo en Canarias - 19/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/1/3/1795096770231.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17321866
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-20112026/1795183405225.jpg" group-title="VOD",El tiempo en Canarias - 20/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/2/0/1795183408202.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17323703
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-23112026/1795442403643.jpg" group-title="VOD",El tiempo en Canarias - 23/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/1/0/1795442405901.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17326839
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-24112026/1795529651224.jpg" group-title="VOD",El tiempo en Canarias - 24/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/8/0/1795529653708.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17328865
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-25112026/1795615118466.jpg" group-title="VOD",El tiempo en Canarias - 25/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/8/2/1795615121228.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17330637
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-26112026/1795701529793.jpg" group-title="VOD",El tiempo en Canarias - 26/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/9/5/1795701532159.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17332370
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-27112026/1795791194174.jpg" group-title="VOD",El tiempo en Canarias - 27/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/1/8/1795791196881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334495
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiempo-canarias-28112026/1795872490450.jpg" group-title="VOD",El tiempo en Canarias - 28/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANTI/mp4/7/7/1795872492777.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17335419
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/entrevista-maricarmen-mujer-87-anos-desahuciada-su-piso-madrid-son-inhumanos/01790166096449.jpg" group-title="VOD",Entrevista a Maricarmen, la mujer de 87 años desahuciada de su piso en Madrid: "Son inhumanos"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/7/5/1790165986257.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17236908
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/entrevistas-electorales-29n-cc-1-can-cristina-valido/01795800628343.jpg" group-title="VOD",Entrevistas Electorales 29N - CC 1º Can Cristina Valido
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/3/3/1795714763233.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334727
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/entrevistas-electorales-29n-pp-sergio-ramos/01795801501638.jpg" group-title="VOD",Entrevistas Electorales 29N - PP Sergio Ramos
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/1/8/1795801135881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334861
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/entrevistas-electorales-29n-psoe-jose-antonio-valbuena/01795800576405.jpg" group-title="VOD",Entrevistas Electorales 29N - PSOE José Antonio Valbuena
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/7/6/1795717274067.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334704
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/erase-vez/01792116211375.jpg" group-title="VOD",Érase una vez…
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/3/2/1792106993523.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17269131
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/espana-pais-emigrantes-destino-quienes-buscan-futuro-mejor/01792428559053.jpg" group-title="VOD",España, de país de emigrantes a destino de quienes buscan un futuro mejor
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/7/7/1792438520477.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273618
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-25-anos-del-11s-telediario/01789131817943.jpg" group-title="VOD",Especial '25 años del 11S' en el Telediario
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELEDI/mp4/8/6/1789133832668.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17221683
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-25-anos-del-11s-telediario-2/01789157988522.jpg" group-title="VOD",Especial '25 años del 11S' en el Telediario 2
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/2/5/1789157408752.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17222239
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-adelanto-electoral/01791206911634.jpg" group-title="VOD",Especial informativo - Adelanto electoral
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/3/7/1791204933873.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17254015
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-decreto-maricarmen/01790722183067.jpg" group-title="VOD",Especial Informativo - Decreto Maricarmen
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/4/5/1790722012154.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17246624
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-dia-constitucion/01796560536761.jpg" group-title="VOD",Especial informativo - Día de la Constitución
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/4/2/1796560068824.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346813
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-dia-fiesta-nacional-2026/01791802645328.jpg" group-title="VOD",Especial informativo - Día de la Fiesta Nacional 2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/7/3/1791802441937.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17263201
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-elecciones-brasil/01792934134134.jpg" group-title="VOD",Especial informativo - Elecciones Brasil
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/7/6/1792972810167.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17282909
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-funeral-victimas-del-accidente-ferroviario-urda/01794340500702.jpg" group-title="VOD",Especial Informativo - Funeral por las víctimas del accidente ferroviario de Urda
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/5/8/1794339824685.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308772
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especial-informativo-manifestacion-vivienda/01791032398439.jpg" group-title="VOD",Especial informativo - Manifestación por la vivienda
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/5/1/1791032201715.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17252216
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/especiales-informativos-muere-maricarmen/01791446848881.jpg" group-title="VOD",Especiales informativos - Muere Maricarmen
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPECA/mp4/7/7/1791410480577.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17258189
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/estopa-pone-ritmo-premios-idolo-2026-su-inconfundible-rumba/01796248876294.jpg" group-title="VOD",Estopa pone ritmo a los Premios Ídolo 2026 con su inconfundible rumba
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/4/1796248486142.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341979
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/estopa-premios-idolo-2026-tenemos-uno-otro-eso-ayuda-mucho/01796239384271.jpg" group-title="VOD",Estopa, en los Premios Ídolo 2026: "Nos tenemos el uno al otro y eso nos ayuda mucho"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/5/1796239384159.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341887
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/ibai-llanos-ganador-del-jurado-premios-idolo-ganamos-mucho-dinero-somos-muy-privilegiados/01796247495653.jpg" group-title="VOD",Ibai Llanos, ganador del jurado en los Premios Ídolo: "Ganamos mucho dinero y somos muy privilegiados"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/6/1796247463469.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342047
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-041226/1796395974851.jpg" group-title="VOD",Informatiu Balear 2 - 04/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/9/5/1796395978959.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345256
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-madrid-1-041226/1796396928005.jpg" group-title="VOD",Informativo Madrid 1 – 04/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/3/2/1796396933823.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345342
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-telerioja-2-041226/1796395836184.jpg" group-title="VOD",Informativo Telerioja 2 - 04/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRIOCOM/mp4/2/1/1796395840312.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345246
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-11n-huelga-general/01794691010591.jpg" group-title="VOD",Informe Semanal - 11N: Huelga general
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/2/6/1794821839062.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17314547
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-70-anos-viendonos/01791660420405.png" group-title="VOD",Informe Semanal - 70 años viéndonos
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/7/5/1791662502757.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17262202
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-carlos-cuerpo-responde/01789847456262.jpg" group-title="VOD",Informe Semanal - Carlos Cuerpo Responde
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/9/0/1789847353609.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17232340
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-carnaval-u2/01794085563931.jpg" group-title="VOD",Informe Semanal - El carnaval de U2
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/4/1/1794085325214.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17304984
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-clamor-ceuta-melilla/01792267765404.jpg" group-title="VOD",Informe Semanal - El clamor de Ceuta y Melilla
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/8/4/1792267352848.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17271560
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-grito-aulas/01793480557893.jpg" group-title="VOD",Informe Semanal - El grito de las aulas
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/8/8/1793480446688.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17295240
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-ghibli-emocion-animada/01792267779680.jpg" group-title="VOD",Informe Semanal - Ghibli y la emoción animada
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/8/7/1792267422578.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17271562
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-giro-timon/01796503883648.jpg" group-title="VOD",Informe Semanal - Giro de timón
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/9/8/1796503744589.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346503
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-dimision-puente/01794084337551.jpg" group-title="VOD",Informe Semanal - La dimisión de Puente
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/8/4/1794084135748.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17304972
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-elecciones-maricarmen/01791660257287.jpg" group-title="VOD",Informe Semanal - Las elecciones de Maricarmen
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/0/8/1791662315380.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17262199
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-nuevos-ojos-del-realismo/01794691171219.jpg" group-title="VOD",Informe Semanal - Los nuevos ojos del realismo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/6/5/1794690603856.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17314551
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-mas-alla-del-volcan/01789848312539.jpg" group-title="VOD",Informe Semanal - Más allá del volcán
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/8/2/1789848205628.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17232344
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-memoria-del-76/01796504836701.jpg" group-title="VOD",Informe Semanal - Memoria del 76
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNINF/mp4/6/5/1796504682656.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346512
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-mujeres-moldean-mundo/01795295334930.jpg" group-title="VOD",Informe Semanal - Mujeres que moldean el mundo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/2/4/1795294999342.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17325180
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-senegal-destino-europa/01795294336332.jpg" group-title="VOD",Informe Semanal - Senegal, destino Europa
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/7/0/1795294190007.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17325167
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informe-semanal-urda-tragedia-vias/01793479725762.jpg" group-title="VOD",Informe Semanal - Urda, tragedia en las vías
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPINF/mp4/5/2/1793479638825.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17295230
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/javi-hoyos-desvela-tiene-informacion-alfon-rocha/1793820705036.jpg" group-title="VOD",Javi Hoyos desvela que tiene información de Alfon de la Rocha
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/5/1793820707850.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17300424
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/javier-giner-debate-sobre-solteria-yo-he-pasado-rosca-soledad/1794918804868.jpg" group-title="VOD",Javier Giner y debate sobre la soltería: "Yo me he pasado de rosca en mi soledad"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/5/4/1794918807845.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17318015
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/jesus-bienvenido-homenajea-garcia-caparros-perro-andaluz/01796349868159.jpg" group-title="VOD",Jesús Bienvenido homenajea a García Caparrós en 'El perro andaluz'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/6/2/1796348045526.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344009
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/jesus-vazquez-silvia-abril-manuel-carrasco-presentadores-campanadas-2027/01795690621636.png" group-title="VOD",Jesús Vázquez, Silvia Abril y Manuel Carrasco, presentadores de las campanadas 2027
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/9/8/1795647861689.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331434
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/kiko-veneno-toca-tema-guitarrita-vale-ya-deja-clara-su-pasion-rumba/01793895759148.png" group-title="VOD",Kiko Veneno toca el tema "Guitarrita" en 'Vale ya!' y deja clara su pasión por la rumba
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/0/2/1793898577520.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17301957
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-07122026/01796650020420.jpg" group-title="VOD",L'Informatiu - 07/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/5/1/1796649677115.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17347511
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-051226/01796480169705.jpg" group-title="VOD",L'Informatiu Comunitat Valenciana - 05/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SVALCOM/mp4/7/8/1796479873487.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346250
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/mari-chambao-habla-importancia-sanidad-publica-perro-andaluz/01794528742377.jpg" group-title="VOD",La Mari de Chambao habla de la importancia de la sanidad pública en 'El perro andaluz'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/2/4/1794528259942.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311895
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/muerte-franco-23-anos-democracia-inaki-gabilondo-repasa-vida-politica-estos-anos/01792428556223.jpg" group-title="VOD",La muerte de Franco, el 23-F y los años de democracia: Iñaki Gabilondo repasa la vida política de estos años
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CP/mp4/5/6/1792437807165.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273671
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/quiniela-raul-otero-pakow-para-premios-idolo/01796055106907.jpg" group-title="VOD",La quiniela de Raúl Otero y Pakow para los Premios Ídolo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/9/7/1796054030879.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17337965
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/revolucion-feminista-motor-del-cambio-social-historia-reciente/01792430498538.jpg" group-title="VOD",La revolución feminista, el motor del cambio social en la historia reciente
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CS/mp4/6/3/1792438484936.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273714
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/lamine-thior-negros-echamos-cremas-todo-tiempo-toda-vida/01795185973170.jpg" group-title="VOD",Lamine Thior: "Los negros nos echamos cremas todo el tiempo, toda la vida"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/8/5/1795183297758.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17323762
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/guerreras-listas-para-campeonato-europa-balonmano/01796063583003.jpg" group-title="VOD",Las Guerreras, listas para el campeonato de Europa de balonmano
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_DEPINF/mp4/9/4/1796072189749.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17338140
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/actores-estupido-cupido-durante-su-paso-premios-idolo-recibimiento-serie-sido-brutal/01796232711419.jpg" group-title="VOD",Los actores de 'Estúpido Cupido', durante su paso por los Premios Ídolo: "El recibimiento de la serie ha sido brutal"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/0/1796232528302.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341730
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/jueces-del-debate-cuentan-secretos-control-central/1795708814809.jpg" group-title="VOD",Los jueces del debate cuentan sus secretos en 'Control Central'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/2/0/1795708818702.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17332737
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/penaltis-tarea-pendiente-seleccion-sonia-bermudez/01796070705272.jpg" group-title="VOD",Los penaltis, la tarea pendiente de la selección de Sonia Bermúdez
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_DEPINF/mp4/8/7/1796071806578.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17338254
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/loueila-sid-ahmed-ndiaye-realidad-migratoria-mas-alla-titulares/01795665382782.jpg" group-title="VOD",Loueila Sid Ahmed Ndiaye: la realidad migratoria más allá de los titulares
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/5/1/1795665299515.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331487
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/magdalenita-han-hecho-venir-del-pueblo-asi-espero-ganar/01796239642430.jpg" group-title="VOD",Magdalenita: "Me han hecho venir del pueblo, así que espero ganar"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/1/1796239657519.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341893
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manu-sanchez-responde-ayuso-lavate-boca-para-hablar-andalucia/01795056498763.jpg" group-title="VOD",Manu Sánchez responde a Ayuso: "Lávate la boca para hablar de Andalucía"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/4/5/1795056414854.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320869
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manu-sanchez-se-pregunta-perro-andaluz-si-mundo-hubiese-empezado-cambiar/01793931647498.jpg" group-title="VOD",Manu Sánchez se pregunta en El perro andaluz: "¿Y si el mundo hubiese empezado a cambiar?"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/8/3/1793923909638.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17302450
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manu-sanchez-he-visto-cosas-ustedes-no-creerian/01791527829263.jpg" group-title="VOD",Manu Sánchez: "He visto cosas que ustedes no creerían"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/6/0/1791498794206.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17258380
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manu-sanchez-gente-tan-educada-solo-habla-quien-levante-mano/01795663766441.jpg" group-title="VOD",Manu Sánchez: "La gente es tan educada que solo habla quien levante la mano"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/0/3/1795664115130.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331473
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manu-sanchez-no-existen-pero-cuando-quieras-dar-cuenta-dano-ya-esta-hecho/01795664242113.jpg" group-title="VOD",Manu Sánchez: "Que no existen, pero cuando te quieras dar cuenta, el daño ya está hecho"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/3/6/1795663687563.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17331476
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/marc-biarnes-yo-soy-team-laura-escanes/01796234227172.jpg" group-title="VOD",Marc Biarnés: "Yo soy team Laura Escanes"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/7/1/1796234293517.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341757
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/marc-marquez-sobre-su-retirada-tve-yo-tenia-clarisimo-deporte-saciado/01796572623086.jpg" group-title="VOD",Marc Márquez sobre su retirada a TVE: "Yo lo tenía clarísimo. El deporte me ha saciado"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SMOTOCI/mp4/1/7/1796571942071.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346976
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/marta-diaz-premios-idolo-supo-mal-polemica-del-gta-pero-estoy-muy-bien/01796240584062.jpg" group-title="VOD",Marta Díaz, en los Premios Ídolo: "Me supo mal la polémica del GTA, pero estoy muy bien"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/3/0/1796240711603.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341912
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/marta-diaz-ganadora-del-premio-idolo-2026-reivindica-empatia-muy-facil-juzgar-muy-dificil-ponerse-piel-demas/01796248374787.jpg" group-title="VOD",Marta Díaz, ganadora del Premio Ídolo 2026, reivindica la empatía: "Es muy fácil juzgar y muy difícil ponerse en la piel de los demás"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/1/5/1796248043951.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342051
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/mayte-hidalgo-este-idolo-va-para-creadoras-mas-40-anos/01796243547486.jpg" group-title="VOD",Mayte Hidalgo: "Este Ídolo va para las creadoras de más de 40 años"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796243304532.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341968
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/memes-dramas-estamos-volviendo-mas-tontos-ex-google-desmonta-impacto-nuestro-cerebro/01792704875579.jpg" group-title="VOD",Memes & Dramas: ¿Nos estamos volviendo más tontos? Un ex de Google desmonta el impacto en nuestro cerebro
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MEMENT2/mp4/0/5/1792676856850.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17279527
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/miguel-rios-reivindica-perro-andaluz-rock-como-grito-libertad/01795056917273.jpg" group-title="VOD",Miguel Ríos reivindica en 'El perro andaluz' el rock como grito de libertad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/4/9/1795056838194.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320873
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/miguel-rios-javier-ruibal-unen-voces-perro-andaluz-ritmo-andalus/01795057098963.jpg" group-title="VOD",Miguel Ríos y Javier Ruibal unen sus voces en 'El perro andaluz' al ritmo de "Al-Andalus"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/2/8/1795057001182.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320875
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/mourinho-pide-var-solo-entre-errores-claros-mientras-tanto-callate-bebe-cafe/01796139327863.jpg" group-title="VOD",Mourinho pide al VAR que solo entre en errores "claros"; y mientras tanto: "Cállate y bebe un café"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SFUTBOL/mp4/7/3/1796138955837.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339810
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/mourinho-cuatro-dias-despues-expulsion-bellingham-contra-alaves-hay-gatos-escondidos/01796300247146.jpg" group-title="VOD",Mourinho, cuatro días después de la expulsión de Bellingham contra el Alavés: "Hay gatos escondidos"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SFUTBOL/mp4/9/4/1796299850249.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342809
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-para-apocalipsis/01793099874375.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara el "batido para el apocalipsis"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/8/0/1793120359608.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17285217
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-para-salud-sanidad-publicas/01794228124370.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara un "batido para la salud y sanidad públicas"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/1/2/1794226157121.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17306045
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-para-amigos/01793708755279.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara un "batido para los amigos"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/8/3/1793715563438.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17297531
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-revolucionario/01794326063927.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara un "batido revolucionario"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/1/6/1794341680061.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17306569
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-rico-pero-verdad-millonario-herencia-estirpe-adinerada/01796126709529.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara un batido rico, pero de verdad: "de millonario, de herencia, de estirpe adinerada"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/9/6/1796132248669.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339090
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate-marc-biarnes-prepara-batido-pero-no-juzguemos-su-apariencia/01795532274938.jpg" group-title="VOD",No solo debate - Marc Biarnés prepara un batido... pero no lo juzguemos por su apariencia
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/7/7/1795531621277.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329013
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-andalucia-fin-semana-05122026/1796479659029.jpg" group-title="VOD",Noticias Andalucía Fin de Semana - 05/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SANDA01/mp4/8/5/1796479666558.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346248
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-aragon-2-04122026/01796398308024.png" group-title="VOD",Noticias Aragón 2 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SARGO01/mp4/6/3/1796397753036.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345425
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-leon-2/1796396597968.jpg" group-title="VOD",Noticias de Castilla y León 2
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCYLCOM/mp4/1/8/1796396601881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345317
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-mancha-2-4122026/1796395880220.jpg" group-title="VOD",Noticias de Castilla-La Mancha 2 - 4/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAST01/mp4/8/6/1796395884468.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345251
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-extremadura-2-04122026/1796396142319.jpg" group-title="VOD",Noticias de Extremadura 2 - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SEXTR01/mp4/1/4/1796396146141.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345284
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/nuria-marin-ines-hernand-encargadas-presentar-alfombra-roja-premios-idolo-2026/1795536901530.jpg" group-title="VOD",Núria Marín e Inés Hernand, encargadas de presentar la alfombra roja de los Premios Ídolo 2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/9/2/1795536904229.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329269
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/panorama-regional-2-031226/01796310297487.jpg" group-title="VOD",Panorama Regional 2 - 03/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPANO01/mp4/1/3/1796310207131.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343377
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/paula-vazquez-carolina-iglesias-alfombra-verde-premios-idolo-2026-antes-presentar-gala/01796233920427.jpg" group-title="VOD",Paula Vázquez y Carolina Iglesias, en la alfombra verde de los Premios Ídolo 2026 antes de presentar la gala
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/0/1796233973609.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341752
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/pedro-piqueras-pone-titulares-actualidad-poselectoral/01796350106643.jpg" group-title="VOD",Pedro Piqueras pone titulares a la actualidad poselectoral
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELPENT/mp4/0/6/1796347124560.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17344005
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/pregunta-via-loverboy/01796120422304.jpg" group-title="VOD",Pregunta a VIA: ¿Qué es un loverboy?
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SK8OB6/mp4/8/3/1796120419738.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17338888
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/samantha-hudson-tenemos-problema-muy-serio-racismo-esta-sociedad/01796241044444.jpg" group-title="VOD",Samantha Hudson: "Tenemos un problema muy serio de racismo en esta sociedad"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/3/2/1796241006023.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341921
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/san-sebastian-renuncia-ser-sede-del-mundial-futbol-2030/01796308429507.png" group-title="VOD",San Sebastián renuncia a ser sede del Mundial de Fútbol 2030
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELN01/mp4/6/7/1796306621776.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343236
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sanchez-adelanta-elecciones-generales-29-noviembre-ahora-depende-vosotros/01791194560814.jpg" group-title="VOD",Sánchez adelanta las elecciones generales al 29 de noviembre: "Ahora depende de vosotros"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SHORAL1/mp4/8/0/1791184341908.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17253163
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/shannis-premios-idolo-queremos-crear-idioma-lugar-seguro/01796239062660.jpg" group-title="VOD",Shannis, en los Premios Ídolo: "Queremos crear un idioma y un lugar seguro"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/8/7/1796239193778.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341877
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/simeone-contra-barca-1-0-no-alcanza-siempre-tienes-ir-buscar-mas/01796133463725.jpg" group-title="VOD",Simeone: “Contra el Barça el 1-0 no te alcanza, siempre tienes que ir a buscar más”
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SFUTBOL/mp4/6/4/1796131904046.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339466
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tantas-medallas-tantos-recuerdos-inolvidables-deportes-estos-70-anos/01792428554947.jpg" group-title="VOD",Tantas medallas, tantos recuerdos inolvidables: los deportes de estos 70 años
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2D/mp4/4/8/1792439171184.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273907
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-01122026/1796133808879.jpg" group-title="VOD",Telecanarias - 01/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/5/7/1796133814675.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339503
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-02122026/1796220058972.jpg" group-title="VOD",Telecanarias - 02/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/6/9/1796220064496.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341233
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-03122026/1796306179038.jpg" group-title="VOD",Telecanarias - 03/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/8/7/1796306184378.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343142
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-04122026/1796392707066.jpg" group-title="VOD",Telecanarias - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/3/4/1796392713043.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345050
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-05122026/1796476841852.jpg" group-title="VOD",Telecanarias - 05/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/3/8/1796476847483.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346201
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-06122026/1796563617778.jpg" group-title="VOD",Telecanarias - 06/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/5/0/1796563623005.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17346874
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-07122026/1796651995351.jpg" group-title="VOD",Telecanarias - 07/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECA01/mp4/8/4/1796652000748.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17347695
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-27112026/1795788176274.jpg" group-title="VOD",Telecanarias - 27/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/3/5/1795788182453.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334239
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-28112026/1795872129259.jpg" group-title="VOD",Telecanarias - 28/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/2/2/1795872135222.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17335411
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-29112026/1795959088637.jpg" group-title="VOD",Telecanarias - 29/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/3/2/1795959093523.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17336081
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-30112026/1796047583004.jpg" group-title="VOD",Telecanarias - 30/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/0/3/1796047587830.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17337615
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-01122026/1796154950136.jpg" group-title="VOD",Telecanarias Tarde - 01/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/1/8/1796154954681.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17340146
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-02122026/1796241317240.jpg" group-title="VOD",Telecanarias Tarde - 02/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/3/3/1796241321733.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341931
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-03122026/1796327805412.jpg" group-title="VOD",Telecanarias Tarde - 03/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/0/1/1796327809910.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343831
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-04122026/1796414266974.jpg" group-title="VOD",Telecanarias Tarde - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/1/2/1796414271521.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345764
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-27112026/1795809299316.jpg" group-title="VOD",Telecanarias Tarde - 27/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/3/9/1795809303493.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17334982
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-tarde-30112026/1796068149872.jpg" group-title="VOD",Telecanarias Tarde - 30/11/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STECACA/mp4/3/8/1796068154383.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17338226
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecantabria2-041226/1796396447777.jpg" group-title="VOD",TeleCantabria2 - 04/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCNTCOM/mp4/0/7/1796396451670.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345315
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-15-horas-071226/1796653363709.jpg" group-title="VOD",Telediario - 15 horas - 07/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELEDI/mp4/7/5/1796654538157.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17347728
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-15-horas-70-anos-juntos-151026/01792072094789.jpg" group-title="VOD",Telediario - 15 horas - 70 años juntos - 15/10/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELEDI/mp4/8/1/1792071739518.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17268453
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-21-horas-041226/1796414762439.jpg" group-title="VOD",Telediario - 21 horas - 04/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/1/7/1796417231471.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345828
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-21-horas-061226/01796587411959.jpg" group-title="VOD",Telediario - 21 horas - 06/12/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELEFS/mp4/4/3/1796590067034.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17347093
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-21-horas-adelanto-electoral-051026/1791226808527.jpg" group-title="VOD",Telediario - 21 horas - Adelanto electoral - 05/10/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/9/1/1791229296919.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17254513
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-21-horas-especial-congreso-tumba-decretos-vivienda-021026/1790967881718.jpg" group-title="VOD",Telediario - 21 horas - Especial: El Congreso tumba los decretos de vivienda - 02/10/26
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/9/4/1790971887449.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17251831
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenavarra-2-4122026/1796396011590.jpg" group-title="VOD",Telenavarra 2 - 4/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SNAVCOM/mp4/5/6/1796396018965.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345260
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenorte-2-pais-vasco-04122026/01796396771750.png" group-title="VOD",Telenorte 2 País Vasco - 04/12/2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPVACOM/mp4/9/5/1796396437059.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345304
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telexornal-galicia-2-04-12-2026/1796396061398.jpg" group-title="VOD",Telexornal Galicia 2 04-12-2026
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SGALCOM/mp4/0/5/1796396065250.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345295
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tve-70-anos-contando-noticias-marcaron-mundo/01792428557738.jpg" group-title="VOD",TVE, 70 años contando las noticias que marcaron el mundo
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/1/8/1792438327281.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273990
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/ucrania-gaza-pero-antes-vietnam-yugoslavia-mundo-guerra-traves-70-anos-tve/01792428556314.jpg" group-title="VOD",Ucrania y Gaza, pero antes Vietnam o Yugoslavia: el mundo en guerra a través de los 70 años de TVE
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CI/mp4/9/3/1792438508339.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273567
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-alex-odogherty-dice-vale-ya-cosas-cada-vez-mas-cortas-mas-rapidas/01793271909079.jpg" group-title="VOD",Vale Ya - Alex O'Dogherty dice 'Vale Ya' a las cosas cada vez más cortas y más rápidas
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/3/1793701848238.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17288293
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-anabel-alonso-presenta-su-obra-mujer-rota-papel-nadie-hubiera-ofrecido/01795772342309.jpg" group-title="VOD",Vale Ya - Anabel Alonso presenta su obra 'La mujer rota': "Un papel que nadie me hubiera ofrecido"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/1/6/1795772436461.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333496
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-boticaria-garcia-presenta-su-nuevo-libro/01794579518038.jpg" group-title="VOD",Vale Ya - Boticaria García presenta su nuevo libro
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/0/1794577807708.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312921
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-dolores-redondo-exitora-del-momento-presenta-todas-noches-todas-ciudades/01796316340017.jpg" group-title="VOD",Vale Ya - Dolores Redondo, "exitora" del momento, presenta 'Todas las noches, todas las ciudades'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/6/1796319553969.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343511
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-bailarin-igor-yebra-presenta-su-libro/01795016383500.jpg" group-title="VOD",Vale Ya - El bailarín Igor Yebra presenta su libro
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/1/1795020814812.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320203
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-eva-isanta-desvela-no-podemos-perder-dios-salvaje/01793272416683.jpg" group-title="VOD",Vale ya - Eva Isanta nos desvela por qué no nos podemos perder 'Un Dios salvaje'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/4/1793702275646.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17288311
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-fran-pati-dice-vale-ya-cafes-especialidad/01793704208147.jpg" group-title="VOD",Vale Ya - Fran Pati le dice 'Vale Ya' a los cafés de especialidad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/0/1793704209705.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298872
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-javier-botet-hace-balance-toda-vida-dando-terror/01793783443963.png" group-title="VOD",Vale Ya - Javier Botet hace balance de toda una vida dando terror
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/7/1793704957576.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298936
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-jorge-blass-invita-su-nuevo-espectaculo-magia/01794576861358.jpg" group-title="VOD",Vale Ya - Jorge Blass nos invita a su nuevo espectáculo de magia
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/3/1794576865937.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312890
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-laura-del-val-dice-vale-ya-true-crime/01795016433691.jpg" group-title="VOD",Vale Ya - Laura del Val dice "Vale ya" a los 'true crime'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/3/3/1795020716733.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320217
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-leticia-chamorro-imparte-master-class-sobre-free-bleeding/01793704308983.jpg" group-title="VOD",Vale Ya - Leticia Chamorro imparte una 'master class' sobre 'free bleeding'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/7/1793704315677.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298914
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-consejos-del-maquillador-alberto-dugarte/01795020378170.jpg" group-title="VOD",Vale Ya - Los consejos del maquillador Alberto Dugarte
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/4/1795019814145.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320213
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-luis-piedrahita-presenta-espectaculo-hace-magia/01793898940304.png" group-title="VOD",Vale Ya - Luis Piedrahita presenta espectáculo y hace magia
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/6/1793898754065.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17301960
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-mamen-garcia-improvisa-vida-no-color-rosa/01795165559067.jpg" group-title="VOD",Vale Ya - Mamen García improvisa 'La vida no es de color de rosa'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/5/1795532191256.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322913
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-maria-perez-explica-diferencia-entre-paisajista-jardinero/01793271554535.jpg" group-title="VOD",Vale Ya - María Pérez explica la diferencia entre paisajista y jardinero
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/3/1793702467732.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17288282
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-ros-empatiza-calvos-su-manera/01793271335690.jpg" group-title="VOD",Vale Ya - Valeria Ros empatiza con los calvos... a su manera
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/9/1793701781296.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17288272
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-ros-habla-viajes-amigas/01795693022487.jpg" group-title="VOD",Vale Ya - Valeria Ros habla de los viajes con amigas
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/6/1795693023568.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333442
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-ros-prepara-su-kit-para-supervivencia/01794578618607.jpg" group-title="VOD",Vale Ya - Valeria Ros prepara su kit para la supervivencia
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/8/1794575241489.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312852
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-ros-se-harta-cumpleanos-infantiles/01795163831585.jpg" group-title="VOD",Vale Ya - Valeria Ros se harta de los cumpleaños infantiles
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/4/1795530712747.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322857
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-ros-se-pronuncia-sobre-gta-vi-videojuego-moda/01795016328547.jpg" group-title="VOD",Vale Ya - Valeria Ros se pronuncia sobre GTA VI, el videojuego de moda
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/1/1795019681819.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320160
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vale-ya-valeria-saca-su-version-mas-jugona/01796316083651.jpg" group-title="VOD",Vale Ya - Valeria saca su versión más jugona
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/4/1796319426842.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343509
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/violeta-mangrinan-premios-idolo-2026-no-quiero-merendarme-insultos-todos-dias/01796240759305.jpg" group-title="VOD",Violeta Mangriñán, en los Premios Ídolo 2026: "No quiero merendarme insultos todos los días"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/6/1796240543460.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341915
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vivir-para-contarla-periodistas-han-sido-servicio-publico-durante-70-anos/01792428557744.jpg" group-title="VOD",Vivir para contarla: los periodistas que han sido servicio público durante 70 años
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CS/mp4/1/8/1792439429181.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17273927
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/menudo-cuadro-fresh-felix-sabroso-jau-fornes-madurez-super-sexy/01794585765154.jpg" group-title="VOD",¡Menudo Cuadro Fresh! - Félix Sabroso y Jau Fornés: "La madurez es súper sexy"
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/5/6/1794584077265.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17313296
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sorpresa-control-central-entra-plato-bolso-gigante-maria-eizaguirre/1795104701961.jpg" group-title="VOD",¡Sorpresa en Control Central! Entra en plató el bolso gigante de María Eizaguirre
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/5/0/1795104705505.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322301
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cuanto-dinero-cuesta-eco-juan-manuel-mantener-su-refugio/01793724416754.jpg" group-title="VOD",¿Cuánto dinero le cuesta a Eco Juan Manuel mantener su refugio?
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/4/1/1793726567514.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298291
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/fotos-reales-ia-test-olivia-bay-close-friends/01794309955567.jpg" group-title="VOD",¿Fotos reales o con IA? El test de Olivia Bay en 'Close Friends'
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/7/1794305486572.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17307566
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/quien-llevado-mejor-look-premios-idolo-2026-iban-garcia-ines-hernand-marina-rivers-deciden/01796241990233.jpg" group-title="VOD",¿Quién ha llevado el mejor look de los Premios Ídolo 2026? Ibán García, Inés Hernand y Marina Rivers, deciden
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/5/5/1796241880255.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341942
+
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/quien-se-llevara-luz-roja-semaforo-fomo-total/01794327270075.jpg" group-title="VOD",¿Quién se llevará la luz roja en el semáforo de 'FOMO TOTAL'?
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/1/1/1793118189511.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308489
