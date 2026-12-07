@@ -12,7 +12,11 @@
 # Logos oficiais/atuais em PNG, WEBP ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
 # Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://tviplayer.iol.pt/direto/vmaistvi ; https://github.com/thomraider12/canaistvpt ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://www.canal10.com.uy/contenidos/vivo.html ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.hotstar.com/in/tv/star-pravah ; https://www.hotstar.com/in/tv/colors-tamil ; https://www.mtv.fi/ ; https://www.nelonen.fi/ ; https://www.telefe.com/ ; https://www.jimtv.fi/ ; https://www.tvkaista.net/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
 
-#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
+#EXTINF:-1 tvg-id="AztecaUno.mx@SD" tvg-name="Azteca Uno" tvg-chno="1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="REALITY",Azteca Uno (sinal oficial México)
+https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
+#EXTINF:-1 tvg-id="AztecaUno.mx@SD" tvg-name="Azteca Uno" tvg-chno="1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="REALITY",Azteca Uno (transmissão ao vivo TV Azteca)
+https://mdstrm.com/live-stream-playlist/67da2951a9abb4cba6221759.m3u8
+#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno +1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="REALITY",Azteca Uno +1 (respaldo, 1 hora atrasado)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars
