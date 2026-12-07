@@ -1,16 +1,25 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz"
 # MÉXICO — canais nacionais e locais verificados com FFmpeg em 07/12/2026.
-# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Imagen TV 3.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
+# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Las Estrellas 2.1, Imagen TV 3.1, TV Cuatro 4.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
 # IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais sem ID real ficam com tvg-id vazio.
-# Adicionados nesta atualização: Canal del Congreso 45.1 (TDT) e Azteca Internacional (feed oficial em HTTPS; a TV aberta nacional restante está geobloqueada ou só em HTTP).
-# Multimedios (TDT 6.1) não foi incluído: os streams oficiais retornam 403/geobloqueio para este ambiente.
-# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta) e Sistema Michoacano (barras SMPTE).
+# Adicionados nesta atualização: Las Estrellas (TDT 2.1; feed em HTTPS verificado, com o logo da emissora na tela) e Multimedios/Canal 6 (TDT 6.1; endpoint oficial mdstrm em HTTPS, telejornal ao vivo conferido). São os dois canais novos de TV aberta.
+# Canal 5 (5.1) e Azteca 7 (7.1) não entraram: os únicos fluxos encontrados são espelhos HTTP instáveis ou exigem token/geobloqueio; não foi possível validar um HLS HTTPS confiável.
+# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta), Sistema Michoacano (barras SMPTE) e Nayarit Comunica (barras de teste).
 # O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
 # Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
 # EPG: epg-mx e epg-us em HTTPS; todos os tvg-id usados têm programação em 07/12/2026.
 
+#EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/Las_Estrellas_2020.webp" group-title="MÉXICO",Las Estrellas (TDT 2.1)
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ImagenTV.mx" tvg-logo="https://iptv-epg.org/images/k_qE8E3YzXDXKm8ZH1W3-j8wccP95nzhrEZvPGa6tX5_FIorFOexUqaeEGY8DT_jD_mwbzzpixZne1-jE4OW4O7_h0LooeEXfN-mBDLgcoGx" group-title="MÉXICO",Imagen TV
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
+#EXTINF:-1 tvg-id="TVCuatro.mx" tvg-logo="https://iptv-epg.org/images/FL5YjD7fNOgMDqrzqGsOk3cWdBXsX5QOVXymne_gvLwDbl9UZPExgh93x8FPjSrw1qP5NOLoiM1642gXaQHDQImFwbwJsnQ2qRTwcumFJ6g2" group-title="MÉXICO",TV Cuatro 4.1
+https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal6CDMX.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/multimedios-mx.png" group-title="MÉXICO",Multimedios (Canal 6, TDT 6.1)
+https://mdstrm.com/video/6b16b786f49eeacd1289476a.m3u8
 
 #EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="https://iptv-epg.org/images/Rs82drCMaij586gjO4z8cFXgHPsBXeH4Fmp1MzBijzab4QJWwTVQPDN0RsLnPXQsB4QbF5SpH6JQmPadokgtpFQeD4GjH4PfjGg8TgA5ksjT3w" group-title="MÉXICO",Canal Once
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
@@ -32,9 +41,6 @@ https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834
 
 #EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://iptv-epg.org/images/pr7qhMKmdm81CfsvT8ZdhRcjg8BdQf7i9xWWGcf1Egq7yk52-YNYMrP5EK9ETAQoU9chHFvKcqi0Oa7RTgQ4HF4_vlP3YVgN7MkhM9gIe_2BVPc" group-title="MÉXICO",Justicia TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVCuatro.mx" tvg-logo="https://iptv-epg.org/images/FL5YjD7fNOgMDqrzqGsOk3cWdBXsX5QOVXymne_gvLwDbl9UZPExgh93x8FPjSrw1qP5NOLoiM1642gXaQHDQImFwbwJsnQ2qRTwcumFJ6g2" group-title="MÉXICO",TV Cuatro 4.1
-https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalMexiquense.mx" tvg-logo="https://iptv-epg.org/images/pBgXgzgBBKEJZ1BJmHkzqrAmehH9AHhYMJnU0ILxr_x3gOr8WU5RdgCoMRjvPKMh0j_aAJOzgeq4zL9iust_GDXN22vaa0f2dbR4Odn6daTMDxuSFFWhog" group-title="MÉXICO",Mexiquense TV
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
@@ -104,9 +110,6 @@ https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/mCJDT9cwe7rbka0rBmPtq_IWXETBOjGvkDRKdbIsDRB4nKLQxnKX4r2-DwJr5lrwO_sopbB2EQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",SIZART Canal 24 (Zacatecas)
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/FsUszrUnYY_-RfeEcgDkpDoIFQ82lvsAeANpNRC1K5VLBD-hTd6Fnxne3asAnWB9cH9dU5Ht=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",Nayarit Comunica
-https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/IERTBCS/picture?width=512&height=512" group-title="MÉXICO",IERTBCS Canal 8.1 La Paz
 https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
