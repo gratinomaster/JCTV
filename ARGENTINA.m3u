@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://www.open-epg.com/files/argentina.xml.gz" tvg-shift=-3 cache=500 deinterlace=1 aspect-ratio=16:9
+#EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz" tvg-shift=-3 cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 #EXTINF:-1 tvg-id="TelevisionPublica.ar@SD" tvg-name="Television Publica Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/television-publica-ar.png" group-title="ARGENTINA",TV Pública 23.1 - TDA 23.1
@@ -9,20 +9,17 @@ https://g5.vxral-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-200
 #EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-26-ar.png" group-title="ARGENTINA",Canal 26 HD 24.2 - TDA 24.2
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1 tvg-id="France24enEspanol.ar" tvg-name="France 24 en Espanol" tvg-logo="https://iptv-epg.org/images/_1cNBsro9vLZY4yncbU669jQRb79C0odriMUQR9fGKUhd1kURsOhi9t00cSCrpoHdO9rbHTnzn8eNYjwG2R5Fcef7EIxCFK70YMSsPlSLIEPxScruR0dSdu-5I1-" group-title="ARGENTINA",France 24 en Español 24.3 - TDA 24.3
+#EXTINF:-1 tvg-id="France24enEspañol.ar" tvg-name="France 24 en Español" tvg-logo="https://iptv-epg.org/images/_1cNBsro9vLZY4yncbU669jQRb79C0odriMUQR9fGKUhd1kURsOhi9t00cSCrpoHdO9rbHTnzn8eNYjwG2R5Fcef7EIxCFK70YMSsPlSLIEPxScruR0dSdu-5I1-" group-title="ARGENTINA",France 24 en Español 24.3 - TDA 24.3
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8
 
 #EXTINF:-1 tvg-name="UNIFE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/UNIFE.jpg" group-title="ARGENTINA",UNIFE 25.1 - TDA 25.1
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
 
-#EXTINF:-1 tvg-id="teleSUR.ar" tvg-name="teleSUR" tvg-logo="https://iptv-epg.org/images/ZY3BT2dqyQtWbc9TnDutXCbypDMUL6Vs-G7uRH6YAVdZJ_PbZkvUH5ygIMTLiW-cucDtyjNrD4iXvH1g13XdSCeRBMmbN3iaG71u_PiX1yTPMX4" group-title="ARGENTINA",teleSUR 25.4 - TDA 25.4
+#EXTINF:-1 tvg-name="teleSUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TeleSUR_Logo.jpg" group-title="ARGENTINA",teleSUR 25.4 - TDA 25.4
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
 #EXTINF:-1 tvg-name="+Perfil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/%2BPerfil_Logo_2026.png/500px-%2BPerfil_Logo_2026.png" group-title="ARGENTINA",+Perfil 25.6 - TDA 25.6
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Telemax.ar@SD" tvg-name="Telemax" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telemax-ar.png" group-title="ARGENTINA",Telemax 26.3 - TDA 26.3
-https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="Net TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/net-tv-ar.png" group-title="ARGENTINA",Net TV 27.2 - TDA 27.2
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
@@ -47,7 +44,10 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" tvg-logo="https://cn247.tv/wp-content/uploads/2021/10/cropped-logo-rounded-247-270x270.png" group-title="ARGENTINA",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
-#EXTINF:-1 tvg-id="ElGarageTv.ar" tvg-name="El Garage TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-garage-tv-ar.png" group-title="ARGENTINA",El Garage TV
+#EXTINF:-1 tvg-id="MultivisionFederal.ar" tvg-name="Multivision Federal" tvg-logo="https://multivision.tv/wp-content/uploads/2025/08/cropped-icono-192x192.png" group-title="ARGENTINA",Multivision Federal
+https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
+
+#EXTINF:-1 tvg-id="ElGarage.ar" tvg-name="El Garage TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-garage-tv-ar.png" group-title="ARGENTINA",El Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8
 
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-name="Argentinisima Satelital" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/argentinisima-satelital-ar.png" group-title="ARGENTINA",Argentinísima Satelital
@@ -56,7 +56,7 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-name="Sony Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png" group-title="ARGENTINA",Sony Channel
 http://138.121.15.230:9002/SONY/index.m3u8
 
-#EXTINF:-1 tvg-id="TelemundoInternacional.ar" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telemundo-international-ar.png" group-title="ARGENTINA",Telemundo Internacional
+#EXTINF:-1 tvg-id="Telemundo.ar" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telemundo-international-ar.png" group-title="ARGENTINA",Telemundo Internacional
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/disney-channel-ar.png" group-title="ARGENTINA",Disney Channel
@@ -75,9 +75,6 @@ https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 
 # ===== Canais locais / provinciais =====
-#EXTINF:-1 tvg-name="Canal 2 Gualeguay" tvg-logo="https://canal2gualeguay.com.ar/wp-content/uploads/2020/08/logoc2gualeguay-x1.png" group-title="ARGENTINA",Canal 2 Gualeguay
-https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
-
 #EXTINF:-1 tvg-name="TVPP La Pampa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Televisi%C3%B3n_P%C3%BAblica_Pampeana_%28Logo_2022%29.png/500px-Televisi%C3%B3n_P%C3%BAblica_Pampeana_%28Logo_2022%29.png" group-title="ARGENTINA",TVPP La Pampa
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 
@@ -93,17 +90,21 @@ https://stream.arcast.net/mp/mp/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 34 San Juan" tvg-logo="https://graph.facebook.com/canal34hd/picture?type=large" group-title="ARGENTINA",Canal 34 San Juan
 https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal 79 Mar del Plata" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2025/10/canal79.webp" group-title="ARGENTINA",Canal 79 Mar del Plata
+#EXTINF:-1 tvg-name="Canal 79 Mar del Plata" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" group-title="ARGENTINA",Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
 
-#EXTINF:-1 tvg-name="Canal 79 Puan" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2025/10/canal79.webp" group-title="ARGENTINA",Canal 79 Puan
+#EXTINF:-1 tvg-name="Canal 79 Puan" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" group-title="ARGENTINA",Canal 79 Puan
 https://streamconex.com:19360/puan/puan.m3u8
 
-#EXTINF:-1 tvg-name="Canal 79 Santa Clara del Mar" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2025/10/canal79.webp" group-title="ARGENTINA",Canal 79 Santa Clara del Mar
+#EXTINF:-1 tvg-name="Canal 79 Santa Clara del Mar" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" group-title="ARGENTINA",Canal 79 Santa Clara del Mar
 https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
 
 #EXTINF:-1 tvg-id="Canal8MardelPlata.ar" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Canal_8_Mar_del_Plata_%28Logo_2022_-_2%29.png" group-title="ARGENTINA",Canal 8 Mar del Plata
 https://canal8mdq.unpocodeawita.workers.dev
+
+#EXTINF:-1 tvg-id="Canal10MardelPlata.ar" tvg-name="Canal 10 Mar del Plata" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Canal_10_Mar_del_Plata_nuevo_logo.png" group-title="ARGENTINA",Canal 10 Mar del Plata
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
+https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
 
 #EXTINF:-1 tvg-name="Catamarca TV" tvg-logo="https://catamarcartv.com/wp-content/uploads/2023/02/Logo-CatamarcaRTV.png" group-title="ARGENTINA",Catamarca TV
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
@@ -111,10 +112,10 @@ https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy (Telefe)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Canal_Siete_Jujuy_%28Logo_2026%29.png" group-title="ARGENTINA",Canal 7 Jujuy (Telefe)
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal 2 Posadas (Telefe)" tvg-logo="https://www.canal2misiones.com.ar/icon/favicon-96x96.png" group-title="ARGENTINA",Canal 2 Posadas (Telefe)
+#EXTINF:-1 tvg-name="Canal 2 Posadas (Telefe)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-2-posadas-ar.png" group-title="ARGENTINA",Canal 2 Posadas (Telefe)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 
-#EXTINF:-1 tvg-name="Canal 7 Santiago del Estero (Telefe)" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" group-title="ARGENTINA",Canal 7 Santiago del Estero (Telefe)
+#EXTINF:-1 tvg-name="Canal 7 Santiago del Estero" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" group-title="ARGENTINA",Canal 7 Santiago del Estero
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="RTN Neuquén" tvg-logo="https://www.rtnweb.gob.ar/wp-content/uploads/2024/10/cropped-IMG-20241010-WA0024-270x270.jpg" group-title="ARGENTINA",RTN (Neuquén)
@@ -129,7 +130,7 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-id="TelefeSantaFe.ar" tvg-name="Canal 5 Santa Fe" tvg-logo="https://www.c5sf.com/wp-content/uploads/2018/07/c5x1.png" group-title="ARGENTINA",Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Misiones Cuatro" tvg-logo="https://misionescuatro.com.ar/wp-content/uploads/2024/12/mnes4.png" group-title="ARGENTINA",Misiones Cuatro
+#EXTINF:-1 tvg-name="Misiones Cuatro" tvg-logo="https://misionescuatro.com.ar/wp-content/themes/misionescuatro/assets/img/logo-4-512.png" group-title="ARGENTINA",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 
 #EXTINF:-1 tvg-name="NG Federal" tvg-logo="https://www.ngfederal.ar/images/new-logo2.png" group-title="ARGENTINA",NG Federal
@@ -151,11 +152,8 @@ https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-name="Beats Radio" tvg-logo="https://www.google.com/s2/favicons?domain=beatsradio.com.ar&sz=128" group-title="ARGENTINA",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 
-#EXTINF:-1 tvg-name="Power Max Radio TV" tvg-logo="https://fmpowermax.com.ar/wp-content/uploads/2026/04/FM-Power-Max-Logo.png" group-title="ARGENTINA",Power Max Radio TV
+#EXTINF:-1 tvg-name="Power Max Radio TV" tvg-logo="https://fmpowermax.com.ar/wp-content/plugins/power-max-vivo/assets/FM-Power-Max_Logo_Color_01_horizontal-VIVO.webp" group-title="ARGENTINA",Power Max Radio TV
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 
-#EXTINF:-1 tvg-name="Radio Realpolitik" tvg-logo="https://realpolitik.com.ar/uploads/cliente/favicon/20250820111234_apple-icon-180x180.png" group-title="ARGENTINA",Radio Realpolitik
+#EXTINF:-1 tvg-name="Radio Realpolitik" tvg-logo="https://realpolitik.com.ar/uploads/cliente/touch-icons/touch-icon-192x192/20250820111234_apple-icon-180x180.png" group-title="ARGENTINA",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
-
-#EXTINF:-1 tvg-name="Radiocanal San Francisco" tvg-logo="https://radiocanal.com.ar/templates/radiocanal/assets/images/img_logo.png" group-title="ARGENTINA",Radiocanal San Francisco
-http://204.199.3.2/.m3u8
