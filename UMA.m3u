@@ -25,26 +25,9 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 
-#EXTINF:-1 tvg-id="V+TVI.pt" tvg-name="V+TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/vmaistvi.png" group-title="REALITY",V+TVI (Portugal) - canal da TVI
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
-
-#EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tviinternacional.png" group-title="REALITY",TVI Internacional (Portugal) - canal da TVI
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tviint.m3u8
-
-#EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/liv-fi.png" group-title="REALITY",Liv (Finlândia, lifestyle/reality)
-https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
-
-#EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, FTA) - reality/documentário
-https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother 2026 (estreia 27/12)
 https://live-fi.tvkaista.net/mtv3/live.m3u8
-
-#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - entretenimento/reality
-https://live-fi.tvkaista.net/sub/live.m3u8
-
-#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - entretenimento/reality
-https://live-fi.tvkaista.net/nelonen/live.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
