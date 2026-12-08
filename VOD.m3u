@@ -1349,3 +1349,38 @@ https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLANOCH/mp4/7/5/17963411
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CI/mp4/0/0/1796329615800.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343861
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46616_77587_12514.png?v=3&w=860" group-title="RTP",Bom Dia Portugal de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261208090118e244t0395.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/42993_66988_15884.png?v=3&w=860" group-title="RTP",Mundo Automóvel de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261208161006e288t6501d_lo.mp4,/h264/512x384/p14428/p14428_1_20261208161006e288t6501d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a05/48873_79078_7094.jpg?v=3&w=860" group-title="RTP",O Segredo dos Números de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261208161006e083t6416d_lo.mp4,/h264/512x384/p16566/p16566_1_20261208161006e083t6416d.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46712_77584_54941.png?v=3&w=860" group-title="RTP",24 Horas de 07 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261207000000e335t0170.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 07 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261207213554e339t1609.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48059_77630_17654.png?v=3&w=860" group-title="RTP",Notícias Noite 2ª Edição de 07 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261207235750e249t5416.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/43898_68733_66380.png?v=3&w=860" group-title="RTP",Conversas com Ciência de 07 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16228/p16228_1_20261207230957et7386.mp4,.urlset/master.m3u8
