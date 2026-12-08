@@ -1,8 +1,8 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 07/12/2026 22:30:03
-Total de canais: 17
+Data de extração: 08/12/2026 09:53:27
+Total de canais: 13
 ================================================================================
 
 1. Associar operadora
@@ -11,25 +11,25 @@ Total de canais: 17
 2. Autoclassificação etária: 12
 A12
 
-Lá Na Minha Terra
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews Edição das 18h
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-O Dono Do Lar
+Chapolin
 
-Ar Condicionado
+Buffalo Bill
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Amistoso Internacional Feminino De Futebol
 
-Tá Na Área
+Japão X Brasil - Okoyama,Japão
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Giro Da Rodada
@@ -37,69 +37,49 @@ Tá Na Área
 Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Premiere Retrô
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão 2017 - Flamengo X Chapecoense - Brasileirão - 22/06/2017
+Athletico-PR X Botafogo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Ao vivo
-
-Premiere no Globoplay
-   URL: https://globoplay.globo.com/premiere-2/ao-vivo/9553142/
-
-9. Ao vivo
-
-Premiere no Globoplay
-   URL: https://globoplay.globo.com/premiere-3/ao-vivo/9553149/
-
-10. Ao vivo
-
-Premiere no Globoplay
-   URL: https://globoplay.globo.com/premiere-4/ao-vivo/9553156/
-
-11. Ao vivo
-
-Premiere no Globoplay
-   URL: https://globoplay.globo.com/premiere-5/ao-vivo/9553163/
-
-12. Autoclassificação etária: livre
+8. Autoclassificação etária: livre
 AL
 
-Cozinha Prática Com Rita Lobo
+Sua Maravilhosa
 
-Ovo
+A Maravilhosa Que Canta e Encanta
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-13. Classificação etária: livre
-L
+9. Classificação etária: 12
+12
 
-Tropicaliente
+Força Do Querer, A
+
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-14. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2632
+Malhação - 1997
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
-15. Classificação etária: livre
+11. Classificação etária: livre
 L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Cachorro Da Sol
+Alarme Falso
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
-16. Sinal gratuito
+12. Sinal gratuito
 
 Ao vivo
 
 CBN Ao Vivo SP
    URL: https://globoplay.globo.com/cbn-sp/ao-vivo/9212712/
 
-17. Sinal gratuito
+13. Sinal gratuito
 
 Ao vivo
 
