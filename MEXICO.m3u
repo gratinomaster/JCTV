@@ -1,13 +1,17 @@
-#EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz"
-# MÉXICO — canais nacionais e locais verificados com FFmpeg em 07/12/2026.
-# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Las Estrellas 2.1, Imagen TV 3.1, TV Cuatro 4.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
+#EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+# MÉXICO — canais nacionais e locais verificados com FFmpeg em 08/12/2026.
+# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Azteca Uno 1.1, Las Estrellas 2.1, Imagen TV 3.1, TV Cuatro 4.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
 # IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais sem ID real ficam com tvg-id vazio.
-# Adicionados nesta atualização: Las Estrellas (TDT 2.1; feed em HTTPS verificado, com o logo da emissora na tela) e Multimedios/Canal 6 (TDT 6.1; endpoint oficial mdstrm em HTTPS, telejornal ao vivo conferido). São os dois canais novos de TV aberta.
-# Canal 5 (5.1) e Azteca 7 (7.1) não entraram: os únicos fluxos encontrados são espelhos HTTP instáveis ou exigem token/geobloqueio; não foi possível validar um HLS HTTPS confiável.
-# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta), Sistema Michoacano (barras SMPTE) e Nayarit Comunica (barras de teste).
+# Adicionados em 08/12/2026: Azteca Uno (TDT 1.1; feed em HTTPS verificado com vídeo e áudio) e TV Mar La Paz (canal regional de BCS; feed em HTTPS verificado). São os dois canais novos desta atualização; Las Estrellas (2.1) e Multimedios (6.1) foram os dois canais novos de TV aberta da atualização anterior.
+# Azteca Uno usa o ID Canal.Azteca.Uno.mx (MX1), que traz a grade real de hoje, inclusive "La granja VIP 2 24/7". O ID legado Azteca13.mx também corresponde ao mesmo sinal renomeado, mas o epg-mx entrega vários títulos vazios; AztecaUno.mx está sem títulos.
+# Canal 5 (5.1) e Azteca 7 (7.1) não entraram: os únicos fluxos funcionais são espelhos HTTP por IP (inseguros e instáveis) ou exigem token/geobloqueio; não foi possível validar um HLS HTTPS confiável.
+# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta), Sistema Michoacano (barras SMPTE), Nayarit Comunica (barras de teste) e B15 Fresnillo (404 em 08/12/2026; o espelho de B15 Zacatecas também responde 404).
 # O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
 # Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# EPG: epg-mx e epg-us em HTTPS; todos os tvg-id usados têm programação em 07/12/2026.
+# EPG: epg-mx, epg-us e MX1 em HTTPS; todos os tvg-id usados têm programas em 08/12/2026 (o ImagenTV.mx aparece com títulos vazios na fonte epg-mx, mas com faixas de horário).
+
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="MÉXICO",Azteca Uno (TDT 1.1)
+https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/Las_Estrellas_2020.webp" group-title="MÉXICO",Las Estrellas (TDT 2.1)
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
@@ -96,6 +100,9 @@ https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playl
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/6R0Bjx5f04h1WPVEd5DiGs7Iw72jhhy5jaJZEitiI1ZlxaEGoAkYGoLUrMsvahFVexMaG02cWQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Mar Puerto Vallarta
 https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/6R0Bjx5f04h1WPVEd5DiGs7Iw72jhhy5jaJZEitiI1ZlxaEGoAkYGoLUrMsvahFVexMaG02cWQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Mar La Paz
+https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/RL7daqvs0KmWx5jZqiCAtE4Q8RKBQVJ_glToGjSbbmhSOdHZInE5qE8IlXWfCsLZKLbiy_KJBQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",SICOM Televisión (Puebla)
 https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
 
@@ -137,9 +144,6 @@ https://srspsn.live/live/livestream.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/antenaFMTV/picture?width=512&height=512" group-title="MÉXICO",Antena TV
 https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://b15.com.mx/wp-content/uploads/2026/01/Icon-B15-Digital.png" group-title="MÉXICO",B15 Fresnillo
-https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logotipo_del_Sistema_Chiapaneco_de_Radio%2C_Televisi%C3%B3n_y_Cinematograf%C3%ADa.png/960px-Logotipo_del_Sistema_Chiapaneco_de_Radio%2C_Televisi%C3%B3n_y_Cinematograf%C3%ADa.png" group-title="MÉXICO",Canal 10 Chiapas
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
