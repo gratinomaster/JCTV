@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 08/12/2026 09:53:27
+Data de extração: 08/12/2026 23:07:37
 Total de canais: 13
 ================================================================================
 
@@ -14,54 +14,56 @@ A12
 Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-GloboNews Em Ponto
+3. GloboNews Em Pauta
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Classificação etária: 12
 12
 
-Chapolin
+Sessão Nostalgia - A Grande Família
 
-Buffalo Bill
+Consciência Limpa É Melhor Que Dinheiro No Bolso
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Amistoso Internacional Feminino De Futebol
+5. Ao vivo
 
-Japão X Brasil - Okoyama,Japão
+Superliga Masculina De Vôlei
+
+Suzano X Montes Claros
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Nfl
 
-Brasileirão 2026 - 38ª Rodada
+Kansas City Chiefs X Los Angeles Rams
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-PR X Botafogo
+Remo X Bahia
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Sua Maravilhosa
+Que Seja Doce
 
-A Maravilhosa Que Canta e Encanta
+Qual Doce Você Venderia No Parque
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: 10
+10
 
-Força Do Querer, A
+Escolha Do Público (Batalha De Novelas)
 
-A Força Do Querer
+O Cravo E A Rosa
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
 10
 
-Malhação - 1997
+Malhação Id
+
+Temp. 17 - Ep. 163
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Alarme Falso
+Tintas Magicas
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
