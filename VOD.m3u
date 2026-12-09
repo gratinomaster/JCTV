@@ -1384,3 +1384,68 @@ https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_202612
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16228/p16228_1_20261207230957et7386.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48034_77565_17888.jpg?v=3&w=860" group-title="RTP",Choque Ideológico - ep. 39
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16213/p16213_1_20261208230148e039t9986.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261208213145e336t4081.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261208220731e337t1142.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261208212552e340t6338.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261208211552et0411.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48564_79101_87581.png?v=3&w=860" group-title="RTP",Meteorologia Açores de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261208205953et0776.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261208204118e342t0285.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/47994_79086_94844.jpg?v=3&w=860" group-title="RTP",Jornal d´ África de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16533/p16533_1_20261208200149e182t3957.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48056_77581_40232.png?v=3&w=860" group-title="RTP",Jogo Político de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16196/p16196_1_20261208195743e206t9002.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/21220_78478_38084.jpg?v=3&w=860" group-title="RTP",Notícias das 19 (Madeira) de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/rtpmadeira19/rtpmadeira19_1_20261208192147e176t5796.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a14/48774_79908_50139.jpg?v=3&w=860" group-title="RTP",Uma História de Autonomia - 50 Anos - As Estradas da Liberdade - ep. 11
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16540/p16540_1_20261208225153e011t6876.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46618_77589_75229.png?v=3&w=860" group-title="RTP",Jornal da Tarde de 08 dez 2026
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261208135718e342t0327.mp4,.urlset/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil - Natal em Família
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261208161005e180t7913d_lo.mp4,/h264/512x384/p16075/p16075_1_20261208161005e180t7913d.mp4,.urlset/master.m3u8
