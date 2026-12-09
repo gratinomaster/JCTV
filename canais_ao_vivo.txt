@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 08/12/2026 23:07:37
+Data de extração: 09/12/2026 09:44:03
 Total de canais: 13
 ================================================================================
 
@@ -14,56 +14,56 @@ A12
 Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Em Pauta
+3. Ao vivo
+
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Classificação etária: 16
+16
 
-Sessão Nostalgia - A Grande Família
+O Verão Que Mudou A Minha Vida
 
-Consciência Limpa É Melhor Que Dinheiro No Bolso
+Caso de Amor
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Copa Do Brasil De Futebol
 
-Superliga Masculina De Vôlei
-
-Suzano X Montes Claros
+Grêmio X Palmeiras
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Giro Da Rodada
 
-Kansas City Chiefs X Los Angeles Rams
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Remo X Bahia
+Coritiba X Fluminense
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Autoclassificação etária: 12
+A12
 
-Que Seja Doce
+Dani-Se
 
-Qual Doce Você Venderia No Parque
+Sexo
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: 12
+12
 
-Escolha Do Público (Batalha De Novelas)
+Força Do Querer, A
 
-O Cravo E A Rosa
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Classificação etária: livre
+L
 
-Malhação Id
+Malhação - Múltipla Escolha
 
-Temp. 17 - Ep. 163
+Temp. - Ep. 2631
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Tintas Magicas
+Mau Magular
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
