@@ -1,14 +1,15 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-# MÉXICO — canais nacionais e locais verificados com FFmpeg em 08/12/2026.
-# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Azteca Uno 1.1, Las Estrellas 2.1, Imagen TV 3.1, TV Cuatro 4.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras estaduais/locais e feeds internacionais.
+# MÉXICO — canais nacionais e locais verificados com FFmpeg em 09/12/2026.
+# Ordem: canais nacionais de TV aberta conforme o line-up TDT (Azteca Uno 1.1, Las Estrellas 2.1, Imagen TV 3.1, TV Cuatro 4.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, ADN40 e Canal del Congreso 45.1), depois emissoras nacionais de notícias/entretenimento, emissoras estaduais/locais e feeds internacionais.
 # IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais sem ID real ficam com tvg-id vazio.
-# Adicionados em 08/12/2026: Azteca Uno (TDT 1.1; feed em HTTPS verificado com vídeo e áudio) e TV Mar La Paz (canal regional de BCS; feed em HTTPS verificado). São os dois canais novos desta atualização; Las Estrellas (2.1) e Multimedios (6.1) foram os dois canais novos de TV aberta da atualização anterior.
-# Azteca Uno usa o ID Canal.Azteca.Uno.mx (MX1), que traz a grade real de hoje, inclusive "La granja VIP 2 24/7". O ID legado Azteca13.mx também corresponde ao mesmo sinal renomeado, mas o epg-mx entrega vários títulos vazios; AztecaUno.mx está sem títulos.
-# Canal 5 (5.1) e Azteca 7 (7.1) não entraram: os únicos fluxos funcionais são espelhos HTTP por IP (inseguros e instáveis) ou exigem token/geobloqueio; não foi possível validar um HLS HTTPS confiável.
-# Removidos por estarem fora do ar ou exibindo apenas teste: TVP Los Mochis (sem vídeo), TV BUAP (403), Teleritmo (403), QOO/YUC SIPSE (barras SMPTE), Tele Yucatán (tela preta), Sistema Michoacano (barras SMPTE), Nayarit Comunica (barras de teste) e B15 Fresnillo (404 em 08/12/2026; o espelho de B15 Zacatecas também responde 404).
+# Adicionados em 09/12/2026: Canal 10 Durango (emissora estadual de Durango; feed HTTPS 1080p com vídeo e áudio) e UMTV (emissora local de Montemorelos/NL; feed HTTPS com vídeo e áudio). São os dois canais novos desta atualização.
+# Mexiquense TV 2: o segundo feed mexiquense (mexiquense2) mantém o nome descritivo. O vídeo exibe programação e marca Mexiquense (por exemplo, "Economía Mexiquense"), e não foi possível confirmar de forma independente o rótulo "AMX Noticias" usado por agregadores; por isso a renomeação não foi feita.
+# Removido em 09/12/2026: CreaLaTV (stream.crealatv.com/live.m3u8 responde 404; a emissora publica apenas página do YouTube, que não é link de transmissão).
+# Canal 5 (5.1), Azteca 7 (7.1) e Nu9ve (9.1) não entraram: os únicos fluxos públicos encontrados são espelhos HTTP por IP (inseguros e instáveis) ou exigem token/geobloqueio; não foi possível validar um HLS HTTPS confiável. Capital 21 também não respondeu em HTTPS neste ambiente.
 # O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
 # Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# EPG: epg-mx, epg-us e MX1 em HTTPS; todos os tvg-id usados têm programas em 08/12/2026 (o ImagenTV.mx aparece com títulos vazios na fonte epg-mx, mas com faixas de horário).
+# EPG: epg-mx, epg-us e MX1 em HTTPS. Todos os tvg-id usados têm programas em 09/12/2026, exceto ImagenTV.mx, que na fonte epg-mx aparece apenas com o bloco "No Data" desta noite (não há ID alternativo real para o canal nas fontes disponíveis).
+# Fontes: https://www.tvazteca.com/aztecauno/ ; https://www.televisa.com/canal5/ ; https://www.imagentv.com/ ; https://www.canalonce.mx/ ; https://canalcatorce.tv/ ; https://www.youtube.com/@TVUNAM ; https://canal22.org.mx/ ; https://www.adn40.mx/ ; https://www.canaldelcongreso.gob.mx/ ; https://www.scjn.gob.mx/ ; https://es.wikipedia.org/wiki/Mexiquense_Televisi%C3%B3n ; https://www.youtube.com/@canal10durango ; https://www.umtv.mx/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
 
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="MÉXICO",Azteca Uno (TDT 1.1)
 https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
@@ -66,6 +67,12 @@ https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="MÉXICO",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ksmpRE-KPDyZEJVev7ILvSWpmAAM3tVglywxVy-3zFNw=s900-c-k-c0x00ffffff-no-rj" group-title="MÉXICO",Canal 10 Durango (TV abierta local)
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/xZ1l-0obMSi6uOLzZ6BxtXx1KJ8im9wba29phM0JAPEXNyl3a7ueTch9MiS3GmMJDuWUgUbQ=s900-c-k-c0x00ffffff-no-rj" group-title="MÉXICO",UMTV (Montemorelos, NL)
+https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://tvcozumel.mx/wp-content/uploads/2025/09/logo-v1.png" group-title="MÉXICO",TV Cozumel (Canal 5)
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
@@ -129,9 +136,6 @@ https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://conectatv.com.mx/wp-content/uploads/2023/10/logo-conecta-tv-transp-e1728111064406.png" group-title="MÉXICO",Conecta TV
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://graph.facebook.com/CreaLaTV/picture?width=512&height=512" group-title="MÉXICO",CreaLaTV
-https://stream.crealatv.com/live.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.lobotv.com.mx/images/2023/01/24/el-lobo-prueba.png" group-title="MÉXICO",Lobo TV
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
