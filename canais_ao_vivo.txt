@@ -1,69 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 09/12/2026 09:44:03
+Data de extração: 10/12/2026 02:25:32
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: 16
+A16
 
-Por Você
+Cinema Especial: Verlust
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Em Ponto
-   URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
+Autoclassificação etária: 12
+A12
 
-4. Classificação etária: 16
-16
+Prêmio Multishow 2026 - Premiação
 
-O Verão Que Mudou A Minha Vida
-
-Caso de Amor
+Prêmio Multishow 2026
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Copa Do Brasil De Futebol
+4. Jornal das Dez
+   URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-Grêmio X Palmeiras
+5. Ao vivo
+
+Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Superliga Masculina De Vôlei
 
-Brasileirão 2026 - 38ª Rodada
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Coritiba X Fluminense
+Remo X Cruzeiro
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Classificação etária: 14
+14
 
-Dani-Se
+Que História É Essa, Porchat?
 
-Sexo
+Natuza Nery + Guta Stresser + Daniel Boaventura
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: 14
+14
 
-Força Do Querer, A
-
-A Força Do Querer
+Belíssima
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
+Malhação Id
 
-Temp. - Ep. 2631
+Temp. 17 - Ep. 165
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Mau Magular
+Ed Mort
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
