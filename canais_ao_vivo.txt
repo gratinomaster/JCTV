@@ -1,45 +1,47 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 10/12/2026 02:25:32
+Data de extração: 10/12/2026 17:44:45
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 16
-A16
+2. Ao vivo
 
-Cinema Especial: Verlust
+Autoclassificação etária: livre
+AL
+
+Jornal Hoje
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Autoclassificação etária: 12
-A12
-
-Prêmio Multishow 2026 - Premiação
-
-Prêmio Multishow 2026
-   URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
-
-4. Jornal das Dez
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
+
+4. Classificação etária: 14
+14
+
+Sessão Nostalgia - Toma Lá Da
+
+A Cinderela de Pato Branco
+   URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Troca De Passes
+Seleção sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Giro Da Rodada
 
-São José X Monte Carmelo
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Giro Da Rodada
 
-Remo X Cruzeiro
+Brasileirão - 15ª Rodada
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Classificação etária: 14
@@ -47,13 +49,13 @@ Remo X Cruzeiro
 
 Que História É Essa, Porchat?
 
-Natuza Nery + Guta Stresser + Daniel Boaventura
+Murilo Rosa + Joaquim Lopes + Lucas Rangel
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 14
-14
+9. Classificação etária: livre
+L
 
-Belíssima
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -61,7 +63,7 @@ Belíssima
 
 Malhação Id
 
-Temp. 17 - Ep. 165
+Temp. 17 - Ep. 166
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Ed Mort
+O Menino De Madeira
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
