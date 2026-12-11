@@ -1,61 +1,61 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 10/12/2026 17:44:45
+Data de extração: 11/12/2026 08:54:16
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 12
+A12
 
-Autoclassificação etária: livre
-AL
-
-Jornal Hoje
+Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Estúdio i
+Jornal GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 14
-14
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - Toma Lá Da
+Tvz Ao Vivo
 
-A Cinderela de Pato Branco
+Tvz Com Wanessa Camargo E Gominho - Encerramento (Ao Vivo)
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Paulistão F
 
-Seleção sportv
+São Paulo X Palmeiras - Semifinal - Jogo Ida
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Nfl
 
-Brasileirão 2026 - 38ª Rodada
+Buffalo Bills X New England Patriots - Semana 13
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Giro Da Rodada
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão - 15ª Rodada
+Athletico-PR X Mirassol
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 14
-14
+8. Autoclassificação etária: 10
+A10
 
-Que História É Essa, Porchat?
+Food Truck - A Batalha
 
-Murilo Rosa + Joaquim Lopes + Lucas Rangel
+Pastel De Rua
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Autoclassificação etária: 14
+A14
 
-O Profeta
+Maria Mercedes
+
+Capítulo 46
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -63,7 +63,7 @@ O Profeta
 
 Malhação Id
 
-Temp. 17 - Ep. 166
+Temp. 17 - Ep. 168
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Menino De Madeira
+Adeus, Bóris!
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
