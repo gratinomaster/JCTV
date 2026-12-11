@@ -1,10 +1,10 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-# JAPÃO — revisado em 10/12/2026. Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas e testadas em navegador. Todos os 72 tvg-ids existem no guides.xml com programação em 10/12/2026 (nenhum id inventado).
-# Testes com ffmpeg em 10/12/2026: os 72 links decodificam vídeo. Identidade conferida pelo primeiro frame + grade do dia (ex.: NHK大阪 = えぇトコ 五條市; 日テレ = ぐるナイ; フジ = 珍プレー好プレー大賞2026; NatGeo = スゴ腕どうぶつドクター).
-# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur). Substituídos os logos antigos de 読売テレビ e キッズステーション.
-# Adicionados: ナショナル ジオグラフィック e 時代劇専門チャンネル, ambos do mesmo provedor dos canais CS já presentes e conferidos com a grade do dia.
+# JAPÃO — revisado em 12/12/2026. Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
+# EPG: as 4 fontes HTTPS existentes foram preservadas. 3 fontes foram baixadas e validadas; todos os 74 tvg-ids existem no guides.xml com programação em 12/12/2026 (nenhum id inventado). A fonte kai-epg.xml segue no cabeçalho, mas responde com desafio Cloudflare (HTTP 403 / "Just a moment...") e não pôde ser validada por curl nem por navegador headless.
+# Testes com ffmpeg em 12/12/2026: os 74 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: フジテレビNEXT = フジサンケイクラシック黄金伝説 #1; ファミリー劇場 = 検事 沢木正夫 殺意の分岐点).
+# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur).
+# Adicionados: フジテレビNEXT e ファミリー劇場, ambos do mesmo provedor dos canais CS já presentes, com watermark/frame e EPG do dia conferidos.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
@@ -125,11 +125,17 @@ http://103.255.250.188:5002/cs10.m3u8?channel=zhongying&gid=cs10&token=guoziyun
 #EXTINF:-1 tvg-id="ホームドラマチャンネル_jp" tvg-name="ホームドラマチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-141-400x400.png" group-title="JAPÃO",ホームドラマチャンネル
 http://103.255.250.188:5002/cs05.m3u8?channel=zhongying&gid=cs05&token=guoziyun
 
+#EXTINF:-1 tvg-id="ファミリー劇場_jp" tvg-name="ファミリー劇場" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-157-400x400.png" group-title="JAPÃO",ファミリー劇場
+http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
+
 #EXTINF:-1 tvg-id="日本映画専門チャンネル_jp" tvg-name="日本映画専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-125-400x400.png" group-title="JAPÃO",日本映画専門チャンネル
 http://103.255.250.188:5002/bs23.m3u8?channel=zhongying&gid=bs23&token=guoziyun
 
 #EXTINF:-1 tvg-id="時代劇専門チャンネル_jp" tvg-name="時代劇専門チャンネル" tvg-logo="https://www.jidaigeki.com/common/img/ogp2019.png" group-title="JAPÃO",時代劇専門チャンネル
 http://103.255.250.188:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
+
+#EXTINF:-1 tvg-id="フジテレビNEXT_jp" tvg-name="フジテレビNEXT" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-137-400x400.png" group-title="JAPÃO",フジテレビNEXT
+http://103.255.250.188:5002/cs26.m3u8?channel=zhongying&gid=cs26&token=guoziyun
 
 #EXTINF:-1 tvg-id="ディズニー・チャンネル_jp" tvg-name="Disney Channel" tvg-logo="https://lumiere-a.akamaihd.net/v1/images/tv_dc_logo_2a392203.png" group-title="JAPÃO",Disney Channel
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
