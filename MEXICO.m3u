@@ -1,19 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-mx.xml.gz,https://iptv-epg.org/files/epg-us.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-# MÉXICO — canais nacionais e locais verificados com FFmpeg em 12/12/2026.
-# Ordem: TV aberta conforme o line-up TDT (Azteca Uno 1.1, Las Estrellas 2.1, Imagen TV 3.1, Multimedios 6.1, Canal Once 11.1, Canal 14 14.1, TV UNAM 20.1, Canal 22 22.1, TVMÁS 26.1 em Veracruz e Canal del Congreso 45.1), depois o canal educativo nacional Canal 15 ILCE, notícias/entretenimento, emissoras estaduais/locais e feeds internacionais. O canal 26.1 é serviço estadual de TV aberta, não rede nacional.
-# IDs de EPG usados apenas quando o canal existe de fato na grade (MX ou US); canais sem ID real ficam com tvg-id vazio.
-# Adicionados em 12/12/2026: Canal 15 ILCE (canal educativo nacional; feed HTTPS com vídeo e áudio) e CB TV Michoacán (Morelia, emissora regional; feed HTTPS com vídeo e áudio). Nenhum dos dois tem tvg-id real nas fontes epg-mx/MX1; por isso o campo fica vazio, sem invenção.
-# Removido em 12/12/2026: Capital 21 (CDMX, TV abierta 21.1) — o host video.cdmx.gob.mx não respondeu (timeout tanto em /hls/stream.m3u8 quanto em /redes/stream.m3u8) e não foi encontrado HLS público substituto.
-# Mantido de 09/12/2026: UMTV (emissora local de Montemorelos/NL; feed HTTPS com vídeo e áudio). SIPSE TV (Mérida, Yucatán, TDT 8.1) e Canal 26 Aguascalientes (VA+/XHCGA-TDT, TDT 26.1) seguem sem tvg-id real nas fontes epg-mx/MX1.
-# TV Cuatro é a emissora estadual de Guanajuato (TDT 4.1 no estado), não o Canal 4 nacional; por isso ficou na seção de canais estaduais/locais com o nome corrigido.
-# Mexiquense TV 2: o segundo feed mexiquense (mexiquense2) mantém o nome descritivo. O vídeo exibe programação e marca Mexiquense (por exemplo, "Economía Mexiquense"), e não foi possível confirmar de forma independente o rótulo "AMX Noticias" usado por agregadores; por isso a renomeação não foi feita.
-# Removido em 09/12/2026: CreaLaTV (stream.crealatv.com/live.m3u8 responde 404; a emissora publica apenas página do YouTube, que não é link de transmissão).
-# Canal 5 (5.1), Azteca 7 (7.1) e Nu9ve (9.1) foram testados novamente em 12/12/2026 e continuam fora: os fluxos oficiais exigem token/geobloqueio e os únicos espelhos públicos são HTTP por IP (inseguros e instáveis). O link público do Azteca 7 (dai.google.com) responde 404, e a lista oficial akamaized responde 403. Nenhum HLS HTTPS confiável foi validado, e links de página HTML/player não entram no M3U.
-# O stream antigo do Milenio (mdstrm) foi substituído pelo feed Pluto TV verificado, com o logo "M" do Milenio.
-# Logos em PNG, WEBP ou JPEG por HTTPS; sem vetores e sem i.imgur.com. Todos os logos usados responderam com imagem válida em 12/12/2026.
-# EPG: epg-mx, epg-us e MX1 em HTTPS. Todos os tvg-id usados têm programas em 12/12/2026, incluindo ImagenTV.mx (a fonte epg-mx já traz a grade de hoje). Canais sem ID real permanecem sem tvg-id.
-# Testes FFmpeg em 12/12/2026: todos os links abaixo decodificaram vídeo e áudio.
-# Fontes: https://www.tvazteca.com/aztecauno/ ; https://www.televisa.com/canal5/ ; https://www.imagentv.com/ ; https://www.canalonce.mx/ ; https://canalcatorce.tv/ ; https://www.ilce.edu.mx/index.php/radio-y-tv ; https://www.youtube.com/@TVUNAM ; https://canal22.org.mx/ ; https://www.adn40.mx/ ; https://www.canaldelcongreso.gob.mx/ ; https://www.scjn.gob.mx/ ; https://es.wikipedia.org/wiki/Mexiquense_Televisi%C3%B3n ; https://www.umtv.mx/ ; https://ryta.com.mx/ ; https://es.wikipedia.org/wiki/XHCGA-TDT ; https://www.sipse.com/ ; https://corporativo.sipse.com/television/ ; https://cbtelevision.com.mx/ ; https://www.tvmas.mx/ ; https://www.rtv.org.mx/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
+
 
 # --- TV aberta (line-up TDT) ---
 
