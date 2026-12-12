@@ -1,61 +1,56 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 11/12/2026 08:54:16
+Data de extração: 12/12/2026 02:09:42
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
-
-Lá Na Minha Terra
+2. Globo Repórter
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-Jornal GloboNews
+3. Jornal das Dez
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Tvz Ao Vivo
+Tô De Graça
 
-Tvz Com Wanessa Camargo E Gominho - Encerramento (Ao Vivo)
+Elemento Surpresa
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Paulistão F
+5. Ao vivo
 
-São Paulo X Palmeiras - Semifinal - Jogo Ida
+Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Superliga Masculina De Vôlei
 
-Buffalo Bills X New England Patriots - Semana 13
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-PR X Mirassol
+Bragantino X Corinthians
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: 10
 A10
 
-Food Truck - A Batalha
+Eliana
 
-Pastel De Rua
+Xuxa e Família
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 12
+12
 
-Maria Mercedes
+Força Do Querer, A
 
-Capítulo 46
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -63,7 +58,7 @@ Capítulo 46
 
 Malhação Id
 
-Temp. 17 - Ep. 168
+Temp. 17 - Ep. 169
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +66,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Adeus, Bóris!
+O Redemoinho
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
