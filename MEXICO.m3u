@@ -6,6 +6,13 @@
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="MÉXICO",Azteca Uno (TDT 1.1)
 https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="102" tvg-id="LasEstrellas.mx@SD" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lasestrellas-mx.png" group-title="Abiertos",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal5-mx.png" group-title="MÉXICO",Canal 5
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-chno="107" tvg-id="Azteca7.mx@SD" tvg-name="Azteca 7" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/azteca7-mx.png" group-title="MÉXICO",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+
 #EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/Las_Estrellas_2020.webp" group-title="MÉXICO",Las Estrellas (TDT 2.1)
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 
@@ -167,3 +174,72 @@ https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.ggpht.com/ahOsoPf1VnBPRPRcI1hV08fmNJ-MYMeMzHGaSLBlW8TwEOesHbVzsNn5ST48pSBaV3-VuoQq1sQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="MÉXICO",TV Migrante
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="407" tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/golden-mx.png" group-title="MÉXICO",Golden
+http://181.224.200.5:2277/play/a0do/index.m3u8
+#EXTINF:-1 tvg-chno="409" tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenedge-mx.png" group-title="MÉXICO",Golden Edge
+http://181.224.200.5:2277/play/a0bd/index.m3u8
+#EXTINF:-1 tvg-chno="415" tvg-id="TNTLatinAmerica.us@Center" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntlatinamerica-us.png" group-title="MÉXICO",TNT
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1 tvg-chno="416" tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinecanal-us.png" group-title="MÉXICO",Cinecanal
+https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
+#EXTINF:-1 tvg-chno="417" tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinemaxlatinamerica-us.png" group-title="MÉXICO",Cinemax
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+#EXTINF:-1 tvg-chno="418" tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/space-ar.png" group-title="MÉXICO",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-chno="419" tvg-id="AMCLatinAmerica.us@Panregional" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/419-cdbd5044ea0d.png" group-title="MÉXICO",AMC
+https://cdnbarinas.tvzamora.com/amc/index.m3u8
+#EXTINF:-1 tvg-chno="420" tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/studiouniversallatinamerica-us.png" group-title="MÉXICO",Studio Universal
+http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
+#EXTINF:-1 tvg-chno="421" tvg-id="TCMLatinAmerica.us@Chile" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tcmlatinamerica-us.png" group-title="MÉXICO",TCM
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-chno="423" tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonymovieslatinamerica-us.png" group-title="MÉXICO",Sony Movies
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+#EXTINF:-1 tvg-chno="424" tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multipremier-mx.png" group-title="MÉXICO",MultiPremier
+http://168.196.127.137:6001/play/a08n/index.m3u8
+#EXTINF:-1 tvg-chno="427" tvg-id="FilmArts.ar@Panregional" tvg-name="Film&Arts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/filmarts-ar.png" group-title="MÉXICO",Film&Arts
+https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
+#EXTINF:-1 tvg-chno="450" tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbo2latinamerica-us.png" group-title="MÉXICO",HBO 2
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-chno="453" tvg-id="HBOLatinAmerica.us@HD" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbolatinamerica-us.png" group-title="MÉXICO",HBO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+#EXTINF:-1 tvg-chno="458" tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbopluslatinamerica-us.png" group-title="MÉXICO",HBO Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
+#EXTINF:-1 tvg-chno="460" tvg-id="HBOFamilyLatinAmerica.us@HD" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbofamilylatinamerica-us.png" group-title="MÉXICO",HBO Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
+#EXTINF:-1 tvg-chno="462" tvg-id="HBOSignatureLatinAmerica.us@SD" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/462-a831b11183c6.png" group-title="MÉXICO",HBO Signature
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
+#EXTINF:-1 tvg-chno="472" tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="HBO Pop" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/472-b520bde2237d.png" group-title="MÉXICO",HBO Pop
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+#EXTINF:-1 tvg-chno="476" tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/476-65f3d31b90a1.png" group-title="MÉXICO",HBO Xtreme
+http://181.78.61.202:8000/play/a02a
+#EXTINF:-1 tvg-chno="482" tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenpremier2-mx.png" group-title="MÉXICO",Golden Premier 2
+http://181.189.142.237:40000/play/a08r
+#EXTINF:-1 tvg-chno="501" tvg-id="SkySports1.mx@SD" tvg-name="SKY Sports 1" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/skysports1-mx.png" group-title="MÉXICO",SKY Sports 1
+http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-chno="547" tvg-id="TUDN.mx@SD" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tudn-mx.png" group-title="MÉXICO",TUDN
+http://186.33.3.130:5000/play/TUDN/index.m3u8
+#EXTINF:-1 tvg-chno="548" tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espnlatinamerica-us.png" group-title="MÉXICO",ESPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager
+https://lilac29.pontiscloud.com/api/stream/CLI-1792597083798/espn_1/index.m3u8
+#EXTINF:-1 tvg-chno="551" tvg-id="ESPN2LatinAmerica.us@CentralAmerica" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn2latinamerica-us.png" group-title="MÉXICO",ESPN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager
+https://lilac19.pontiscloud.com/live/gt/ESPN2/index.m3u8
+#EXTINF:-1 tvg-chno="553" tvg-id="FOXElSalvador.sv@HD" tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/553-f82e6a1cdbb4.png" group-title="MÉXICO",FOX
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-chno="562" tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn3latinamerica-us.png" group-title="MÉXICO",ESPN 3
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-chno="563" tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn4latinamerica-us.png" group-title="MÉXICO",ESPN 4
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-chno="564" tvg-id="ESPN5LatinAmerica.us@South" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn5latinamerica-us.png" group-title="MÉXICO",ESPN 5
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 tvg-chno="565" tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn6latinamerica-us.png" group-title="MÉXICO",ESPN 6
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-chno="572" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium Chile" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="MÉXICO",TNT Sports Premium Chile
+http://181.78.79.131:8000/play/a0q9
