@@ -1,10 +1,11 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
 # JAPÃO — revisado em 12/12/2026. Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas. 3 fontes foram baixadas e validadas; todos os 74 tvg-ids existem no guides.xml com programação em 12/12/2026 (nenhum id inventado). A fonte kai-epg.xml segue no cabeçalho, mas responde com desafio Cloudflare (HTTP 403 / "Just a moment...") e não pôde ser validada por curl nem por navegador headless.
-# Testes com ffmpeg em 12/12/2026: os 74 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: フジテレビNEXT = フジサンケイクラシック黄金伝説 #1; ファミリー劇場 = 検事 沢木正夫 殺意の分岐点).
-# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur).
-# Adicionados: フジテレビNEXT e ファミリー劇場, ambos do mesmo provedor dos canais CS já presentes, com watermark/frame e EPG do dia conferidos.
+# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). As 3 primeiras foram baixadas e validadas em 12/12/2026; todos os 74 tvg-ids existem no guides.xml com programação para hoje (nenhum id inventado). A fonte kai-epg.xml continua no cabeçalho, mas responde com desafio Cloudflare (HTTP 403 / "Just a moment...") por curl e por navegador headless, portanto não pôde ser validada.
+# Testes com ffmpeg em 12/12/2026 (a partir de 21h JST): os 74 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: フジテレビ = 有吉弘行のスキマ芸能ニュースアワード; TOKYO MX1 = 音ボケPOPS; テレビ朝日/ABC = フィギュアGPファイナル; BSテレ東 = 卓球WTTファイナルズ).
+# Corrigidos: フジテレビ e TOKYO MX1 agora usam feeds ao vivo do mesmo provedor dos demais canais de Tóquio (os links anteriores exibiam conteúdo fora da grade/FAST sem correspondência com o EPG).
+# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur); conferidos visualmente contra o nome de cada canal.
+# Adicionados: フジテレビNEXT e ファミリー劇場, ambos do mesmo estilo dos canais CS já presentes, com frame/watermark e EPG do dia conferidos.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
@@ -28,12 +29,11 @@ https://tbs5.mov3.co/hls/tbs.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
-#EXTINF:-1 tvg-id="フジテレビ_jp" tvg-name="フジテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" http-referrer="https://mov3.co/" group-title="JAPÃO",フジテレビ
-#EXTVLCOPT:http-referrer=https://mov3.co/
-https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="フジテレビ_jp" tvg-name="フジテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="JAPÃO",フジテレビ
+http://103.255.250.188:5002/gd05.m3u8?channel=zhongying&gid=gd05&token=guoziyun
 
 #EXTINF:-1 tvg-id="TOKYO・MX_jp" tvg-name="TOKYO MX1" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7E87-091-400x400.png" group-title="JAPÃO",TOKYO MX1
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
+http://103.255.250.188:5002/gd08.m3u8?channel=zhongying&gid=gd08&token=guoziyun
 
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
