@@ -8,6 +8,9 @@
 # Logos oficiais em PNG/JPEG por HTTPS; sem SVG e sem hospedagem de imagens bloqueada. O logo da TV Universal é a marca oficial da Igreja Universal, sua mantenedora, pois não foi localizado um asset isolado "TV Universal" acessível.
 # Fontes: https://www.universal.org/ ; https://www.univervideo.com/ ; https://a12.com/tv/ ; https://www.redevida.com.br/ ; https://iptv-org.github.io/ ; https://epgshare01.online/
 
+#EXTINF:-1 tvg-id="" tvg-name="TV Universal", UNIVERSAL AO VIVO
+https://index.akamaized.net/hls/live/2098925/templo/master.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/chunklist.m3u8
 
