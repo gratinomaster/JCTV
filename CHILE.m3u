@@ -1,10 +1,11 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz"
 # CHILE — TV aberta de Santiago em ordem do line-up TDT: 4.1 La Red, 5.1 TV+, 5.3 UCV TV, 7.1 TVN, 9.1 Mega, 9.2 Mega 2, 11.1 Chilevisión, 13.1 Canal 13, 14.2 Tevex e 15.1 Enlace BPB; na sequência, notícias, regionais e música.
-# Em 13/12/2026 o link antigo da Chilevisión (181.78.88.113:9800) retornava 403; substituído pelo relay 15.204.246.24, testado em ffmpeg.
-# Adicionados em 13/12/2026: Canal 13 (13.1) e TV+ (5.1), ambos TV aberta e com HLS verificado. TV+ não possui tvg-id nos EPGs existentes.
-# Tevex corrigido para 14.2; Enlace BPB e Vía X com nomes corrigidos; Mega 2 com logo atual (2022). Nenhum canal de reprises de temporadas antigas.
+# Em 13/12/2026 os relays antigos da Chilevisión (181.78.88.113:9800) e do Canal 13 (15.204.246.24:8080) retornavam 403; substituídos por 186.33.57.100 (a13e e a1yh), testados em ffmpeg. Os redirects oficiais DAI respondem 200 no master, mas os segmentos .ts retornam 403, então não foram usados.
+# Adicionados em 13/12/2026: TVU e Canal 9 Bío Bío, canais regionais de TV aberta, ambos com HLS verificado e programação de hoje no EPG epg-cl.
+# Tevex corrigido para 14.2; Enlace BPB e Vía X com nomes corrigidos; logo do Mega 2 trocado por JPEG oficial da Mega. Nenhum canal de reprises de temporadas antigas.
 # EPG: epg-cl (iptv-epg) e CL1 (epgshare01), ambos HTTPS; todos os tvg-id usados têm programação em 13/12/2026.
-#EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/La_Red_wordmark.svg/330px-La_Red_wordmark.svg.png" group-title="CHILE - TV Aberta" tvg-chno="4.1",La Red
+# Logos em PNG ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
+#EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" tvg-logo="https://iptv-epg.org/images/-fj9SLlX9-HlWIE_f4xvGFc3sZDo4G4DECdxCvWSyRPTl9mavQcWnnsRRvux5ylYDqjmgFlZlC3zsj4cl1vz-zqQ_U1TCq90KxBrB90" group-title="CHILE - TV Aberta" tvg-chno="4.1",La Red
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-name="TV+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/TV%2B_%282018%29.png" group-title="CHILE - TV Aberta" tvg-chno="5.1",TV+
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
@@ -14,12 +15,12 @@ https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8
 https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-id="Mega.cl" tvg-name="Mega" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/logo-mega-.png" group-title="CHILE - TV Aberta" tvg-chno="9.1",Mega
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Mega 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logotipo_de_Mega_2_%282022%29.svg/330px-Logotipo_de_Mega_2_%282022%29.svg.png" group-title="CHILE - TV Aberta" tvg-chno="9.2",Mega 2
+#EXTINF:-1 tvg-name="Mega 2" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/meta/senal-mega-2-rrss.jpg" group-title="CHILE - TV Aberta" tvg-chno="9.2",Mega 2
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="Chilevision.cl" tvg-name="Chilevisión" tvg-logo="https://iptv-epg.org/images/KVJI8H1Mt-VVIWzDW7uMtp5t5SE5evJfhSnK8mVVOLyH9GwpRNebO10-f16PpOqBevY7xmR1YpscJOd5MqV4N9vdszzkvRuTyAXxXlUcHYfkqiQ" group-title="CHILE - TV Aberta" tvg-chno="11.1",Chilevisión
-http://15.204.246.24:8080/CHVHD/index.m3u8
+http://186.33.57.100:8000/play/a13e/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.cl" tvg-name="Canal 13" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/canal13-cl.png" group-title="CHILE - TV Aberta" tvg-chno="13.1",Canal 13
-http://15.204.246.24:8080/Canal13HD/index.m3u8
+http://186.33.57.100:8000/play/a1yh/index.m3u8
 #EXTINF:-1 tvg-name="Tevex" tvg-logo="https://tevex.cl/brand/tevex-metadata.jpeg" group-title="CHILE - Negocios" tvg-chno="14.2",Tevex
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 tvg-id="EnlaceTBN.cl" tvg-name="Enlace BPB" tvg-logo="https://iptv-epg.org/images/S1n20JrW69OwXj663DJEzSTf8yKNTuc6BI_yDh22khV07G1evNzXJoCbHORPnqrsFVMls6gbLLzpPx8LEjLm0l-RYPv-LOJvjLHS2524nE4x" group-title="CHILE - TV Aberta" tvg-chno="15.1",Enlace BPB
@@ -34,5 +35,9 @@ https://redirector.dps.live/hls/itv/playlist.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Holvoet TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nudAMF0JIradgKHKoUbiuHPe8O1XInEHV_zEu4PF0=s900-c-k-c0x00ffffff-no-rj" group-title="CHILE - Regional" tvg-chno="49",Holvoet TV
 https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVU.cl" tvg-name="TVU" tvg-logo="https://iptv-epg.org/images/HAMfA9ibv8KrlTosFgk-TPI4JtY-9YrS0FGzlqfCrnoEAYVIQBg5tSN28BJ2YqYijDibHAsyZju-irDXwrswVR1NqGDOrp2GAr94" group-title="CHILE - Regional",TVU
+https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal9BioBio.cl" tvg-name="Canal 9 Bío Bío" tvg-logo="https://iptv-epg.org/images/ALOcZ2wDFGBN2iaGFvORdpJF7t5Pew60blIYb3rY2e0pwV_NkbfBIsnRQ11CV0GzXKL_RroFyL-3saH-lee8QPoAa7pBAgQbUnBKzlyjL-ZUM7pQ" group-title="CHILE - Regional",Canal 9 Bío Bío
+https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ViaX.cl" tvg-name="Vía X" tvg-logo="https://iptv-epg.org/images/RbdLjQWdo-ZaQ03dAAVNTjTkPlfiCJ9I3qVyiojTPM28KLzKMIbT1fBcolYGAiV4snxik0G2DD-JH-0mTiYbhJBLrS5iTKWeuDhP5Q" group-title="CHILE - Musica",Vía X
 http://45.170.130.224:8000/play/a025/index.m3u8
