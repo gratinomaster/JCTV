@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
-#EXTINF:-1 tvg-id="TelevisionPublica.ar@SD" tvg-name="Television Publica Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/500px-Canal_7_Argentina.svg.png" group-title="ARGENTINA",TV Pública 23.1 - TDA 23.1
+#EXTINF:-1 tvg-id="TelevisionPublica.ar@SD" tvg-name="Canal 7 (TV Pública)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/500px-Canal_7_Argentina.svg.png" group-title="ARGENTINA",Canal 7 23.1 - TDA 23.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
 https://g5.vxral-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
@@ -9,7 +9,7 @@ https://g5.vxral-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-200
 #EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-26-ar.png" group-title="ARGENTINA",Canal 26 HD 24.2 - TDA 24.2
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1 tvg-id="France24enEspañol.ar" tvg-name="France 24 en Español" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png" group-title="ARGENTINA",France 24 en Español 24.3 - TDA 24.3
+#EXTINF:-1 tvg-id="France24enEspañol.ar" tvg-name="France 24 en Español" tvg-logo="https://images.open-epg.com/x973.png" group-title="ARGENTINA",France 24 en Español 24.3 - TDA 24.3
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8
 
 #EXTINF:-1 tvg-name="UNIFE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/UNIFE.jpg" group-title="ARGENTINA",UNIFE 25.1 - TDA 25.1
@@ -76,13 +76,10 @@ https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?dev
 #EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-canal-ar.png" group-title="ARGENTINA",Cinecanal
 https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
 
-#EXTINF:-1 tvg-name="Caras TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDnPL2eKfy3StziNjSto4KYAK1WXjOgrBJV2OExIsGDYNGe9Cx7XVCztTS3ZgpuLKX1qCfz77hFhQhvK-xQE-e9x-qBxut47PFA_i8t0yCxPSNFKDKFhnY79JQB4AIgrmD9JqSAAcTLuM12QiVbhS2kLoQOlDu2Ba7H9qLT15ApWNSMVSOFxiafH1m5EE/s320/carastv.png" group-title="ARGENTINA",Caras TV
-https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Orbe 21" tvg-logo="https://graph.facebook.com/canalorbe21/picture?type=large" group-title="ARGENTINA",Orbe 21
+#EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Orbe 21" tvg-logo="https://images.open-epg.com/16782269.png" group-title="ARGENTINA",Orbe 21
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalLuz.ar@SD" tvg-name="Canal Luz" tvg-logo="https://graph.facebook.com/canalluz/picture?type=large" group-title="ARGENTINA",Canal Luz
+#EXTINF:-1 tvg-id="CanalLuz.ar@SD" tvg-name="Canal Luz" tvg-logo="https://images.open-epg.com/25749.png" group-title="ARGENTINA",Canal Luz
 https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 22" tvg-logo="https://canal22web.com/wp-content/uploads/2024/05/LOGO-CANAL-REBORDE-BLANCO-1.2.png" group-title="ARGENTINA",Canal 22
@@ -103,6 +100,9 @@ https://stream.arcast.net/mp/mp/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 34 San Juan" tvg-logo="https://graph.facebook.com/canal34hd/picture?type=large" group-title="ARGENTINA",Canal 34 San Juan
 https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Telesol (Canal 5 San Juan)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tls-telesol-ar.png" group-title="ARGENTINA",Telesol (Canal 5 San Juan)
+https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 79 Mar del Plata" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" group-title="ARGENTINA",Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
@@ -126,7 +126,10 @@ https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-name="Canal 7 Santiago del Estero" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" group-title="ARGENTINA",Canal 7 Santiago del Estero
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal 7 Salta" tvg-logo="https://graph.facebook.com/canal7saltatv/picture?type=large" group-title="ARGENTINA",Canal 7 Salta
+#EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="Telefe Tucumán (El Ocho)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-ocho-tv-ar.png" group-title="ARGENTINA",Telefe Tucumán (El Ocho)
+https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
+
+#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="Canal 7 Salta (Telefe)" tvg-logo="https://graph.facebook.com/canal7saltatv/picture?type=large" group-title="ARGENTINA",Canal 7 Salta
 https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8
 
 #EXTINF:-1 tvg-name="RTN Neuquén" tvg-logo="https://www.rtnweb.gob.ar/wp-content/uploads/2024/10/cropped-IMG-20241010-WA0024-270x270.jpg" group-title="ARGENTINA",RTN (Neuquén)
