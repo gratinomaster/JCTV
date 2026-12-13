@@ -89,7 +89,7 @@ https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/P
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 
 # ===== Canais locais / provinciais =====
-#EXTINF:-1 tvg-name="Catamarca TV" tvg-logo="https://catamarcartv.com/wp-content/uploads/2023/02/Logo-CatamarcaRTV.png" group-title="ARGENTINA",Catamarca TV
+#EXTINF:-1 tvg-name="Catamarca TV" tvg-logo="https://catamarcartv.com/wp-content/uploads/2023/02/Logo-CatamarcaRTV.png" group-title="ARGENTINA",Catamarca TV - AFILIADA TV PUBLICA ARGENTINA
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 
 #EXTINF:-1 tvg-name="TVPP La Pampa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Televisi%C3%B3n_P%C3%BAblica_Pampeana_%28Logo_2022%29.png/500px-Televisi%C3%B3n_P%C3%BAblica_Pampeana_%28Logo_2022%29.png" group-title="ARGENTINA",TVPP La Pampa
