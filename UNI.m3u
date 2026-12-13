@@ -9,7 +9,7 @@
 # Fontes: https://www.universal.org/ ; https://www.univervideo.com/ ; https://a12.com/tv/ ; https://www.redevida.com.br/ ; https://iptv-org.github.io/ ; https://epgshare01.online/
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist.m3u8
