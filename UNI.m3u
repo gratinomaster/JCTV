@@ -1,3 +1,18 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="TVUniversal.br@SD",TV Universal (480p)
-https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/chunklist_af6b9611-5e95-47bb-bfe6-b6e312c43ab1.m3u8
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz"
+# UNI — TV Universal (Igreja Universal do Reino de Deus) e emissoras religiosas de TV aberta no Brasil.
+# TV Universal fica com tvg-id vazio porque não há identificador real desse sinal nas fontes BR1/BR2. As entradas "Universal.TV.br", "Universal.Channel.br" e "Studio.Universal.br" são do canal pago Universal TV, da NBCUniversal, e não do sinal da IURD; por isso não foram usadas. Nenhum ID foi inventado.
+# Adicionados em 13/12/2026: TV Aparecida e Rede Vida, duas emissoras religiosas de TV aberta, com HLS HTTPS verificado com FFmpeg e programação de hoje no EPG.
+# Ordem: TV Universal (sinal da igreja) e, na sequência, as duas TVs abertas religiosas. Não há line-up de TDT no Brasil, então a ordenação é por relevância para o tema.
+# EPG: BR1 e BR2 (epgshare01), ambos em HTTPS. Os tvg-id TV.Aparecida.(aberta).br e Rede.Vida.br têm programação em 13/12/2026.
+# Testes ffmpeg em 13/12/2026: os 3 links decodificaram vídeo e áudio — TV Universal 640x360, TV Aparecida 1920x1080 e Rede Vida 1280x720.
+# Logos oficiais em PNG/JPEG por HTTPS; sem SVG e sem hospedagem de imagens bloqueada. O logo da TV Universal é a marca oficial da Igreja Universal, sua mantenedora, pois não foi localizado um asset isolado "TV Universal" acessível.
+# Fontes: https://www.universal.org/ ; https://www.univervideo.com/ ; https://a12.com/tv/ ; https://www.redevida.com.br/ ; https://iptv-org.github.io/ ; https://epgshare01.online/
+
+#EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV.Aparecida.(aberta).br" tvg-name="TV Aparecida" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-aparecida-br.png" group-title="RELIGIOSOS",TV Aparecida (Brasil, TV aberta) - católica
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Rede.Vida.br" tvg-name="Rede Vida" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-vida-br.png" group-title="RELIGIOSOS",Rede Vida (Brasil, TV aberta) - católica
+https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
