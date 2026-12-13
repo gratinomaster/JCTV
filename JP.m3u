@@ -1,11 +1,11 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-# JAPÃO — revisado em 12/12/2026. Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). As 3 primeiras foram baixadas e validadas em 12/12/2026; todos os 74 tvg-ids existem no guides.xml com programação para hoje (nenhum id inventado). A fonte kai-epg.xml continua no cabeçalho, mas responde com desafio Cloudflare (HTTP 403 / "Just a moment...") por curl e por navegador headless, portanto não pôde ser validada.
-# Testes com ffmpeg em 12/12/2026 (a partir de 21h JST): os 74 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: フジテレビ = 有吉弘行のスキマ芸能ニュースアワード; TOKYO MX1 = 音ボケPOPS; テレビ朝日/ABC = フィギュアGPファイナル; BSテレ東 = 卓球WTTファイナルズ).
-# Corrigidos: フジテレビ e TOKYO MX1 agora usam feeds ao vivo do mesmo provedor dos demais canais de Tóquio (os links anteriores exibiam conteúdo fora da grade/FAST sem correspondência com o EPG).
-# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur); conferidos visualmente contra o nome de cada canal.
-# Adicionados: フジテレビNEXT e ファミリー劇場, ambos do mesmo estilo dos canais CS já presentes, com frame/watermark e EPG do dia conferidos.
+# JAPÃO — revisado em 13/12/2026. Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
+# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). guides.xml, jcom.xml e epg_ultimate.xml foram baixados e testados em navegador headless em 13/12/2026, todos com programação de hoje. A fonte kai-epg.xml continua no cabeçalho, mas responde HTTP 403 com desafio Cloudflare ("Just a moment...") por curl e por navegador headless; não foi possível validá-la.
+# tvg-ids: os 76 ids existem no guides.xml (nenhum id inventado) e têm programação para hoje. jcom.xml e epg_ultimate.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
+# Testes com ffmpeg em 13/12/2026 (a partir de 14h JST): os 76 links decodificam vídeo. Identidade conferida pelo primeiro frame + grade do dia (ex.: NHK総合 = 円山応挙 奇跡の寺; NHK Eテレ = 日本の話芸 神田松鯉; フジテレビ = ザ・ノンフィクション; テレビ朝日/ABC = 相葉ヒロミのお困りですカー?; TOKYO MX1 = 東京都議会中継; キッズステーション = 名探偵コナン キャラクタークロニクル; ゴルフネットワーク = ギア猿〜求道者〜尾崎将司).
+# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur); conferidos visualmente contra o nome de cada canal. キッズステーション (antes 162x113) e 時代劇専門チャンネル (antes imagem promocional OGP) foram trocados por logos limpos 400x400, e サンテレビ passou ao logo padrão do EPG; os demais logos já estavam corretos.
+# Adicionados: ゴルフネットワーク (CS, mesmo estilo dos canais esportivos já presentes) e NHKワールド プレミアム (stream oficial HTTPS da NHK World), ambos com frame e EPG do dia conferidos.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
@@ -38,7 +38,7 @@ http://103.255.250.188:5002/gd08.m3u8?channel=zhongying&gid=gd08&token=guoziyun
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
 
-#EXTINF:-1 tvg-id="サンテレビ_jp" tvg-name="サンテレビ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/SUN-TV_wordmark_2019.png" group-title="JAPÃO",サンテレビ
+#EXTINF:-1 tvg-id="サンテレビ_jp" tvg-name="サンテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D56-031-400x400.png" group-title="JAPÃO",サンテレビ
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx07&isp=10&bind=0&uin=159413&playseek=0
 
 #EXTINF:-1 tvg-id="毎日テレビ_jp" tvg-name="MBS毎日放送" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD2-041-400x400.png" group-title="JAPÃO",MBS毎日放送
@@ -113,6 +113,9 @@ http://103.255.250.188:5002/cs02.m3u8?channel=zhongying&gid=cs02&token=guoziyun
 #EXTINF:-1 tvg-id="グリーンチャンネル_jp" tvg-name="グリーンチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-164-400x400.png" group-title="JAPÃO",グリーンチャンネル
 http://103.255.250.188:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
 
+#EXTINF:-1 tvg-id="ゴルフネットワーク_jp" tvg-name="ゴルフネットワーク" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-167-400x400.png" group-title="JAPÃO",ゴルフネットワーク
+http://103.255.250.188:5002/cs03.m3u8?channel=zhongying&gid=cs03&token=guoziyun
+
 #EXTINF:-1 tvg-id="ディスカバリーチャンネル_jp" tvg-name="ディスカバリーチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-121-400x400.png" group-title="JAPÃO",ディスカバリーチャンネル
 http://103.255.250.188:5002/cs08.m3u8?channel=zhongying&gid=cs08&token=guoziyun
 
@@ -131,7 +134,7 @@ http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
 #EXTINF:-1 tvg-id="日本映画専門チャンネル_jp" tvg-name="日本映画専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-125-400x400.png" group-title="JAPÃO",日本映画専門チャンネル
 http://103.255.250.188:5002/bs23.m3u8?channel=zhongying&gid=bs23&token=guoziyun
 
-#EXTINF:-1 tvg-id="時代劇専門チャンネル_jp" tvg-name="時代劇専門チャンネル" tvg-logo="https://www.jidaigeki.com/common/img/ogp2019.png" group-title="JAPÃO",時代劇専門チャンネル
+#EXTINF:-1 tvg-id="時代劇専門チャンネル_jp" tvg-name="時代劇専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-159-400x400.png" group-title="JAPÃO",時代劇専門チャンネル
 http://103.255.250.188:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
 
 #EXTINF:-1 tvg-id="フジテレビNEXT_jp" tvg-name="フジテレビNEXT" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-137-400x400.png" group-title="JAPÃO",フジテレビNEXT
@@ -143,7 +146,7 @@ http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-id="カートゥーン-ネットワーク_jp" tvg-name="カートゥーン ネットワーク" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-171-400x400.png" group-title="JAPÃO",カートゥーン ネットワーク
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
-#EXTINF:-1 tvg-id="キッズステーション_jp" tvg-name="キッズステーション" tvg-logo="https://www.kids-station.com/assets/img/logo_0.png" group-title="JAPÃO",キッズステーション
+#EXTINF:-1 tvg-id="キッズステーション_jp" tvg-name="キッズステーション" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-163-400x400.png" group-title="JAPÃO",キッズステーション
 http://103.255.250.188:5002/cs07.m3u8?channel=zhongying&gid=cs07&token=guoziyun
 
 #EXTINF:-1 tvg-id="MTV_jp" tvg-name="MTV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-150-400x400.png" group-title="JAPÃO",MTV
@@ -175,6 +178,9 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 
 #EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+
+#EXTINF:-1 tvg-id="NHKワールド-PREMIUM_jp" tvg-name="NHKワールド プレミアム" tvg-logo="https://nhkworldpremium.com/img/provider/logo.png" group-title="JAPÃO",NHKワールド プレミアム
+https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Fast TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Fast TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
