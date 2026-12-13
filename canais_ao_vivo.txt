@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 12/12/2026 17:45:09
+Data de extração: 13/12/2026 07:20:11
 Total de canais: 13
 ================================================================================
 
@@ -14,7 +14,10 @@ A12
 Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Cidades e Soluções
+3. Autoclassificação etária: livre
+AL
+
+POD_i, com Andréia Sadi
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Classificação etária: 16
@@ -22,40 +25,36 @@ Lá Na Minha Terra
 
 O Verão Que Mudou A Minha Vida
 
-O Último Sobrenome
+O Último Esforço
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Copa Intercontinental Da FIFA 2026™️
 
-Copa Intercontinental Da FIFA 2026™
-
-Palmeiras X Mamelodi Sundowns Fc (Afr) - Semifinal
+Palmeiras X Toluca (Mex) - Quartas De Final - Doha, Catar
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Nfl
 
-Copa Intercontinental Da FIFA 2026™
-
-Palmeiras X Mamelodi Sundowns Fc (Afr) - Semifinal
+Buffalo Bills X New England Patriots - Semana 13
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-PR X Fluminense
+Mirassol X Vitória
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 14
-A14
+8. Autoclassificação etária: 10
+A10
 
-Angélica Ao Vivo T2
+Food Truck - A Batalha
 
-Larissa Manoela + Leandro Karnal + André Luiz Frambach + Convidado Surpresa
+Alta Gastronomia Na Rua
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Classificação etária: 10
+10
 
-O Profeta
+Rock Story
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: livre
@@ -63,7 +62,7 @@ L
 
 Malhação - Múltipla Escolha
 
-Temp. - Ep. 2638
+Temp. - Ep. 2635
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +70,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Dilúvio
+Neve No Prédio Azul
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
