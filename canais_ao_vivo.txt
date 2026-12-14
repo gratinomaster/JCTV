@@ -1,60 +1,63 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 13/12/2026 07:20:11
+Data de extração: 14/12/2026 00:31:49
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
-
-Lá Na Minha Terra
-   URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
-
-3. Autoclassificação etária: livre
+2. Autoclassificação etária: livre
 AL
 
-POD_i, com Andréia Sadi
+Domingão Do Huck
+   URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
+
+3. GloboNews Especial
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 16
-16
+4. Classificação etária: 12
+12
 
-O Verão Que Mudou A Minha Vida
+Sessão Nostalgia - A Grande Família
 
-O Último Esforço
+Meu Marido Me Trata Como Se Eu Fosse Uma Geladeira
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Copa Intercontinental Da FIFA 2026™️
+5. Ao vivo
 
-Palmeiras X Toluca (Mex) - Quartas De Final - Doha, Catar
+Liga Nacional De Futevôlei
+
+Disputa De 3º Lugar
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Ao vivo
 
-Buffalo Bills X New England Patriots - Semana 13
+Nfl
+
+New York Giants X Seattle Seahawks
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Premiere Retrô
 
-Mirassol X Vitória
+Brasileirão 2005 - Santos X Corinthians - 16ª Rodada - 13/10/2005
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: livre
+AL
 
-Food Truck - A Batalha
+Bem Juntinhos
 
-Alta Gastronomia Na Rua
+Redes Sociais: Modo de Usar
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: 12
+12
 
-Rock Story
+Força Do Querer, A
+
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: livre
@@ -62,7 +65,7 @@ L
 
 Malhação - Múltipla Escolha
 
-Temp. - Ep. 2635
+Temp. - Ep. 2640
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -70,7 +73,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Neve No Prédio Azul
+Língua Solta
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
