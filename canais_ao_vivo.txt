@@ -1,71 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 14/12/2026 00:31:49
+Data de extração: 14/12/2026 18:33:23
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
+2. Autoclassificação etária: 12
+A12
 
-Domingão Do Huck
+Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Especial
+3. Ao vivo
+
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Classificação etária: 12
 12
 
-Sessão Nostalgia - A Grande Família
+Vai Que Cola
 
-Meu Marido Me Trata Como Se Eu Fosse Uma Geladeira
+Doida de Amor
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Liga Nacional De Futevôlei
-
-Disputa De 3º Lugar
+Seleção sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Superliga Feminina De Vôlei
 
-Nfl
-
-New York Giants X Seattle Seahawks
+Pinheiros X Minas
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Premiere Retrô
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão 2005 - Santos X Corinthians - 16ª Rodada - 13/10/2005
+Internacional X Coritiba
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Bem Juntinhos
+Dog House Brasil
 
-Redes Sociais: Modo de Usar
+Patinhas Na Estrada
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: 10
+10
 
-Força Do Querer, A
-
-A Força Do Querer
+Rock Story
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2640
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -73,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Língua Solta
+O Descobrimento Do Prédio Azul
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
