@@ -1,9 +1,11 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz"
-# CHILE — TV aberta de Santiago em ordem do line-up TDT: 4.1 La Red, 5.1 TV+, 5.3 UCV TV, 7.1 TVN, 9.1 Mega, 9.2 Mega 2, 11.1 Chilevisión, 13.1 Canal 13, 14.2 Tevex e 15.1 Enlace BPB; na sequência, notícias, regionais e música.
+# CHILE — TV aberta de Santiago em ordem do line-up TDT: 4.1 La Red, 5.1 TV+, 5.3 UCV TV, 7.1 TVN, 9.1 Mega, 9.2 Mega 2, 11.1 Chilevisión, 13.1 Canal 13, 14.2 Tevex e 15.1 Enlace BPB; na sequência, notícias, regionais, música e o sinal internacional da TVN. Os canais de 14/12 (24 Horas e TV Chile) não têm frequência no TDT de Santiago e entram nas seções de notícias e internacional.
 # Em 13/12/2026 os relays antigos da Chilevisión (181.78.88.113:9800) e do Canal 13 (15.204.246.24:8080) retornavam 403; substituídos por 186.33.57.100 (a13e e a1yh), testados em ffmpeg. Os redirects oficiais DAI respondem 200 no master, mas os segmentos .ts retornam 403, então não foram usados.
 # Adicionados em 13/12/2026: TVU e Canal 9 Bío Bío, canais regionais de TV aberta, ambos com HLS verificado e programação de hoje no EPG epg-cl.
 # Tevex corrigido para 14.2; Enlace BPB e Vía X com nomes corrigidos; logo do Mega 2 trocado por JPEG oficial da Mega. Nenhum canal de reprises de temporadas antigas.
-# EPG: epg-cl (iptv-epg) e CL1 (epgshare01), ambos HTTPS; todos os tvg-id usados têm programação em 13/12/2026.
+# Adicionados em 14/12/2026: 24 Horas (notícias, TVN) e TV Chile (sinal internacional da TVN), ambos com HLS verificado em 3 testes consecutivos (vídeo e frame) e programação de hoje nos EPGs epg-cl (24Horas.cl) e CL1 (TV.Chile.cl).
+# Lacunas do TDT avaliadas em 14/12/2026 e não adicionadas por falta de link público confiável: Telecanal 2.1 (relay iptv-org recusou conexão), NTV 7.2 (mdstrm oficial responde 403 GEO) e T13 En Vivo 13.2 (redirector.dps.live entregou vídeo em apenas 3 de 5 tentativas). Nada foi inventado.
+# EPG: epg-cl (iptv-epg) e CL1 (epgshare01), ambos HTTPS; todos os tvg-id usados têm programação em 14/12/2026.
 # Logos em PNG ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
 #EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" tvg-logo="https://iptv-epg.org/images/-fj9SLlX9-HlWIE_f4xvGFc3sZDo4G4DECdxCvWSyRPTl9mavQcWnnsRRvux5ylYDqjmgFlZlC3zsj4cl1vz-zqQ_U1TCq90KxBrB90" group-title="CHILE - TV Aberta" tvg-chno="4.1",La Red
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
@@ -27,6 +29,8 @@ https://v2.tustreaming.cl/tevex/index.m3u8
 https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
 #EXTINF:-1 tvg-name="Meganoticias Ahora" tvg-logo="https://static2-meganoticias.cdn.mdstrm.com/_common/images/logo-meganoticias-.png" group-title="CHILE - Noticias" tvg-chno="32",Meganoticias Ahora
 http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+#EXTINF:-1 tvg-id="24Horas.cl" tvg-name="24 Horas" tvg-logo="https://iptv-epg.org/images/eeZewd70rE87Y22RjiKz34lmEwZSaZbPRUZ0LJQ8oMeUNwVvm52wBV2sk47hBccPwxRfoQFFnnmL1r3RgII-bEWcvP32qFUc9IgqXZhlKA" group-title="CHILE - Noticias",24 Horas
+http://186.33.57.100:8000/play/a2sy/index.m3u8
 #EXTINF:-1 tvg-name="Puranoticia TV" tvg-logo="https://cdn.m3u.cl/logo/415_Puranoticia.png" group-title="CHILE - Noticias" tvg-chno="35",Puranoticia TV
 https://pnt.janusmedia.tv/hls/pnt.m3u8
 #EXTINF:-1 tvg-name="ITV Patagonia" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="CHILE - Regional" tvg-chno="45",ITV Patagonia
@@ -41,3 +45,5 @@ https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ViaX.cl" tvg-name="Vía X" tvg-logo="https://iptv-epg.org/images/RbdLjQWdo-ZaQ03dAAVNTjTkPlfiCJ9I3qVyiojTPM28KLzKMIbT1fBcolYGAiV4snxik0G2DD-JH-0mTiYbhJBLrS5iTKWeuDhP5Q" group-title="CHILE - Musica",Vía X
 http://45.170.130.224:8000/play/a025/index.m3u8
+#EXTINF:-1 tvg-id="TV.Chile.cl" tvg-name="TV Chile" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s16046_h15_ab.png" group-title="CHILE - Internacional",TV Chile
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
