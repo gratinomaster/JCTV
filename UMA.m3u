@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz"
-# UMA — Big Brother / Gran Hermano: emissoras das edições em exibição e estreias anunciadas, conforme o bbb.txt (panorama de 04/12/2026) e testes de 14/12/2026.
+# UMA — Big Brother / Gran Hermano: emissoras das edições em exibição e estreias anunciadas, conforme o bbb.txt (panorama de 04/12/2026) e testes de 15/12/2026.
 # Em exibição: México (La Granja VIP 2, Azteca Uno), Portugal (Big Brother All Stars até 31/12/2026, TVI/TVI Reality/V+TVI/TVI Internacional) e Índia (Bigg Boss Hindi 20, Colors; Telugu 10, Star Maa (sem HLS público); Kannada 13, Colors Kannada; Malayalam 8, Asianet; Tamil 10, Star Vijay).
 # Estreias anunciadas: Finlândia (Big Brother 2026, 27/12/2026, MTV3), Argentina (Gran Hermano 14 previsto para 2027, Telefe) e Albânia (Big Brother VIP 6, sem data confirmada).
 # Chile (Gran Hermano 3) segue sem data confirmada. A Chilevisión, emissora do programa, entra com relay HTTP verificado (11.1); La Red (4.1), TVN (7.1), Mega (9.1) e Canal 13 (13.1) completam a TV aberta de entretenimento/reality, todos com EPG CL1. Nenhuma transmissão de reprises de temporadas antigas.
@@ -15,9 +15,12 @@
 # Removidos em 09/12/2026: Star Pravah e Colors Tamil, que não exibem Bigg Boss e não constam do bbb.txt.
 # Adicionados em 14/12/2026: La Red (Chile, TV aberta 4.1) e TVN (Chile, TV aberta 7.1), emissoras de TV aberta de entretenimento/reality. Com Mega (9.1), Chilevisión (11.1) e Canal 13 (13.1), completam o line-up chileno do TDT; nenhum deles exibe reprises de temporadas antigas do Big Brother.
 # Removido em 14/12/2026: Star Maa (Índia). Nos testes com FFmpeg o link entregava apenas a tela "our content partner have blocked this content in your region", sem programação do Bigg Boss Telugu 10; não foi localizado link público alternativo da emissora. O EPG IN4 permanece no cabeçalho para os demais canais indianos.
-# Ordem: México (TDT 1.1), Portugal (TDT 4 e canais da TVI), Finlândia (MTV3, Nelonen, Liv, MTV Sub, JIM, MTV Ava, Kutonen, TLC, STAR Channel, TV5, Eveo e Hero), Albânia (Vizion Plus), Argentina (Telefe e El Trece), Chile (La Red 4.1, TVN 7.1, Mega 9.1, Chilevisión 11.1 e Canal 13 13.1) e Índia (sem numeração TDT nacional).
-# EPG: IT1, PT1, MX1, IN4, CL1, FI1, epg-ar e AL1, todos em HTTPS. Todos os tvg-id usados têm programação em 14/12/2026. IT1 permanece no cabeçalho como fonte existente, mas nenhum canal atual depende dela.
+# Removidos em 15/12/2026: Liv, JIM, Eveo e Hero (Finlândia). Em três testes FFmpeg os quatro relays tvkaista responderam 404 em /live.m3u8?hd=true e 403 sem query; o caminho /frii existe, mas os segmentos .ts vêm com 0 byte, então não foi usado como substituto. Não foi localizado link público alternativo para nenhum dos quatro.
+# Adicionados em 15/12/2026: Canal 5 (México, TV aberta 5.1) e Imagen Televisión (México, TV aberta 3.1), canais de entretenimento/reality do mesmo estilo do Azteca Uno. Os dois foram confirmados por frame (logo "5" e "IMAGEN") e passaram em testes FFmpeg repetidos com vídeo. Canal 5 usa um relay HTTP público (verificado 3 vezes) e o ID real Canal.5.de.México.(XHGC).mx do MX1, com programação de hoje; Imagen Televisión usa o CDN otteravision em HTTPS e não tem ID real no MX1, então ficou com tvg-id vazio em vez de um identificador inventado.
+# Ordem: México (Azteca Uno 1.1, Azteca Uno +1, Canal 5 e Imagen Televisión), Portugal (TDT 4 e canais da TVI), Finlândia (MTV3, Nelonen, MTV Sub, MTV Ava, Kutonen, TLC, STAR Channel e TV5), Albânia (Vizion Plus), Argentina (Telefe e El Trece), Chile (La Red 4.1, TVN 7.1, Mega 9.1, Chilevisión 11.1 e Canal 13 13.1) e Índia (sem numeração TDT nacional).
+# EPG: IT1, PT1, MX1, IN4, CL1, FI1, epg-ar e AL1, todos em HTTPS. Todos os tvg-id usados têm programação em 15/12/2026; a única exceção é Imagen Televisión, que não tem ID real no MX1 e por isso ficou sem tvg-id. IT1 permanece no cabeçalho como fonte existente, mas nenhum canal atual depende dela.
 # Testes ffmpeg em 14/12/2026: os 29 links originais foram testados; JIM, Nelonen e TV+ (relay jireh) oscilaram e passaram em repetição; o Star Maa exibiu bloqueio regional ("content partner have blocked this content in your region") e foi removido. La Red (cloudfront) e TVN (iptv.bitred.cl) entraram após 3 testes consecutivos com vídeo e frame, totalizando 30 canais. TVI, TVI Reality, V+TVI e TVI Internacional usam relays públicos; Azteca Uno usa o relay Onnet e o respaldo otteravision; Mega usa o CDN dps.live; Chilevisión e Canal 13 usam o relay 186.33.57.100 (HTTP, sem alternativa HTTPS pública verificada; os redirects DAI oficiais retornam 403 nos segmentos); El Trece usa o player vodgc (livetrx01); Hero usa o CDN tvkaista e Vizion Plus o CDN akamaized.
+# Testes ffmpeg em 15/12/2026: os 30 links do estado anterior foram testados duas vezes; 26 decodificaram vídeo e 4 falharam nas duas (Liv, JIM, Eveo e Hero), por isso removidos. Canal 5 passou em 3 testes e Imagen Televisión em 2; os demais relays (TVI, Azteca, Mega, Chilevisión, Canal 13, Telefe, El Trece, Vizion Plus e os CDNs indianos) continuaram entregando vídeo.
 # Logos oficiais/atuais em PNG, WEBP ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
 # Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://tviplayer.iol.pt/direto/vmaistvi ; https://github.com/thomraider12/canaistvpt ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://www.canal10.com.uy/contenidos/vivo.html ; https://www.tvazteca.com/aztecauno/ ; https://streaming.onnethn.com/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.hotstar.com/in/tv/colors ; https://www.mtv.fi/ ; https://www.mtv.fi/ava ; https://www.nelonen.fi/ ; https://www.telefe.com/ ; https://www.eltrecetv.com.ar/vivo/ ; https://www.mega.cl/ ; https://www.chilevision.cl/senal-online ; https://www.tvn.cl/en-vivo ; https://www.lared.cl/ ; https://www.13.cl/en-vivo ; https://www.jimtv.fi/ ; https://www.tvkaista.net/ ; https://www.starchannel.fi/ ; https://www.tv5.fi/ ; https://eveo.fi/ ; https://fi.wikipedia.org/wiki/MTV_Ava ; https://fi.wikipedia.org/wiki/Kutonen ; https://fi.wikipedia.org/wiki/TLC_(televisiokanava) ; https://fi.wikipedia.org/wiki/Star_Channel_(televisiokanava_Suomessa) ; https://fi.wikipedia.org/wiki/TV5_(Suomi) ; https://fi.wikipedia.org/wiki/Eveo ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://www.vizionplus.tv/ ; https://iptv-epg.org/
 
@@ -26,6 +29,12 @@ https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Azteca Uno +1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="REALITY",Azteca Uno +1 (respaldo, 1 hora atrasado)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5" tvg-chno="5.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-5-mx.png" group-title="REALITY",Canal 5 (México, TV aberta 5.1) - entretenimento/reality
+http://45.5.118.152:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Imagen Televisión" tvg-chno="3.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/imagen-television-mx.png" group-title="REALITY",Imagen Televisión (México, TV aberta 3.1) - entretenimento/reality
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
@@ -45,14 +54,8 @@ https://live-fi.tvkaista.net/mtv3/live.m3u8
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - entretenimento/reality
 https://live-fi.tvkaista.net/nelonen/live.m3u8
 
-#EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/liv-fi.png" group-title="REALITY",Liv (Finlândia, TV aberta) - lifestyle/reality
-https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
-
 #EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - entretenimento/reality
 https://live-fi.tvkaista.net/sub/live.m3u8
-
-#EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, TV aberta) - reality/documentário
-https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 
 #EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta 13) - entretenimento/reality
 https://live-fi.tvkaista.net/ava/live.m3u8?hd=true
@@ -68,12 +71,6 @@ https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="TV.5.fi" tvg-name="TV5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/tv5-fi.png" group-title="REALITY",TV5 (Finlândia, TV aberta, canal 7) - entretenimento/reality
 https://live-fi.tvkaista.net/tv5/live.m3u8?hd=true
-
-#EXTINF:-1 tvg-id="Eveo.fi" tvg-name="Eveo" tvg-logo="https://eveo.fi/wp-content/uploads/2026/02/eveo-logo-768x155.webp" group-title="REALITY",Eveo (Finlândia) - entretenimento/reality
-https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
-
-#EXTINF:-1 tvg-id="Hero.fi" tvg-name="Hero" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/hero-fi.png" group-title="REALITY",Hero (Finlândia, TV aberta) - entretenimento/reality
-https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 
 #EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="Vizion Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/albania/vizion-plus-al.png" group-title="REALITY",Vizion Plus (Albânia, TV aberta) - entretenimento/reality
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
