@@ -1,11 +1,12 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-# JAPÃO — revisado em 13/12/2026 (madrugada de 14/12/2026 no Japão, JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). guides.xml e jcom.xml foram abertos em navegador headless (Chromium) em 13/12/2026; epg_ultimate.xml é servido como attachment (application/octet-stream), foi baixado por HTTPS (HTTP 200, 14,2 MB) e os três têm programação de 14/12/2026 (JST); guides.xml é a fonte dos tvg-id abaixo. A fonte kai-epg.xml continua no cabeçalho, mas responde HTTP 403 com desafio Cloudflare ("Just a moment...") por curl e por navegador headless; não foi possível validá-la.
-# tvg-ids: os 78 ids existem no guides.xml (nenhum id inventado) e têm programação para 14/12/2026. jcom.xml e epg_ultimate.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
-# Testes com ffmpeg em 13/12/2026 (04h45–05h15 JST de 14/12): os 78 links decodificam vídeo. Identidade conferida pelo primeiro frame + grade do dia (ex.: NHK総合 = 連続テレビ小説ブラッサム; テレビ朝日 = おはよう!時代劇 暴れん坊将軍3; テレ東 = フリー・ウィリー; フジテレビ/MX/MBS/ABC/カンテレ = infomerciais da madrugada; WOWOWシネマ = 北斗の拳 ラオウ伝; フジテレビNEXT = vôlei polonês; 日テレジータス = 高校サッカー; アニマルプラネット = 野生の攻防 南アメリカ; 歌謡ポップス = 昭和歌謡). Canais em 放送休止/test pattern nesse horário (NHK Eテレ, サンテレビ, テレビ大阪, BS朝日, BSテレ東, J SPORTS 1–4) foram mantidos: o stream decodifica e o EPG confirma a pausa.
-# Logos: todos acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur); 78 conferidos visualmente contra o nome de cada canal. ウェザーニュースLiVE passou ao logo oficial atual (o anterior era o cartão da Rakuten TV com "CH 107"); os demais já estavam corretos e atuais.
-# Adicionados: アニマルプラネット (CS documentário, mesmo estilo de ディスカバリー/ヒストリー/ナショジオ) e 歌謡ポップスチャンネル (CS música, mesmo estilo de MTV/スペースシャワーTV), ambos com frame, logo e EPG do dia conferidos.
+# JAPÃO — revisado em 15/12/2026 (JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
+# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). Em 15/12/2026 as quatro responderam HTTP 200 por curl (guides.xml 19,3 MB; jcom.xml 21,3 MB; epg_ultimate.xml 14,0 MB; kai-epg.xml 12,4 MB) e todas têm programação de 15/12/2026 (JST). guides.xml é a fonte dos tvg-id abaixo. No Chromium headless, raw.githubusercontent.com abre normalmente, mas os dois XML grandes (guides.xml e jcom.xml) abortam por tamanho; epg_ultimate.xml é servido como download (attachment); kai-epg.xml mostra desafio Cloudflare ("Just a moment...") no navegador apesar de responder 200 por curl — mantido no cabeçalho por ser fonte já existente.
+# tvg-ids: os 80 ids existem no guides.xml (nenhum id inventado) e têm programação para 15/12/2026. jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
+# Testes com ffmpeg em 15/12/2026: os 80 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: テレ東 = 午後ロー「メンフィス・ベル」; TOKYO MX = TOKYO MX NEWS; 東映チャンネル = その男、副署長 #3; 衛星劇場 = 華◆韶華若錦 #4; ABCテレビ = 科捜研の女8 #5; MBS = ゴゴスマ; 日テレ = ニュースｔｏ). Os ids do FAST TV que no primeiro teste mostraram idente de outro gênero (FastTV_17live, FastTV_kids, FastTV_bgolf, FastTV_krdrm) foram reconferidos e exibem o conteúdo correto (notícias, anime, golfe, drama coreano). Nenhum canal removido: não há link morto nem bloco #EXTINF sem URL.
+# Logos: os 80 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur) e foram conferidos visualmente contra o nome de cada canal. Nomes do FAST TV foram alinhados à lista oficial (fastv.jp): オリコンニュース, FASHION＋, 今日のごはん、なに？, 観るたび.
+# Adicionados: 東映チャンネル (CS filmes/tokusatsu, mesmo estilo de 日本映画専門チャンネル) e 衛星劇場 (CS drama asiático, mesmo estilo de WOWOW/時代劇専門チャンネル), ambos com frame, logo e EPG do dia conferidos (o frame coincide com o programa da grade).
+# Observação: os relays 103.255.250.188:5002 e cdns.jp-primehome.com:8000 são HTTP; não há alternativa HTTPS pública verificada para os mesmos canais.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
@@ -137,8 +138,14 @@ http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
 #EXTINF:-1 tvg-id="日本映画専門チャンネル_jp" tvg-name="日本映画専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-125-400x400.png" group-title="JAPÃO",日本映画専門チャンネル
 http://103.255.250.188:5002/bs23.m3u8?channel=zhongying&gid=bs23&token=guoziyun
 
+#EXTINF:-1 tvg-id="東映チャンネル_jp" tvg-name="東映チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-173-400x400.png" group-title="JAPÃO",東映チャンネル
+http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
+
 #EXTINF:-1 tvg-id="時代劇専門チャンネル_jp" tvg-name="時代劇専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-159-400x400.png" group-title="JAPÃO",時代劇専門チャンネル
 http://103.255.250.188:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
+
+#EXTINF:-1 tvg-id="衛星劇場_jp" tvg-name="衛星劇場" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-127-400x400.png" group-title="JAPÃO",衛星劇場
+http://103.255.250.188:5002/cs22.m3u8?channel=zhongying&gid=cs22&token=guoziyun
 
 #EXTINF:-1 tvg-id="フジテレビNEXT_jp" tvg-name="フジテレビNEXT" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-137-400x400.png" group-title="JAPÃO",フジテレビNEXT
 http://103.255.250.188:5002/cs26.m3u8?channel=zhongying&gid=cs26&token=guoziyun
@@ -209,19 +216,19 @@ https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_asdrm" tvg-name="エンタメ・アジアFree" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/asdrm/channel_logo" group-title="JAPÃO",エンタメ・アジアFree
 https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_snyon" tvg-name="FASHION+" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/snyon/channel_logo" group-title="JAPÃO",FASHION+
+#EXTINF:-1 tvg-id="FastTV_snyon" tvg-name="FASHION＋" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/snyon/channel_logo" group-title="JAPÃO",FASHION＋
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_kids" tvg-name="アニマックスFREE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/kids/channel_logo" group-title="JAPÃO",アニマックスFREE
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_travl" tvg-name="今日のごはん なに？" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/travl/channel_logo" group-title="JAPÃO",今日のごはん なに？
+#EXTINF:-1 tvg-id="FastTV_travl" tvg-name="今日のごはん、なに？" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/travl/channel_logo" group-title="JAPÃO",今日のごはん、なに？
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_camng" tvg-name="キャンプ・アウトドアチャンネル" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/camng/channel_logo" group-title="JAPÃO",キャンプ・アウトドアチャンネル
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_entns" tvg-name="エンタメニュース POWERED BY ORICON NEWS" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" group-title="JAPÃO",エンタメニュース POWERED BY ORICON NEWS
+#EXTINF:-1 tvg-id="FastTV_entns" tvg-name="オリコンニュース" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" group-title="JAPÃO",オリコンニュース
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_bgolf" tvg-name="GOLF LIFE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/bgolf/channel_logo" group-title="JAPÃO",GOLF LIFE
@@ -236,7 +243,7 @@ https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_samri" tvg-name="時代劇TV" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo" group-title="JAPÃO",時代劇TV
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_recip" tvg-name="観るたび PRODUCED by るるぶ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/recip/channel_logo" group-title="JAPÃO",観るたび PRODUCED by るるぶ
+#EXTINF:-1 tvg-id="FastTV_recip" tvg-name="観るたび" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/recip/channel_logo" group-title="JAPÃO",観るたび
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_news1" tvg-name="丸ごと九州ch" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/news1/channel_logo" group-title="JAPÃO",丸ごと九州ch
