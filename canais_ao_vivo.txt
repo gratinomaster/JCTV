@@ -1,35 +1,37 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 16/12/2026 08:23:04
+Data de extração: 16/12/2026 19:17:23
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
+2. Ao vivo
+
+Autoclassificação etária: livre
 AL
 
-Mais Você
+Jornal Hoje
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews
+GloboNews Mais
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: livre
-AL
+4. Autoclassificação etária: 12
+A12
 
-Voz Da Consciência
+Vai Que Cola
 
-Negra Li e Delacruz
+Era Uma Vez No Cerol
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Supercopa De Futebol Sub-20
+5. Ao vivo
 
-Vasco X Atlético-Mg - Final
+Seleção sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Giro Da Rodada
@@ -39,31 +41,29 @@ Brasileirão 2026 - 38ª Rodada
 
 7. Campeonato Brasileiro de Futebol
 
-Palmeiras X Vitória
+Atlético-MG X Remo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: 12
+A12
 
-Food Truck - A Batalha
+Alma De Cozinheira - Ceias De Fim De Ano
 
-"Pra Não Dizer Que Não Falei Das Flores"
+Ceia Memória Afetiva
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
-
-Maria Mercedes
-
-Capítulo 50
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Classificação etária: 10
+9. Classificação etária: 10
 10
 
-Malhação Id
+Rock Story
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-Temp. 17 - Ep. 172
+10. Classificação etária: livre
+L
+
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2643
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Planta Tudívora
+Encomenda Anônima
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
