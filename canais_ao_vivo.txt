@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 15/12/2026 15:16:15
+Data de extração: 16/12/2026 08:23:04
 Total de canais: 13
 ================================================================================
 
@@ -16,50 +16,54 @@ Mais Você
 
 3. Ao vivo
 
-Conexão GloboNews
+Jornal GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Autoclassificação etária: livre
+AL
 
-Vai Que Cola
+Voz Da Consciência
 
-Era Uma Vez No Cerol
+Negra Li e Delacruz
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Supercopa De Futebol Sub-20
 
-Tá On
+Vasco X Atlético-Mg - Final
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Mundial De Clubes De Vôlei Feminino
+6. Giro Da Rodada
 
-Osasco X Eczacibasi Peron Istanbul
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Cruzeiro X Internacional
+Palmeiras X Vitória
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Autoclassificação etária: 10
+A10
 
-Alma De Cozinheira
+Food Truck - A Batalha
 
-Letícia Colin e Miá Mello
+"Pra Não Dizer Que Não Falei Das Flores"
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Autoclassificação etária: 14
+A14
 
-Tropicaliente
+Maria Mercedes
+
+Capítulo 50
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: 10
+10
 
-Malhação - 1998
+Malhação Id
+
+Temp. 17 - Ep. 172
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-As Tatuagens
+A Planta Tudívora
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
