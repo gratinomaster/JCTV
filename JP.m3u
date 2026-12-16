@@ -1,18 +1,18 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-# JAPÃO — revisado em 15/12/2026 (JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). Em 15/12/2026 as quatro responderam HTTP 200 por curl (guides.xml 19,3 MB; jcom.xml 21,3 MB; epg_ultimate.xml 14,0 MB; kai-epg.xml 12,4 MB) e todas têm programação de 15/12/2026 (JST). guides.xml é a fonte dos tvg-id abaixo. No Chromium headless, raw.githubusercontent.com abre normalmente, mas os dois XML grandes (guides.xml e jcom.xml) abortam por tamanho; epg_ultimate.xml é servido como download (attachment); kai-epg.xml mostra desafio Cloudflare ("Just a moment...") no navegador apesar de responder 200 por curl — mantido no cabeçalho por ser fonte já existente.
-# tvg-ids: os 80 ids existem no guides.xml (nenhum id inventado) e têm programação para 15/12/2026. jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
-# Testes com ffmpeg em 15/12/2026: os 80 links decodificam vídeo. Identidade conferida pelo frame + grade do dia (ex.: テレ東 = 午後ロー「メンフィス・ベル」; TOKYO MX = TOKYO MX NEWS; 東映チャンネル = その男、副署長 #3; 衛星劇場 = 華◆韶華若錦 #4; ABCテレビ = 科捜研の女8 #5; MBS = ゴゴスマ; 日テレ = ニュースｔｏ). Os ids do FAST TV que no primeiro teste mostraram idente de outro gênero (FastTV_17live, FastTV_kids, FastTV_bgolf, FastTV_krdrm) foram reconferidos e exibem o conteúdo correto (notícias, anime, golfe, drama coreano). Nenhum canal removido: não há link morto nem bloco #EXTINF sem URL.
-# Logos: os 80 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur) e foram conferidos visualmente contra o nome de cada canal. Nomes do FAST TV foram alinhados à lista oficial (fastv.jp): オリコンニュース, FASHION＋, 今日のごはん、なに？, 観るたび.
-# Adicionados: 東映チャンネル (CS filmes/tokusatsu, mesmo estilo de 日本映画専門チャンネル) e 衛星劇場 (CS drama asiático, mesmo estilo de WOWOW/時代劇専門チャンネル), ambos com frame, logo e EPG do dia conferidos (o frame coincide com o programa da grade).
-# Observação: os relays 103.255.250.188:5002 e cdns.jp-primehome.com:8000 são HTTP; não há alternativa HTTPS pública verificada para os mesmos canais.
+# JAPÃO — revisado em 16/12/2026 (JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
+# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). Em 16/12/2026 as quatro responderam HTTP 200 por curl com User-Agent de navegador (guides.xml 19,3 MB; jcom.xml 21,4 MB; epg_ultimate.xml 13,4 MB; kai-epg.xml 12,4 MB) e todas contêm programação de 16/12/2026 (JST): guides 6.572, jcom 12.563, epg_ultimate 2.399 e kai 2.940 programas do dia. guides.xml é a fonte dos tvg-id abaixo. kai-epg.xml continua retornando XML por cliente HTTP, mas no Chromium headless ainda exibe o desafio Cloudflare ("Just a moment..."); foi mantido no cabeçalho por ser fonte já existente.
+# tvg-ids: os 80 ids existem no guides.xml (nenhum id inventado) e todos têm programação para 16/12/2026. jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
+# Testes com ffmpeg em 16/12/2026: os 80 links decodificam vídeo. Identidade conferida pelo primeiro frame e pela grade do dia. Exemplos e contraprovas: テレビ朝日 e ABCテレビ exibem o mesmo noticiário (pacote econômico de Takaichi/AID); テレビ東京 e テレビ大阪 exibem o mesmo programa de compras; Disney Channel = ウィンター・ジャンボリー; カートゥーン ネットワーク = Adventure Time; CNNj = The Source; TBS NEWS = notícias; ウェザーニュースLiVE = mapa do tempo de Aomori; 囲碁・将棋ライト = 羽生九段/千寿司. Nenhum canal removido: não há link morto nem bloco #EXTINF sem URL.
+# Logos: os 80 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem i.imgur), com no mínimo 5,7 KB, e foram conferidos visualmente contra o nome de cada canal. Nomes do FAST TV seguem a lista oficial (fastv.jp): オリコンニュース, FASHION＋, 今日のごはん、なに？, 観るたび.
+# Adicionados (mantidos da revisão anterior): 東映チャンネル (CS filmes/tokusatsu, mesmo estilo de 日本映画専門チャンネル) e 衛星劇場 (CS drama asiático, mesmo estilo de WOWOW/時代劇専門チャンネル); frame, logo e EPG do dia reconferidos em 16/12/2026.
+# Correção de 16/12/2026: os 44 canais que usavam 103.255.250.188:5002 ficaram sem rota global hoje (timeout em todos os testes; check-host.net de ES/IR/RU/TR/US retornou "No route to host"). Os 44 links foram migrados para a mesma origem do provedor em 67.215.237.218:5002 (mesmos caminhos, token e parâmetros) e todos os 44 foram reconferidos com ffmpeg. Os relays continuam HTTP; não há alternativa HTTPS pública verificada para os mesmos canais.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
-http://103.255.250.188:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
+http://67.215.237.218:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
 
 #EXTINF:-1 tvg-id="NHK東京・教育_jp" tvg-name="NHK Eテレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE1-021-400x400.png" group-title="JAPÃO",NHK Eテレ
-http://103.255.250.188:5002/gd02.m3u8?channel=zhongying&gid=gd02&token=guoziyun
+http://67.215.237.218:5002/gd02.m3u8?channel=zhongying&gid=gd02&token=guoziyun
 
 #EXTINF:-1 tvg-id="日本テレビ_jp" tvg-name="日本テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE2-041-400x400.png" http-referrer="https://mov3.co/" group-title="JAPÃO",日本テレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
@@ -31,10 +31,10 @@ https://tbs5.mov3.co/hls/tbs.m3u8
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
 #EXTINF:-1 tvg-id="フジテレビ_jp" tvg-name="フジテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="JAPÃO",フジテレビ
-http://103.255.250.188:5002/gd05.m3u8?channel=zhongying&gid=gd05&token=guoziyun
+http://67.215.237.218:5002/gd05.m3u8?channel=zhongying&gid=gd05&token=guoziyun
 
 #EXTINF:-1 tvg-id="TOKYO・MX_jp" tvg-name="TOKYO MX1" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7E87-091-400x400.png" group-title="JAPÃO",TOKYO MX1
-http://103.255.250.188:5002/gd08.m3u8?channel=zhongying&gid=gd08&token=guoziyun
+http://67.215.237.218:5002/gd08.m3u8?channel=zhongying&gid=gd08&token=guoziyun
 
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
@@ -58,124 +58,124 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03&isp=10&b
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04&isp=10&bind=0&uin=159413&playseek=0
 
 #EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
-http://103.255.250.188:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
+http://67.215.237.218:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
 
 #EXTINF:-1 tvg-id="NHK・BSP_jp" tvg-name="NHK BSP4K" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-000b-101-400x400.png" group-title="JAPÃO",NHK BSP4K
-http://103.255.250.188:5002/bs01.m3u8?channel=zhongying&gid=bs01&token=guoziyun
+http://67.215.237.218:5002/bs01.m3u8?channel=zhongying&gid=bs01&token=guoziyun
 
 #EXTINF:-1 tvg-id="BS日テレ_jp" tvg-name="BS日テレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-141-400x400.png" group-title="JAPÃO",BS日テレ
-http://103.255.250.188:5002/bs02.m3u8?channel=zhongying&gid=bs02&token=guoziyun
+http://67.215.237.218:5002/bs02.m3u8?channel=zhongying&gid=bs02&token=guoziyun
 
 #EXTINF:-1 tvg-id="BS朝日_jp" tvg-name="BS朝日" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-151-400x400.png" group-title="JAPÃO",BS朝日
-http://103.255.250.188:5002/bs03.m3u8?channel=zhongying&gid=bs03&token=guoziyun
+http://67.215.237.218:5002/bs03.m3u8?channel=zhongying&gid=bs03&token=guoziyun
 
 #EXTINF:-1 tvg-id="BS-TBS_jp" tvg-name="BS-TBS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-161-400x400.png" group-title="JAPÃO",BS-TBS
-http://103.255.250.188:5002/bs04.m3u8?channel=zhongying&gid=bs04&token=guoziyun
+http://67.215.237.218:5002/bs04.m3u8?channel=zhongying&gid=bs04&token=guoziyun
 
 #EXTINF:-1 tvg-id="BSテレ東_jp" tvg-name="BSテレ東" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-171-400x400.png" group-title="JAPÃO",BSテレ東
-http://103.255.250.188:5002/bs05.m3u8?channel=zhongying&gid=bs05&token=guoziyun
+http://67.215.237.218:5002/bs05.m3u8?channel=zhongying&gid=bs05&token=guoziyun
 
 #EXTINF:-1 tvg-id="BSフジ_jp" tvg-name="BSフジ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-181-400x400.png" group-title="JAPÃO",BSフジ
-http://103.255.250.188:5002/bs06.m3u8?channel=zhongying&gid=bs06&token=guoziyun
+http://67.215.237.218:5002/bs06.m3u8?channel=zhongying&gid=bs06&token=guoziyun
 
 #EXTINF:-1 tvg-id="WOWOWプライム_jp" tvg-name="WOWOWプライム" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-191-400x400.png" group-title="JAPÃO",WOWOWプライム
-http://103.255.250.188:5002/bs12.m3u8?channel=zhongying&gid=bs12&token=guoziyun
+http://67.215.237.218:5002/bs12.m3u8?channel=zhongying&gid=bs12&token=guoziyun
 
 #EXTINF:-1 tvg-id="BS10プレミアム_jp" tvg-name="BS10プレミアム" tvg-logo="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" group-title="JAPÃO",BS10プレミアム
-http://103.255.250.188:5002/bs08.m3u8?channel=zhongying&gid=bs08&token=guoziyun
+http://67.215.237.218:5002/bs08.m3u8?channel=zhongying&gid=bs08&token=guoziyun
 
 #EXTINF:-1 tvg-id="WOWOWライブ_jp" tvg-name="WOWOWライブ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-192-400x400.png" group-title="JAPÃO",WOWOWライブ
-http://103.255.250.188:5002/bs20.m3u8?channel=zhongying&gid=bs20&token=guoziyun
+http://67.215.237.218:5002/bs20.m3u8?channel=zhongying&gid=bs20&token=guoziyun
 
 #EXTINF:-1 tvg-id="WOWOWシネマ_jp" tvg-name="WOWOWシネマ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-193-400x400.png" group-title="JAPÃO",WOWOWシネマ
-http://103.255.250.188:5002/bs07.m3u8?channel=zhongying&gid=bs07&token=guoziyun
+http://67.215.237.218:5002/bs07.m3u8?channel=zhongying&gid=bs07&token=guoziyun
 
 #EXTINF:-1 tvg-id="J-COM-BS_jp" tvg-name="J:COM BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-260-400x400.png" group-title="JAPÃO",J:COM BS
-http://103.255.250.188:5002/bs31.m3u8?channel=zhongying&gid=bs31&token=guoziyun
+http://67.215.237.218:5002/bs31.m3u8?channel=zhongying&gid=bs31&token=guoziyun
 
 #EXTINF:-1 tvg-id="J-SPORTS-1_jp" tvg-name="J SPORTS 1" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-168-400x400.png" group-title="JAPÃO",J SPORTS 1
-http://103.255.250.188:5002/bs18.m3u8?channel=zhongying&gid=bs18&token=guoziyun
+http://67.215.237.218:5002/bs18.m3u8?channel=zhongying&gid=bs18&token=guoziyun
 
 #EXTINF:-1 tvg-id="J-SPORTS-2_jp" tvg-name="J SPORTS 2" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-169-400x400.png" group-title="JAPÃO",J SPORTS 2
-http://103.255.250.188:5002/bs19.m3u8?channel=zhongying&gid=bs19&token=guoziyun
+http://67.215.237.218:5002/bs19.m3u8?channel=zhongying&gid=bs19&token=guoziyun
 
 #EXTINF:-1 tvg-id="J-SPORTS-3_jp" tvg-name="J SPORTS 3" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-158-400x400.png" group-title="JAPÃO",J SPORTS 3
-http://103.255.250.188:5002/bs21.m3u8?channel=zhongying&gid=bs21&token=guoziyun
+http://67.215.237.218:5002/bs21.m3u8?channel=zhongying&gid=bs21&token=guoziyun
 
 #EXTINF:-1 tvg-id="J-SPORTS-4_jp" tvg-name="J SPORTS 4" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-132-400x400.png" group-title="JAPÃO",J SPORTS 4
-http://103.255.250.188:5002/bs22.m3u8?channel=zhongying&gid=bs22&token=guoziyun
+http://67.215.237.218:5002/bs22.m3u8?channel=zhongying&gid=bs22&token=guoziyun
 
 #EXTINF:-1 tvg-id="GAORA-SPORTS_jp" tvg-name="GAORA SPORTS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-146-400x400.png" group-title="JAPÃO",GAORA SPORTS
-http://103.255.250.188:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
+http://67.215.237.218:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
 
 #EXTINF:-1 tvg-id="日テレジータス_jp" tvg-name="日テレジータス" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-166-400x400.png" group-title="JAPÃO",日テレジータス
-http://103.255.250.188:5002/cs02.m3u8?channel=zhongying&gid=cs02&token=guoziyun
+http://67.215.237.218:5002/cs02.m3u8?channel=zhongying&gid=cs02&token=guoziyun
 
 #EXTINF:-1 tvg-id="グリーンチャンネル_jp" tvg-name="グリーンチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-164-400x400.png" group-title="JAPÃO",グリーンチャンネル
-http://103.255.250.188:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
+http://67.215.237.218:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
 
 #EXTINF:-1 tvg-id="ゴルフネットワーク_jp" tvg-name="ゴルフネットワーク" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-167-400x400.png" group-title="JAPÃO",ゴルフネットワーク
-http://103.255.250.188:5002/cs03.m3u8?channel=zhongying&gid=cs03&token=guoziyun
+http://67.215.237.218:5002/cs03.m3u8?channel=zhongying&gid=cs03&token=guoziyun
 
 #EXTINF:-1 tvg-id="ディスカバリーチャンネル_jp" tvg-name="ディスカバリーチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-121-400x400.png" group-title="JAPÃO",ディスカバリーチャンネル
-http://103.255.250.188:5002/cs08.m3u8?channel=zhongying&gid=cs08&token=guoziyun
+http://67.215.237.218:5002/cs08.m3u8?channel=zhongying&gid=cs08&token=guoziyun
 
 #EXTINF:-1 tvg-id="ヒストリーチャンネル_jp" tvg-name="ヒストリーチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-134-400x400.png" group-title="JAPÃO",ヒストリーチャンネル
-http://103.255.250.188:5002/cs09.m3u8?channel=zhongying&gid=cs09&token=guoziyun
+http://67.215.237.218:5002/cs09.m3u8?channel=zhongying&gid=cs09&token=guoziyun
 
 #EXTINF:-1 tvg-id="ナショナル-ジオグラフィック_jp" tvg-name="ナショナル ジオグラフィック" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-142-400x400.png" group-title="JAPÃO",ナショナル ジオグラフィック
-http://103.255.250.188:5002/cs10.m3u8?channel=zhongying&gid=cs10&token=guoziyun
+http://67.215.237.218:5002/cs10.m3u8?channel=zhongying&gid=cs10&token=guoziyun
 
 #EXTINF:-1 tvg-id="アニマルプラネット_jp" tvg-name="アニマルプラネット" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-186-400x400.png" group-title="JAPÃO",アニマルプラネット
-http://103.255.250.188:5002/cs24.m3u8?channel=zhongying&gid=cs24&token=guoziyun
+http://67.215.237.218:5002/cs24.m3u8?channel=zhongying&gid=cs24&token=guoziyun
 
 #EXTINF:-1 tvg-id="ホームドラマチャンネル_jp" tvg-name="ホームドラマチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-141-400x400.png" group-title="JAPÃO",ホームドラマチャンネル
-http://103.255.250.188:5002/cs05.m3u8?channel=zhongying&gid=cs05&token=guoziyun
+http://67.215.237.218:5002/cs05.m3u8?channel=zhongying&gid=cs05&token=guoziyun
 
 #EXTINF:-1 tvg-id="ファミリー劇場_jp" tvg-name="ファミリー劇場" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-157-400x400.png" group-title="JAPÃO",ファミリー劇場
-http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
+http://67.215.237.218:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
 
 #EXTINF:-1 tvg-id="日本映画専門チャンネル_jp" tvg-name="日本映画専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-125-400x400.png" group-title="JAPÃO",日本映画専門チャンネル
-http://103.255.250.188:5002/bs23.m3u8?channel=zhongying&gid=bs23&token=guoziyun
+http://67.215.237.218:5002/bs23.m3u8?channel=zhongying&gid=bs23&token=guoziyun
 
 #EXTINF:-1 tvg-id="東映チャンネル_jp" tvg-name="東映チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-173-400x400.png" group-title="JAPÃO",東映チャンネル
-http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
+http://67.215.237.218:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
 
 #EXTINF:-1 tvg-id="時代劇専門チャンネル_jp" tvg-name="時代劇専門チャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-159-400x400.png" group-title="JAPÃO",時代劇専門チャンネル
-http://103.255.250.188:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
+http://67.215.237.218:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
 
 #EXTINF:-1 tvg-id="衛星劇場_jp" tvg-name="衛星劇場" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-127-400x400.png" group-title="JAPÃO",衛星劇場
-http://103.255.250.188:5002/cs22.m3u8?channel=zhongying&gid=cs22&token=guoziyun
+http://67.215.237.218:5002/cs22.m3u8?channel=zhongying&gid=cs22&token=guoziyun
 
 #EXTINF:-1 tvg-id="フジテレビNEXT_jp" tvg-name="フジテレビNEXT" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-137-400x400.png" group-title="JAPÃO",フジテレビNEXT
-http://103.255.250.188:5002/cs26.m3u8?channel=zhongying&gid=cs26&token=guoziyun
+http://67.215.237.218:5002/cs26.m3u8?channel=zhongying&gid=cs26&token=guoziyun
 
 #EXTINF:-1 tvg-id="ディズニー・チャンネル_jp" tvg-name="Disney Channel" tvg-logo="https://lumiere-a.akamaihd.net/v1/images/tv_dc_logo_2a392203.png" group-title="JAPÃO",Disney Channel
-http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+http://67.215.237.218:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 
 #EXTINF:-1 tvg-id="カートゥーン-ネットワーク_jp" tvg-name="カートゥーン ネットワーク" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-171-400x400.png" group-title="JAPÃO",カートゥーン ネットワーク
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+http://67.215.237.218:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 #EXTINF:-1 tvg-id="キッズステーション_jp" tvg-name="キッズステーション" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-163-400x400.png" group-title="JAPÃO",キッズステーション
-http://103.255.250.188:5002/cs07.m3u8?channel=zhongying&gid=cs07&token=guoziyun
+http://67.215.237.218:5002/cs07.m3u8?channel=zhongying&gid=cs07&token=guoziyun
 
 #EXTINF:-1 tvg-id="MTV_jp" tvg-name="MTV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-150-400x400.png" group-title="JAPÃO",MTV
-http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+http://67.215.237.218:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 
 #EXTINF:-1 tvg-id="スペースシャワーTV_jp" tvg-name="スペースシャワーTV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-156-400x400.png" group-title="JAPÃO",スペースシャワーTV
-http://103.255.250.188:5002/bs26.m3u8?channel=zhongying&gid=bs26&token=guoziyun
+http://67.215.237.218:5002/bs26.m3u8?channel=zhongying&gid=bs26&token=guoziyun
 
 #EXTINF:-1 tvg-id="歌謡ポップスチャンネル_jp" tvg-name="歌謡ポップスチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-175-400x400.png" group-title="JAPÃO",歌謡ポップスチャンネル
-http://103.255.250.188:5002/cs13.m3u8?channel=zhongying&gid=cs13&token=guoziyun
+http://67.215.237.218:5002/cs13.m3u8?channel=zhongying&gid=cs13&token=guoziyun
 
 #EXTINF:-1 tvg-id="CNNj_jp" tvg-name="CNNj" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-180-400x400.png" group-title="JAPÃO",CNNj
-http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
+http://67.215.237.218:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 
 #EXTINF:-1 tvg-id="BBCニュース_jp" tvg-name="BBCニュース" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-257-400x400.png" group-title="JAPÃO",BBCニュース
-http://103.255.250.188:5002/cs15.m3u8?channel=zhongying&gid=cs15&token=guoziyun
+http://67.215.237.218:5002/cs15.m3u8?channel=zhongying&gid=cs15&token=guoziyun
 
 #EXTINF:-1 tvg-id="TBS-NEWS_jp" tvg-name="TBS NEWS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-152-400x400.png" group-title="JAPÃO",TBS NEWS
-http://103.255.250.188:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
+http://67.215.237.218:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
 
 #EXTINF:-1 tvg-id="ショップチャンネル_jp" tvg-name="ショップチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-140-400x400.png" group-title="JAPÃO",ショップチャンネル
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
