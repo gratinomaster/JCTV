@@ -1,43 +1,57 @@
-#EXTM3U url-tvg="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz" x-tvg-url="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz"
+#EXTM3U url-tvg="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz,https://www.open-epg.com/files/venezuela.xml.gz" x-tvg-url="https://github.com/gratinomaster/JCTV/raw/refs/heads/main/EPGVE.xml.gz,https://www.open-epg.com/files/venezuela.xml.gz"
+# VENEZUELA — revisada em 16/12/2026. Ordem conforme o line-up da TDT venezuelana (ISDB-Tb, canais 22 a 25) publicado em "Televisión digital terrestre en Venezuela", seguida das emissoras privadas de TV aberta e dos canais regionais/de cabo.
+# TDT: 22.1 VTV, 22.2 Telesur, 22.3 HispanTV, 22.4 RT en Español, 23.1 TVes, 23.2 TLT, 23.3 Meridiano TV, 23.6 Canal I, 24.1 ShowVen TV, 24.2 CGTN-Español, 24.3 123TV, 24.4 ConCiencia TV, 24.5 Ávila TV, 25.1 ViVe, 25.3 Colombeia, 25.4 ANTV, 25.5 TV FANB, 25.6 Globovisión.
+# Fora da TDT desde 2024-2026: Televen (removida em 09/10/2024) e Venevisión (removida em 29/01/2026); ambas seguem como TV aberta e entram depois do bloco da TDT, junto com Vale TV.
+# Testes com ffprobe/ffmpeg em 16/12/2026: VTV, Telesur, RT en Español, TVes, ShowVen, Colombeia, ANTV, Globovisión, Venevisión, Televen, Vale TV, Vepaco, Promar, TeleAragua, Guaro e Latina decodificam vídeo e conferem com a emissora (logos e/ou marcas d'água vistos nos frames).
+# Offline/indisponíveis nos testes de 16/12/2026, por isso fora da lista (sem link inventado): HispanTV (cdnlive.presstv.ir não resolve e live.presstv.ir devolve erro de I/O), TLT e Meridiano TV (181.78.8.199 devolve 404), Canal I (só barras de cor), 123TV (espelho exibindo VTV), ConCiencia TV e TV FANB (barras de cor/404), ViVe (barras de cor), Ávila TV e CGTN-Español (sem HLS público válido) e Inter TV (conexão recusada em streamtv.intervenhosting.net:3439).
+# EPG: o cabeçalho mantém a fonte que já existia no repositório (EPGVE.xml.gz) e passa a incluir https://www.open-epg.com/files/venezuela.xml.gz, que tem programação de hoje (16/12/2026). O EPGVE.xml.gz do repositório está retornando 404 (arquivo não existe mais na branch main), então ele não fornece grade; o open-epg é a fonte efetiva da guia.
+# IDs usados são os IDs reais do XMLTV open-epg (VTV.ve, TELESUR.ve, RUSSIATODAY.ve, TVES.ve, SHOWVENTV.ve, COLOMBEIA.ve, ANTV.ve, GLOBOVISION.ve, VENEVISION.ve, TELEVEN.ve, VALETV.ve, VEPACOTV.ve), todos com programas em 16/12/2026. Promar TV, TeleAragua, Guaro TV e Latina TV não têm ID nesse XMLTV e ficam com tvg-id vazio, sem invenção.
+# Logos oficiais/atuais em PNG ou JPEG por HTTPS; nenhum SVG e nenhuma imagem de i.imgur.com.
 
-#EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/TeleSUR.png/500px-TeleSUR.png" group-title="VENEZUELA",Telesur
+#EXTINF:-1 tvg-id="VTV.ve" tvg-name="VTV" tvg-chno="22.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Venezolana_de_Televisi%C3%B3n_2018.svg/250px-Venezolana_de_Televisi%C3%B3n_2018.svg.png" group-title="VENEZUELA - TDT",Venezolana de Televisión (TDT 22.1)
+https://cdnbarinas.tvzamora.com/vtv/index.m3u8
+
+#EXTINF:-1 tvg-id="TELESUR.ve" tvg-name="Telesur" tvg-chno="22.2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/TeleSUR.png/500px-TeleSUR.png" group-title="VENEZUELA - TDT",Telesur (TDT 22.2)
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RUSSIATODAY.ve" tvg-name="RT en Español" tvg-chno="22.4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/250px-Russia-today-logo.svg.png" group-title="VENEZUELA - TDT",RT en Español (TDT 22.4)
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVES.ve" tvg-name="TVes" tvg-chno="23.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TVes_logo.PNG/250px-TVes_logo.PNG" group-title="VENEZUELA - TDT",TVes (TDT 23.1)
+http://45.226.205.96:48000/play/a0dn/index.m3u8
 
-
-
-#EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Showven.png/250px-Showven.png" group-title="VENEZUELA",ShowVen TV
+#EXTINF:-1 tvg-id="SHOWVENTV.ve" tvg-name="ShowVen TV" tvg-chno="24.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Showven.png/250px-Showven.png" group-title="VENEZUELA - TDT",ShowVen TV (TDT 24.1)
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
+#EXTINF:-1 tvg-id="COLOMBEIA.ve" tvg-name="Colombeia" tvg-chno="25.3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Logo_Colombeia.png/250px-Logo_Colombeia.png" group-title="VENEZUELA - TDT",Colombeia (TDT 25.3)
+http://200.59.191.177:8000/play/a0la/index.m3u8
 
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" tvg-chno="25.4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ANTV_Logo_2023.webp/250px-ANTV_Logo_2023.webp.png" group-title="VENEZUELA - TDT",ANTV - Asamblea Nacional Televisión (TDT 25.4)
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 
-#EXTINF:-1 tvg-id="Venevision.ve" tvg-logo="https://w2-venevision-com.s3.amazonaws.com/public/media/seo/logo-venevision_600x600.png" group-title="VENEZUELA",Venevision
+#EXTINF:-1 tvg-id="GLOBOVISION.ve" tvg-name="Globovisión" tvg-chno="25.6" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA - TDT",Globovisión (TDT 25.6)
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VENEVISION.ve" tvg-name="Venevisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Logotipo_de_Venevisi%C3%B3n_%28alternate_blue_version%29.svg/250px-Logotipo_de_Venevisi%C3%B3n_%28alternate_blue_version%29.svg.png" group-title="VENEZUELA - TV Aberta",Venevisión (Venezuela, TV aberta)
 http://181.78.8.199:8000/play/a0if/index.m3u8
 
-#EXTINF:-1 tvg-id="Globovision.ve" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA",Globovision
-http://181.78.8.199:8000/play/a09k/index.m3u8
+#EXTINF:-1 tvg-id="TELEVEN.ve" tvg-name="Televen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/250px-Televen_%282024%29.svg.png" group-title="VENEZUELA - TV Aberta",Televen (Venezuela, TV aberta)
+http://38.134.250.110:8000/play/a02i/index.m3u8
 
-
-
-#EXTINF:-1 tvg-id="ValeTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Logo_de_VALE_TV.png/250px-Logo_de_VALE_TV.png" group-title="VENEZUELA",Vale TV
+#EXTINF:-1 tvg-id="VALETV.ve" tvg-name="Vale TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Logo_de_VALE_TV.png/250px-Logo_de_VALE_TV.png" group-title="VENEZUELA - TV Aberta",Vale TV (Venezuela, TV aberta)
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VepacoTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo-Vepaco-TV.png" group-title="VENEZUELA",Vepaco TV
+#EXTINF:-1 tvg-id="VEPACOTV.ve" tvg-name="Vepaco TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo-Vepaco-TV.png" group-title="VENEZUELA - Regional",Vepaco TV (Venezuela)
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Promar TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Promar_Television.png/250px-Promar_Television.png" group-title="VENEZUELA - Regional",Promar TV (Venezuela)
+https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LatinaTV.ve" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="VENEZUELA",Latina TV
-https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TeleAragua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/TeleAragua_Logo.png/250px-TeleAragua_Logo.png" group-title="VENEZUELA - Regional",TeleAragua (Venezuela)
+http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 
-#EXTINF:-1 tvg-id="PromarTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Promar_Television.png/250px-Promar_Television.png" group-title="VENEZUELA",Promar TV
-http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8
-
-#EXTINF:-1 tvg-id="InterTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/LOGO_INTER_470x198_px.jpg/500px-LOGO_INTER_470x198_px.jpg" group-title="VENEZUELA",Inter TV
-https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-id="GuaroTV.ve" tvg-logo="https://guarotv.net/wp-content/uploads/2024/08/logo300.png" group-title="VENEZUELA",Guaro TV
+#EXTINF:-1 tvg-id="" tvg-name="Guaro TV" tvg-logo="https://guarotv.net/wp-content/uploads/2024/08/logo300.png" group-title="VENEZUELA - Regional",Guaro TV (Venezuela)
 https://stream.guarotv.net:3592/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-id="TeleAragua.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/TeleAragua_Logo.png/250px-TeleAragua_Logo.png" group-title="VENEZUELA",TeleAragua
-http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
+#EXTINF:-1 tvg-id="" tvg-name="Latina TV" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="VENEZUELA - Regional",Latina TV (Venezuela)
+https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
