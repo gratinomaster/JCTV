@@ -1,13 +1,12 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-# JAPÃO — revisado em 16/12/2026 (JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). Em 16/12/2026 as quatro responderam HTTP 200 por cliente HTTP (guides.xml 19,3 MB; jcom.xml 21,4 MB; epg_ultimate.xml 13,4 MB; kai-epg.xml 12,3 MB) e todas têm programação para 16/12/2026 (JST). guides.xml é a fonte dos tvg-id abaixo. No Chromium headless, jcom.xml exibe o XML; guides.xml e epg_ultimate.xml são servidos como download (application/octet-stream/attachment) e o navegador aborta a renderização; kai-epg.xml exibe o desafio Cloudflare ("Just a moment...") apesar de responder 200 por cliente HTTP. As quatro fontes foram mantidas no cabeçalho por já existirem.
-# tvg-ids: os 80 ids existem no guides.xml (nenhum id inventado) e todos têm programação para 16/12/2026 (JST); em 22:16 JST os 80 tinham programa no ar na grade do guides.xml. jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
-# Testes com ffmpeg em 16/12/2026: os 80 links decodificam vídeo e tiveram frame capturado; identidade conferida pelo primeiro frame e pela grade do dia. Nenhum canal offline e nenhum bloco #EXTINF sem URL. Os 4 links mov3.co exigem o referrer https://mov3.co/ já declarado em #EXTVLCOPT.
-# Links: os 80 retornaram apenas HLS (m3u8) em HTTP 200/206, sem HTML, executável ou redirecionamento suspeito.
-# Logos: os 80 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem hospedagem i.imgur), com no mínimo 5,7 KB, e foram conferidos visualmente contra o nome de cada canal. Nomes do FAST TV seguem a lista oficial (fastv.jp).
-# Adicionados (mantidos da revisão anterior): 東映チャンネル (CS filmes/tokusatsu, mesmo estilo de 日本映画専門チャンネル) e 衛星劇場 (CS drama asiático, mesmo estilo de WOWOW/時代劇専門チャンネル); frame, logo e EPG do dia reconferidos em 16/12/2026.
-# Correção de 16/12/2026: os 44 canais que usavam 103.255.250.188:5002 ficaram sem rota global e foram migrados para a mesma origem do provedor em 67.215.237.218:5002 (mesmos caminhos, token e parâmetros); os 44 links foram reconferidos com ffmpeg. Os relays continuam HTTP; não há alternativa HTTPS pública verificada para os mesmos canais.
+# JAPÃO — revisado em 17/12/2026 (JST). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS e canais gratuitos/FAST.
+# EPG: as 4 fontes HTTPS existentes foram preservadas (nenhuma removida). Em 17/12/2026 (JST) guides.xml, jcom.xml e epg_ultimate.xml responderam HTTP 200; kai-epg.xml respondeu HTTP 403/desafio Cloudflare ("Just a moment...") em cliente HTTP e no Chromium headless — mantido no cabeçalho por já existir, mas não funciona sem passar pelo desafio JS. guides.xml é a fonte dos tvg-id abaixo e tem programação para hoje (17/12/2026, JST).
+# tvg-ids: os 82 ids existem no guides.xml (nenhum id inventado) e todos têm programação para 17/12/2026 (JST); os programas do horário atual conferem com o conteúdo dos streams. jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
+# Testes com ffmpeg em 17/12/2026 (JST): os 82 links decodificam vídeo e tiveram frame capturado; identidade conferida pelo primeiro frame, marca-d'água e grade do dia. Nenhum dos 80 canais anteriores estava offline (nenhum removido) e nenhum bloco #EXTINF está sem URL. Os 4 links mov3.co exigem o referrer https://mov3.co/ já declarado em #EXTVLCOPT.
+# Links: os 82 retornaram apenas HLS (m3u8) com #EXTM3U em HTTP 200, sem HTML, executável ou redirecionamento suspeito.
+# Logos: os 82 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem hospedagem i.imgur), e foram conferidos visualmente contra o nome de cada canal.
+# Adicionados nesta revisão (2, mesmo estilo dos já presentes, mais relevantes disponíveis na mesma origem): ムービープラス (CS filmes, tvg-id real ムービープラス_jp, stream cs14) e アニマックス (anime, tvg-id real アニマックス_jp, stream bs15); frame, logo e EPG do dia reconferidos em 17/12/2026.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://67.215.237.218:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
@@ -148,6 +147,9 @@ http://67.215.237.218:5002/cs04.m3u8?channel=zhongying&gid=cs04&token=guoziyun
 #EXTINF:-1 tvg-id="衛星劇場_jp" tvg-name="衛星劇場" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-127-400x400.png" group-title="JAPÃO",衛星劇場
 http://67.215.237.218:5002/cs22.m3u8?channel=zhongying&gid=cs22&token=guoziyun
 
+#EXTINF:-1 tvg-id="ムービープラス_jp" tvg-name="ムービープラス" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65534-122-400x400.png" group-title="JAPÃO",ムービープラス
+http://67.215.237.218:5002/cs14.m3u8?channel=zhongying&gid=cs14&token=guoziyun
+
 #EXTINF:-1 tvg-id="フジテレビNEXT_jp" tvg-name="フジテレビNEXT" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-137-400x400.png" group-title="JAPÃO",フジテレビNEXT
 http://67.215.237.218:5002/cs26.m3u8?channel=zhongying&gid=cs26&token=guoziyun
 
@@ -159,6 +161,9 @@ http://67.215.237.218:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 #EXTINF:-1 tvg-id="キッズステーション_jp" tvg-name="キッズステーション" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-163-400x400.png" group-title="JAPÃO",キッズステーション
 http://67.215.237.218:5002/cs07.m3u8?channel=zhongying&gid=cs07&token=guoziyun
+
+#EXTINF:-1 tvg-id="アニマックス_jp" tvg-name="アニマックス" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-149-400x400.png" group-title="JAPÃO",アニマックス
+http://67.215.237.218:5002/bs15.m3u8?channel=zhongying&gid=bs15&token=guoziyun
 
 #EXTINF:-1 tvg-id="MTV_jp" tvg-name="MTV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-150-400x400.png" group-title="JAPÃO",MTV
 http://67.215.237.218:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
