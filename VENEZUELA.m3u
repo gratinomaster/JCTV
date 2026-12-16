@@ -2,10 +2,10 @@
 # VENEZUELA — revisada em 16/12/2026. Ordem conforme o line-up da TDT venezuelana (ISDB-Tb, canais 22 a 25) publicado em "Televisión digital terrestre en Venezuela", seguida das emissoras privadas de TV aberta e dos canais regionais/de cabo.
 # TDT: 22.1 VTV, 22.2 Telesur, 22.3 HispanTV, 22.4 RT en Español, 23.1 TVes, 23.2 TLT, 23.3 Meridiano TV, 23.6 Canal I, 24.1 ShowVen TV, 24.2 CGTN-Español, 24.3 123TV, 24.4 ConCiencia TV, 24.5 Ávila TV, 25.1 ViVe, 25.3 Colombeia, 25.4 ANTV, 25.5 TV FANB, 25.6 Globovisión.
 # Fora da TDT desde 2024-2026: Televen (removida em 09/10/2024) e Venevisión (removida em 29/01/2026); ambas seguem como TV aberta e entram depois do bloco da TDT, junto com Vale TV.
-# Testes com ffprobe/ffmpeg em 16/12/2026: VTV, Telesur, RT en Español, TVes, ShowVen, Colombeia, ANTV, Globovisión, Venevisión, Televen, Vale TV, Vepaco, Promar, TeleAragua, Guaro e Latina decodificam vídeo e conferem com a emissora (logos e/ou marcas d'água vistos nos frames).
-# Offline/indisponíveis nos testes de 16/12/2026, por isso fora da lista (sem link inventado): HispanTV (cdnlive.presstv.ir não resolve e live.presstv.ir devolve erro de I/O), TLT e Meridiano TV (181.78.8.199 devolve 404), Canal I (só barras de cor), 123TV (espelho exibindo VTV), ConCiencia TV e TV FANB (barras de cor/404), ViVe (barras de cor), Ávila TV e CGTN-Español (sem HLS público válido) e Inter TV (conexão recusada em streamtv.intervenhosting.net:3439).
+# Testes com ffprobe/ffmpeg em 16/12/2026: VTV, Telesur, RT en Español, TVes, CGTN-Español, ShowVen, ViVe, Colombeia, ANTV, TV FANB, Globovisión, Venevisión, Televen, Vale TV, Vepaco, Promar, TeleAragua, Guaro e Latina decodificam vídeo e conferem com a emissora (logos e/ou marcas d'água vistos nos frames). O sinal da TVes exibia o selo "REDIFUSIÓN" (bloco de reprises) durante o teste, mas o mesmo link é listado como TVes pelo iptv-org e pelo Free-TV.
+# Offline/indisponíveis nos testes de 16/12/2026, por isso fora da lista (sem link inventado): HispanTV (cdnlive.presstv.ir não resolve e live.presstv.ir devolve erro de I/O), TLT e Meridiano TV (181.78.8.199 devolve 404), Canal I (só barras de cor), 123TV (espelho exibindo VTV), ConCiencia TV (barras de cor/404), Ávila TV (sem HLS público válido) e Inter TV (conexão recusada em streamtv.intervenhosting.net:3439). TV FANB, ViVe e CGTN-Español, antes tratados como indisponíveis, foram reconfirmados com sinal válido em 16/12/2026 e entram na lista.
 # EPG: o cabeçalho mantém a fonte que já existia no repositório (EPGVE.xml.gz) e passa a incluir https://www.open-epg.com/files/venezuela.xml.gz, que tem programação de hoje (16/12/2026). O EPGVE.xml.gz do repositório está retornando 404 (arquivo não existe mais na branch main), então ele não fornece grade; o open-epg é a fonte efetiva da guia.
-# IDs usados são os IDs reais do XMLTV open-epg (VTV.ve, TELESUR.ve, RUSSIATODAY.ve, TVES.ve, SHOWVENTV.ve, COLOMBEIA.ve, ANTV.ve, GLOBOVISION.ve, VENEVISION.ve, TELEVEN.ve, VALETV.ve, VEPACOTV.ve), todos com programas em 16/12/2026. Promar TV, TeleAragua, Guaro TV e Latina TV não têm ID nesse XMLTV e ficam com tvg-id vazio, sem invenção.
+# IDs usados são os IDs reais do XMLTV open-epg (VTV.ve, TELESUR.ve, RUSSIATODAY.ve, TVES.ve, CGTNESPANOL.ve, SHOWVENTV.ve, VIVETV.ve, COLOMBEIA.ve, ANTV.ve, FANBTV.ve, GLOBOVISION.ve, VENEVISION.ve, TELEVEN.ve, VALETV.ve, VEPACOTV.ve), todos com programas em 16/12/2026. Promar TV, TeleAragua, Guaro TV e Latina TV não têm ID nesse XMLTV e ficam com tvg-id vazio, sem invenção.
 # Logos oficiais/atuais em PNG ou JPEG por HTTPS; nenhum SVG e nenhuma imagem de i.imgur.com.
 
 #EXTINF:-1 tvg-id="VTV.ve" tvg-name="VTV" tvg-chno="22.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Venezolana_de_Televisi%C3%B3n_2018.svg/250px-Venezolana_de_Televisi%C3%B3n_2018.svg.png" group-title="VENEZUELA - TDT",Venezolana de Televisión (TDT 22.1)
@@ -23,11 +23,20 @@ http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="SHOWVENTV.ve" tvg-name="ShowVen TV" tvg-chno="24.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Showven.png/250px-Showven.png" group-title="VENEZUELA - TDT",ShowVen TV (TDT 24.1)
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
+#EXTINF:-1 tvg-id="CGTNESPANOL.ve" tvg-name="CGTN Español" tvg-chno="24.2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-spanish-int.png" group-title="VENEZUELA - TDT",CGTN Español (TDT 24.2)
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VIVETV.ve" tvg-name="ViVe" tvg-chno="25.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vive_Venezuela_2026.svg/250px-Vive_Venezuela_2026.svg.png" group-title="VENEZUELA - TDT",ViVe - Visión Venezuela (TDT 25.1)
+http://200.59.191.177:8000/play/a0l6/index.m3u8
+
 #EXTINF:-1 tvg-id="COLOMBEIA.ve" tvg-name="Colombeia" tvg-chno="25.3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Logo_Colombeia.png/250px-Logo_Colombeia.png" group-title="VENEZUELA - TDT",Colombeia (TDT 25.3)
 http://200.59.191.177:8000/play/a0la/index.m3u8
 
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" tvg-chno="25.4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ANTV_Logo_2023.webp/250px-ANTV_Logo_2023.webp.png" group-title="VENEZUELA - TDT",ANTV - Asamblea Nacional Televisión (TDT 25.4)
 https://cdnbarinas.tvzamora.com/antv/index.m3u8
+
+#EXTINF:-1 tvg-id="FANBTV.ve" tvg-name="TV FANB" tvg-chno="25.5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/TVFANB_Logo_2021.png/250px-TVFANB_Logo_2021.png" group-title="VENEZUELA - TDT",TV FANB - Televisora de la Fuerza Armada (TDT 25.5)
+http://200.59.191.177:8000/play/a0le/index.m3u8
 
 #EXTINF:-1 tvg-id="GLOBOVISION.ve" tvg-name="Globovisión" tvg-chno="25.6" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA - TDT",Globovisión (TDT 25.6)
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
