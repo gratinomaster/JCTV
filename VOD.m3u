@@ -1,33 +1,197 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46712_77584_54941.png?v=3&w=860" group-title="RTP",24 Horas de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261214000000e342t9618.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48059_77630_17654.png?v=3&w=860" group-title="RTP",Notícias Noite 2ª Edição de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261214000000e254t4472.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46616_77587_12514.png?v=3&w=860" group-title="RTP",Bom Dia Portugal de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261214090118e248t0328.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46617_75909_98195.png?v=3&w=860" group-title="RTP",Praça da Alegria de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261214105718e226t0360.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46618_77589_75229.png?v=3&w=860" group-title="RTP",Jornal da Tarde de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261214135718e348t0603.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261214150727e184t1147.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47963_77557_69722.png?v=3&w=860" group-title="RTP",Portugal em Rede de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16049/p16049_1_20261214181118e243t0314.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261214205118e348t0367.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48564_79101_87581.png?v=3&w=860" group-title="RTP",Meteorologia Açores de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261214205947et0729.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261214212148et7116.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261214214152e346t7801.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261214214742e342t9468.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261214220732e343t9965.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41676_64183_23445.jpg?v=3&w=860" group-title="RTP",Ordem do Dia Episódio 30 - de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16173/p16173_1_20261214222750e030t5588.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46823_75191_44663.jpg?v=3&w=860" group-title="RTP",Açores Hoje de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16227/p16227_20261214232142et2483.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41674_64181_81573.png?v=3&w=860" group-title="RTP",Prolongamento Episódio 40 - de 14 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16174/p16174_1_20261214234152e040t9829.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-prepara-batido-matricula-honor_17357648.png" group-title="VOD",Marc Biarnés prepara un batido "de matrícula de honor"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/6/9/1797332849296.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357648
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/programa-6_17357541.png" group-title="VOD",María del Monte, Boris Izaguirre, Luis Merlo y Valeria Vegas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_LACENT2/mp4/0/1/1796926007610.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357541
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/audiencia-nacional-condena-fernandez-diaz-kitchen_17359188.png" group-title="VOD",La Audiencia Nacional condena a 12 años de cárcel a Jorge Fernández Díaz y su número dos por el caso Kitchen
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLATARD/mp4/5/4/1797356656145.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17359188
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/gobierno-aprueba-subida-pensiones-2027_17358902.png" group-title="VOD",El Gobierno aprueba la subida de las pensiones de 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDECON/mp4/1/5/1797343866551.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358902
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/ciberataque-redsys-afecta-500000-tarjetas-bancarias-cyber-monday_17358827.png" group-title="VOD",Un ciberataque a Redsys afecta a 500.000 tarjetas bancarias durante el Cyber Monday
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDECON/mp4/6/3/1797344055036.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358827
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/govern-activa-per-primer-cop-protocol-canonges-per-acomiadar-maragall_17358812.png" group-title="VOD",El Govern activa per primer cop el protocol Canonges per acomiadar Maragall
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/5/4/1797340598745.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358812
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/adelanto-canciones_17358174.png" group-title="VOD",Los artistas del Benidorm Fest 2027 desvelan los adelantos de las 18 canciones
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/8/2/1797336492028.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358174
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/matinal-15-12-2026_17357824.png" group-title="VOD",Altas presiones con nieblas intensas en la meseta Norte
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_TIEMPO/mp4/0/3/1797312208030.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357824
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/paula-vazquez-directa-desde-hasta-fin-del-mundo_17353382.png" group-title="VOD",Paula Vázquez llega directa desde el nuevo 'Hasta el fin del mundo'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/0/0/1797265215100.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17353382
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-ros-convive-preadolescente-6-anos_17353356.png" group-title="VOD",Valeria Ros convive con una preadolescente de 6 años
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/3/1/1796919429713.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17353356
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/billetes-euro-tendran-nuevo-diseno-aves-rios-sedes-ue_17357658.png" group-title="VOD",Los billetes de euro tendrán un nuevo diseño: aves, ríos y sedes de la UE
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SW3TD2CE/mp4/8/4/1797279151648.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357658
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/juicio-euskadi-caso-pelicot-espanol_17357687.png" group-title="VOD",Juicio en Euskadi al 'caso Pelicot español'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/1/0/1797280286601.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357687
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/adolfo-suarez-valora-resultados-del-referendum-sobre-ley-reforma-politica_17356987.png" group-title="VOD",Adolfo Suárez valora los resultados del referéndum sobre la Ley de la Reforma Política
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SV18RTV/mp4/3/8/1797255714883.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17356987
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/carlos-sainz-rally-dakar-2027_17356840.png" group-title="VOD",Carlos Sainz: "El cronómetro me anima a seguir"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SDKAR19/mp4/9/1/1797254019619.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17356840
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/trump-preside-cumbre-del-g20-miami-sin-perspectivas-grandes-acuerdos_17356310.png" group-title="VOD",Trump preside la cumbre del G20 en Miami sin perspectivas de grandes acuerdos
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SNOTI24/mp4/9/3/1797244101639.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17356310
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/iconicas-almudena-grandes_17351543.png" group-title="VOD",Icónicas: Almudena Grandes
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPF56X/mp4/1/0/1796896760201.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17351543
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/sobra-medicacion-falta-psicologia-aumenta-uso-tranquilizantes_17355661.png" group-title="VOD",Aumenta el uso de los tranquilizantes
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STD4FDSS/mp4/8/4/1797172567648.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17355661
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/vale-ya-conchita-canta-vale-ya-cancion-mal-su-nuevo-disco_17333708.png" group-title="VOD",Conchita canta en Vale ya! la canción 'Mal' de su nuevo disco
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/4/5/1796917356654.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333708
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/conchita-nuevo-disco-valeria-ros-no-soy-adulta-funcional_17351522.png" group-title="VOD",Conchita presenta su nuevo disco y se confiesa ante Valeria Ros: "No soy una adulta muy funcional"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/3/1796917282932.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17351522
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/vale-ya-adri-romeo-dice-vale-ya-comicos-quejicas_17333638.png" group-title="VOD",Adri Romeo dice 'Vale ya!' a los cómicos quejicas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/7/1796917163678.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333638
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/vale-ya-valeria-ros-se-harta-caminar-sin-destino_17333699.png" group-title="VOD",Valeria Ros se harta de caminar sin un destino
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/1/5/1796914968051.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333699
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/karla-sofia-gascon-tsunami-tailandia-2004_17352520.png" group-title="VOD",La actriz recuerda en ¡Menudo Cuadro! cómo el inicio de una serie le llevó a aplazar su luna de miel en Tailandia justo antes del tsunami de 2004.
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/3/1/1796927458613.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17352520
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/estudio-plantea-evitar-quimioterapia-cancer-mama-alto-riesgo-gracias-tratamiento-previo-cirugia_17350741.png" group-title="VOD",Un estudio plantea evitar la quimioterapia en los cáncer de mama de alto riesgo gracias a un tratamiento previo a la cirugía
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/9/7/1796848855079.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17350741
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/samanta-villar-fomo-total-fundamental-preservar-intimidad-menores_17350572.png" group-title="VOD",Samanta Villar en 'FOMO TOTAL': "Es fundamental preservar la intimidad de los menores"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ENPENT/mp4/7/4/1796839922847.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17350572
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/pp-melilla-junta-electoral-anomalias-electoral-29-noviembre_17345578.png" group-title="VOD",El PP de Melilla pondrá en conocimiento de la Junta Electoral "anomalías detectadas durante el proceso electoral" del 29 de noviembre
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SMELI01/mp4/9/5/1796401493659.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17345578
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/dolores-redondo-exitora-momento-todas-noches-todas-ciudades_17343511.png" group-title="VOD",Dolores Redondo, "exitora" del momento, presenta 'Todas las noches, todas las ciudades'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/6/1796319553969.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343511
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-saca-version-jugona_17343509.png" group-title="VOD",Valeria saca su versión más jugona
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/4/1796319426842.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17343509
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/javier-giner-solteria-rosca-soledad_17318015.png" group-title="VOD",Javier Giner: "Yo me he pasado de rosca en mi soledad"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/5/4/1794918807845.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17318015
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/chiara-ferragni-internacional_17342054.png" group-title="VOD",Chiara Ferragni, Premio Ídolo Internacional
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796247897032.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342054
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/actuacion-estopa_17341979.png" group-title="VOD",Actuación de Estopa en los Premios Ídolo 2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/4/1796248486142.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341979
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marta-diaz-reivindica-empatia-ganadora-premio-idolo-2026_17342051.png" group-title="VOD",Marta Díaz, ganadora del Premio Ídolo 2026, reivindica la empatía: "Es muy fácil juzgar y muy difícil ponerse en la piel de los demás"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/1/5/1796248043951.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342051
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/ibai-llanos-ganador-jurado_17342047.png" group-title="VOD",Ibai Llanos, ganador del jurado en los Premios Ídolo: "Ganamos mucho dinero y somos muy privilegiados"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/6/1796247463469.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342047
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/emocionante-discurso-alex-roca-dedicado-mujer_17342028.png" group-title="VOD",Álex Roca pone en pie a los Premios Ídolo 2026 con su emotiva dedicatoria a su mujer: "Ella es mi ídolo"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/6/4/1796245958446.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342028
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/auron-play-ganador-premio-idolo-categoria-streamer_17342010.png" group-title="VOD",Auron Play, ganador al Premio Ídolo en la categoría Streamer
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/7/0/1796245384907.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17342010
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/actuacion-begona-gris_17341991.png" group-title="VOD",Actuación de Begoña en los Premios Ídolo 2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/5/1/1796244819615.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341991
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/mayte-hidalgo-premio-humor_17341968.png" group-title="VOD",Mayte Hidalgo: "Este Ídolo va para las creadoras de más de 40 años"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796243304532.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341968
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/mejores-momentos-alfombra-roja-premios-idolo_17341942.png" group-title="VOD",¿Quién ha llevado el mejor look de los Premios Ídolo 2026? Ibán García, Inés Hernand y Marina Rivers, deciden
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/5/5/1796241880255.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341942
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/samantha-hudson-alfombra-roja_17341921.png" group-title="VOD",Samantha Hudson: "Tenemos un problema muy serio de racismo en esta sociedad"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/3/2/1796241006023.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341921
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/violeta-mangrinan_17341915.png" group-title="VOD",Violeta Mangriñán, en los Premios Ídolo 2026: "No quiero merendarme insultos todos los días"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/6/1796240543460.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341915
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marta-diaz-polemica-gta_17341912.png" group-title="VOD",Marta Díaz, en los Premios Ídolo: "Me supo mal la polémica del GTA, pero estoy muy bien"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/3/0/1796240711603.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341912
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/dulceida-fundadora_17341901.png" group-title="VOD",Dulceida, en la alfombra roja: "Los Premios Ídolo de este año son más grandes que nunca"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/8/4/1796240189348.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341901
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/magdalenita-espero-ganar_17341893.png" group-title="VOD",Magdalenita: "Me han hecho venir del pueblo, así que espero ganar"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/1/1796239657519.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341893
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/estopa-alfombra_17341887.png" group-title="VOD",Estopa, en los Premios Ídolo 2026: "Nos tenemos el uno al otro y eso nos ayuda mucho"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/5/1796239384159.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341887
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/shannis-queremos-crear-idioma-lugar-seguro_17341877.png" group-title="VOD",Shannis, en los Premios Ídolo: "Queremos crear un idioma y un lugar seguro"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/8/7/1796239193778.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341877
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/andrea-compton-congelado-ligues_17341843.png" group-title="VOD",Andrea Compton: "Yo he congelado a ligues y a un fotógrafo"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/1/1796238325219.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341843
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/begona-vargas-actuacion-gris_17341830.png" group-title="VOD",Begoña Vargas, en los Premios Ídolo 2026: "Voy a cantar 'Gris', una canción que lanzaré la semana que viene"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/6/1796237439060.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341830
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/alba-paul-estoy-deseando-hacer-photocall-salir-corriendo_17341818.png" group-title="VOD",Alba Paul: "Estoy deseando hacer el photocall y salir corriendo"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/6/9/1796237089896.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341818
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/dani-gordo-alfon-rocha-presentadores-close-friends_17341768.png" group-title="VOD",Dani Gordo y Alfon de la Rocha, presentadores de 'Close Friends' en los Premios Ídolo
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/3/1796234881832.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341768
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/carlos-roca-entrevista-alfombra_17341767.png" group-title="VOD",Carlos Roca, en los Premios Ídolo 2026: "No guionizo nunca las entrevistas e intento estar suficientemente informado"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/0/2/1796234714820.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341767
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-yo-soy-team-laura-escanes_17341757.png" group-title="VOD",Marc Biarnés: "Yo soy team Laura Escanes"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/7/1/1796234293517.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341757
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/paula-vazquez-carolina-iglesias_17341752.png" group-title="VOD",Paula Vázquez y Carolina Iglesias, en la alfombra verde de los Premios Ídolo 2026 antes de presentar la gala
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/9/0/1796233973609.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341752
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/estupido-cupido-recibimiento-serie_17341730.png" group-title="VOD",Los actores de 'Estúpido Cupido', durante su paso por los Premios Ídolo: "El recibimiento de la serie ha sido brutal"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_PREPRO2/mp4/2/0/1796232528302.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17341730
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-prepara-batido-revolucionario_17339090.png" group-title="VOD",Marc Biarnés prepara un batido rico, pero de verdad: "de millonario, de herencia, de estirpe adinerada"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/9/6/1796132248669.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339090
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/entrevista-marina-rivers-premios-idolo_17339592.png" group-title="VOD",Entrevista a Marina Rivers
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMTEL2/mp4/7/9/1796138108597.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339592
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/entrevista-martin-barreiro_17339604.png" group-title="VOD",Entrevista a Martín Barreiro
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMTEL2/mp4/1/1/1796129451811.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339604
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/leticia-sabater-200-conciertos-ano_17339541.png" group-title="VOD",Leticia Sabater: "Estoy haciendo 200 conciertos al año"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/5/4/1796133541345.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339541
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/vale-ya-anabel-alonso-presenta-obra-mujer-rota_17333496.png" group-title="VOD",Anabel Alonso presenta su obra 'La mujer rota': "Un papel que nadie me hubiera ofrecido"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/1/6/1795772436461.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333496
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-ros-viajes-amigas_17333442.png" group-title="VOD",Valeria Ros habla de los viajes con amigas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/6/1795693023568.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17333442
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/quiniela-raul-otero-pakow-premios-idolo_17337965.png" group-title="VOD",La quiniela de Raúl Otero y Pakow para los Premios Ídolo
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/9/7/1796054030879.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17337965
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/jueces-del-debate-cuentan-secretos-control-central_17332737.png" group-title="VOD",Los jueces del debate cuentan sus secretos en 'Control Central'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/2/0/1795708818702.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17332737
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/lamine-thior-negros-cremas-todo-tiempo_17323762.png" group-title="VOD",Lamine Thior: "Los negros nos echamos cremas todo el tiempo"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/8/5/1795183297758.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17323762
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/vale-ya-mamen-garcia-improvisa-vida-no-color-rosa_17322913.png" group-title="VOD",Mamen García improvisa 'La vida no es de color de rosa'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/5/1795532191256.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322913
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-ros-se-harta-cumpleanos-infantiles_17322857.png" group-title="VOD",Valeria Ros se harta de los cumpleaños infantiles
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/4/1795530712747.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322857
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-prepara-batido-no-juzguemos-apariencia_17329013.png" group-title="VOD",Marc Biarnés prepara un batido... pero no lo juzguemos por su apariencia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/7/7/1795531621277.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329013
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/nuria-marin-ines-hernand-alfombra-roja-premios-idolo-2025_17329269.png" group-title="VOD",Núria Marín e Inés Hernand, encargadas de presentar la alfombra roja de los Premios Ídolo 2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/9/2/1795536904229.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329269
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/principales-estafas-ciberdelicuentes-black-friday_17329100.png" group-title="VOD",Las principales estafas que utilizan los ciberdelicuentes en Black Friday
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDSOCI/mp4/4/0/1795530473304.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17329100
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/bolso-gigante-maria-eizaguirre_17322301.png" group-title="VOD",El bolso de María Eizaguirre visita Control Central
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/5/0/1795104705505.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17322301
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/menudo-cuadro-fresh-felix-sabroso-jau-fornes-madurez-super-sexy_17313296.png" group-title="VOD",Félix Sabroso y Jau Fornés: "La madurez es súper sexy"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_MENENT/mp4/5/6/1794584077265.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17313296
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/laura-val-true-crime_17320217.png" group-title="VOD",Laura del Val dice "Vale ya" a los 'true crime'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/3/3/1795020716733.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320217
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/consejos-maquillador-alberto-dugarte_17320213.png" group-title="VOD",Los consejos del maquillador Alberto Dugarte
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/4/1795019814145.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320213
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/bailarin-igor-yebra-presenta-libro_17320203.png" group-title="VOD",El bailarín Igor Yebra presenta su libro
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/2/1/1795020814812.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320203
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-ros-pronuncia-videojuego-moda_17320160.png" group-title="VOD",Valeria Ros se pronuncia sobre GTA VI, el videojuego de moda
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/1/1795019681819.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17320160
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/boticaria-garcia-presenta-nuevo-libro_17312921.png" group-title="VOD",Boticaria García presenta su nuevo libro
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/8/0/1794577807708.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312921
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/jorge-blass-nuevo-espectaculo-magia_17312890.png" group-title="VOD",Jorge Blass nos invita a su nuevo espectáculo de magia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/3/1794576865937.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312890
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/valeria-ros-prepara-kit-supervivencia_17312852.png" group-title="VOD",Valeria Ros prepara su kit para la supervivencia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/9/8/1794575241489.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17312852
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/juegos-elenco-estupido-cupido_17305590.png" group-title="VOD",Juegos con el elenco de 'Estúpido Cupido'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/8/9/1793868228498.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305590
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/teleplanistas-entrevista-ricard-garcia-boume-errafai_17305588.png" group-title="VOD",Entrevista con Ricard García y Boume Errafai
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/8/0/1793868423608.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305588
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/teleplanistas-daniel-sama-pablo-trivino-irene-silva_17305582.png" group-title="VOD",Entrevista a Daniel Sama, Pablo Triviño e Irene Silva
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/0/9/1793868164290.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305582
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/teleplanistas-entrevista-daniel-sama_17305578.png" group-title="VOD",Entrevista a Daniel Sama
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_TELENT/mp4/2/9/1793872937592.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17305578
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/quien-paula-ibanez-personaje-famoso_17316832.png" group-title="VOD",Quién es quién, con Paula Ibáñez: ¿Conseguirá adivinar el personaje famoso?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/7/1794842851770.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17316832
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/quien-se-llevara-luz-roja-semaforo-fomo-total_17308489.png" group-title="VOD",¿Quién se llevará la luz roja en el semáforo de 'FOMO TOTAL'?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/1/1/1793118189511.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308489
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/alfon-rocha-confiesa-secreto-comodidad-yo-he-presentado-sin-calzoncillos_17308441.png" group-title="VOD",Alfon de la Rocha confiesa el secreto de la comodidad: "Yo he presentado sin calzoncillos"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FOMENT/mp4/1/8/1794321363881.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308441
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/ricardo-moure-aranas-feministas_17311469.png" group-title="VOD",Ricardo Moure: "Las arañas me parecen muy feministas"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/8/8/1794504950588.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311469
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/tarot-promesa-futuro-serie_17311440.png" group-title="VOD",El tarot de 'La Promesa': ¿Qué nos depara el futuro de la serie?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CONENT/mp4/6/3/1794504864336.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17311440
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-prepara-batido-revolucionario_17306569.png" group-title="VOD",Marc Biarnés prepara un "batido revolucionario"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/1/6/1794341680061.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17306569
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/olivia-bay-test-fotos-reales-ia_17307566.png" group-title="VOD",¿Fotos reales o con IA? El test de Olivia Bay
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/7/1794305486572.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17307566
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-batido-salud-sanidad-publicas_17306045.png" group-title="VOD",Marc Biarnés prepara un "batido para la salud y sanidad públicas"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/1/2/1794226157121.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17306045
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/kiko-veneno-toca-tema-guitarrita-vale-ya-deja-clara-su-pasion-rumba_17301957.png" group-title="VOD",Kiko Veneno toca el tema "Guitarrita" en 'Vale ya!' y deja clara su pasión por la rumba
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/0/2/1793898577520.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17301957
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/luis-piedrahita-presenta-espectaculo-hace-magia_17301960.png" group-title="VOD",Luis Piedrahita presenta espectáculo y hace magia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/6/1793898754065.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17301960
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/javi-hoyos-desvela-tiene-informacion-alfon-rocha_17300424.png" group-title="VOD",Javi Hoyos desvela que tiene información de Alfon de la Rocha
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/5/1793820707850.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17300424
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/elenco-estupido-cupido-presenta-serie-cuenta-secretos-del-rodaje_17300389.png" group-title="VOD",El elenco de 'Estúpido Cupido' presenta la serie y cuenta los secretos del rodaje
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ESTSER/mp4/3/1/1793819099513.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17300389
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/javier-botet-balance-vida-dando-terror_17298936.png" group-title="VOD",Javier Botet hace balance de toda una vida dando terror
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/7/1793704957576.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298936
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/fran-pati-cafes-especialidad_17298872.png" group-title="VOD",Fran Pati le dice 'Vale Ya' a los cafés de especialidad
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/5/0/1793704209705.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298872
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/leticia-chamorro-master-class-free-bleeding_17298914.png" group-title="VOD",Leticia Chamorro imparte una 'master class' sobre 'free bleeding'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/7/7/1793704315677.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17298914
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/marc-biarnes-batido-amigos_17297531.png" group-title="VOD",Marc Biarnés prepara un "batido para los amigos"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/8/3/1793715563438.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17297531
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/eva-isanta-no-podemos-perder-dios-salvaje_17288311.png" group-title="VOD",Eva Isanta nos desvela por qué no nos podemos perder 'Un Dios salvaje'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALENT/mp4/6/4/1793702275646.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17288311
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/estafas-internet-cada-vez-mas-sofisticadas_17072686.png" group-title="VOD",Las estafas en Internet, cada vez más sofisticadas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STD4FDSS/mp4/1/9/1779024940391.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17072686
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/como-engana-cerebro-cuando-compramos-loteria-navidad_16863068.png" group-title="VOD",Cómo nos engaña el cerebro cuando compramos Lotería de Navidad
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELEDI/mp4/5/9/1765982009595.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=16863068
