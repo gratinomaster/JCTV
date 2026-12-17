@@ -6,6 +6,7 @@
 # Testes com ffmpeg em 17/12/2026 (JST): os 82 links decodificam vídeo e tiveram frame capturado; identidade conferida pelo primeiro frame, marca-d'água e grade do dia. Nenhum dos 80 canais anteriores estava offline (nenhum removido) e nenhum bloco #EXTINF está sem URL. Os 4 links mov3.co exigem o referrer https://mov3.co/ já declarado em #EXTVLCOPT.
 # Links: os 82 retornaram apenas HLS (m3u8) com #EXTM3U em HTTP 200, sem HTML, executável ou redirecionamento suspeito.
 # Logos: os 82 estão acessíveis em HTTPS, PNG/JPEG (sem SVG e sem hospedagem i.imgur), e foram conferidos visualmente contra o nome de cada canal.
+# Logo atualizado nesta revisão: 日テレジータス (o ícone antigo "G+ HD" do JCOM foi substituído pelo logo oficial atual https://www.gtasu.com/img/gtasulogo.jpg).
 # Adicionados nesta revisão (2, mesmo estilo dos já presentes, mais relevantes disponíveis na mesma origem): ムービープラス (CS filmes, tvg-id real ムービープラス_jp, stream cs14) e アニマックス (anime, tvg-id real アニマックス_jp, stream bs15); frame, logo e EPG do dia reconferidos em 17/12/2026.
 
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
@@ -108,7 +109,7 @@ http://67.215.237.218:5002/bs22.m3u8?channel=zhongying&gid=bs22&token=guoziyun
 #EXTINF:-1 tvg-id="GAORA-SPORTS_jp" tvg-name="GAORA SPORTS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-146-400x400.png" group-title="JAPÃO",GAORA SPORTS
 http://67.215.237.218:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
 
-#EXTINF:-1 tvg-id="日テレジータス_jp" tvg-name="日テレジータス" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-166-400x400.png" group-title="JAPÃO",日テレジータス
+#EXTINF:-1 tvg-id="日テレジータス_jp" tvg-name="日テレジータス" tvg-logo="https://www.gtasu.com/img/gtasulogo.jpg" group-title="JAPÃO",日テレジータス
 http://67.215.237.218:5002/cs02.m3u8?channel=zhongying&gid=cs02&token=guoziyun
 
 #EXTINF:-1 tvg-id="グリーンチャンネル_jp" tvg-name="グリーンチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-164-400x400.png" group-title="JAPÃO",グリーンチャンネル
