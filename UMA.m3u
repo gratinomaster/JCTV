@@ -16,29 +16,11 @@
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-chno="1.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="REALITY",Azteca Uno (México, TV aberta 1.1) - La Granja VIP 2
 https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Azteca Uno +1" tvg-chno="1.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="REALITY",Azteca Uno +1 (respaldo, 1 hora atrasado)
-https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-chno="2.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png" group-title="REALITY",Las Estrellas (México, TV aberta 2.1) - entretenimento/reality
-https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Imagen Televisión" tvg-chno="3.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/imagen-television-mx.png" group-title="REALITY",Imagen Televisión (México, TV aberta 3.1) - entretenimento/reality
-https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
-
-#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5" tvg-chno="5.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-5-mx.png" group-title="REALITY",Canal 5 (México, TV aberta 5.1) - entretenimento/reality
-http://45.5.118.152:8000/play/a03i/index.m3u8
-
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars
 https://video-auth8.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA1OjU4OjA3IEFNJmhhc2hfdmFsdWU9ZSs1RmJGczFmYjJtV3ZSam9WcUYrdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY5Y2U3ZWJlLTM1MzItNGQxMS1hNTUzLTlhYzBmYmNlZjk5Ng==
 
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto)
 https://video-auth8.iol.pt/live_tvi_direct/live_tvi_direct/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA1OjU4OjA3IEFNJmhhc2hfdmFsdWU9ZSs1RmJGczFmYjJtV3ZSam9WcUYrdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY5Y2U3ZWJlLTM1MzItNGQxMS1hNTUzLTlhYzBmYmNlZjk5Ng==
-
-#EXTINF:-1 tvg-id="V+TVI.pt" tvg-name="V+TVI" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/vmaistvi.png" group-title="REALITY",V+TVI (Portugal) - canal secundário da rede TVI
-https://video-auth2.iol.pt/live_vmais/live_vmais/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA1OjU4OjA3IEFNJmhhc2hfdmFsdWU9ZSs1RmJGczFmYjJtV3ZSam9WcUYrdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY5Y2U3ZWJlLTM1MzItNGQxMS1hNTUzLTlhYzBmYmNlZjk5Ng==
-
-#EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tviinternacional.png" group-title="REALITY",TVI Internacional (Portugal) - sinal internacional da TVI
-https://video-auth2.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA1OjU4OjA3IEFNJmhhc2hfdmFsdWU9ZSs1RmJGczFmYjJtV3ZSam9WcUYrdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY5Y2U3ZWJlLTM1MzItNGQxMS1hNTUzLTlhYzBmYmNlZjk5Ng==
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026)
 http://186.33.57.100:8000/play/a13e/index.m3u8
