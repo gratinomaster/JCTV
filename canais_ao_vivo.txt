@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 17/12/2026 01:42:42
+Data de extração: 17/12/2026 09:17:21
 Total de canais: 13
 ================================================================================
 
@@ -11,59 +11,57 @@ Total de canais: 13
 2. Autoclassificação etária: 12
 A12
 
-Simone Mendes - Especial Minhas Memórias
-
-Simone Mendes - Minhas Memórias
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Jornal das Dez
+3. Ao vivo
+
+Jornal GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Prêmio Multishow De Humor
+Cine Hahaha
 
-Episódio 12
+Tô De Graça - O Filme
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Copa Intercontinental Da FIFA 2026™️
 
-Troca De Passes
+Psg (Fra) X Mamelodi Sundowns Fc (Afr) - Final - Doha, Catar
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Giro Da Rodada
 
-New York Giants X Seattle Seahawks
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Premiere Retrô
 
-Grêmio X Atlético-MG
+Brasileirão 2015 - Santos X São Paulo - 24ª Rodada - 09/09/2015
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 14
-A14
+8. Autoclassificação etária: livre
+AL
 
-Saia Justa - Especial Fim De Ano
+Sua Maravilhosa
 
-Levar para 2027/ Nunca pensei/ Conversa não para
+A Mãe, Avó e Estudante Maravilhosa
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 12
+12
 
-Maria Mercedes
+Força Do Querer, A
 
-Capítulo 51
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2646
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Jornais Picados
+A Mala
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
