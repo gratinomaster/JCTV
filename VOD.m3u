@@ -1,23 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48055_77580_14129.png?v=3&w=860" group-title="RTP",Notícias Sete da Tarde de 16 dez 2026
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48047_77572_10651.png?v=3&w=860" group-title="RTP",Notícias 12 de 17 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16164/p16164_1_20261216193143e342t8133.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 16 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16159/p16159_1_20261217121734e345t7305.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48046_77571_53842.png?v=3&w=860" group-title="RTP",Notícias 11 de 17 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261216213143e344t7420.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 16 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261217112731e345t2838.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 17 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_2_20261216103129e299t2628.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48058_77629_60206.png?v=3&w=860" group-title="RTP",Notícias Noite 1ª Edição de 16 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261217102726e300t2513.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 16 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16195/p16195_2_20261216231556e211t3606.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/d3/d39187d021de94420878087b7cd16cb3_N.jpg?w=860&q=90" group-title="RTP",União Europeia e Índia formalizam acordo de comércio livre
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/woffacordUEindiaTj_1612ww_481763.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/14/144a7ab60a8288a3cb9d02f345d7d98e_N.jpg?w=860&q=90" group-title="RTP",Divulgadas imagens do resgate de avioneta na Galiza
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/woffGalizaResgTj_1612ww_481761.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/7d/7dad75ed71475e07dcb3585d685ff412_N.jpg?w=860&q=90" group-title="RTP",Proteção Civil prepara chegada do gelo no final da semana
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPreparatGeloTj_1612ww_481760.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/50/50e63578375c1c5fe1901eed3167f4d8.jpg?w=860&q=75w=860&q=90" group-title="RTP",Municípios vão construir 70 mil casas em 2027
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261216203718e350t0351.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 16 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261216223133e345t9160.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48059_77630_17654.png?v=3&w=860" group-title="RTP",Notícias Noite 2ª Edição de 16 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261216000000e256t1998.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/bd/bdcf3c0dc6993b3f826fabcd78acf470_N.jpg?" group-title="RTP",Hoje é dia de Natal dos Hospitais
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTNatalHospitais_1712ww_481816.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/0f/0f5e2b8f9482dfd4c11299055dd920eb.jpg?w=860&q=75" group-title="RTP",Trump vetou a chamada "lei Epstein"
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTTrumpVeta_1712ww_481813.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/cc/cc9695d62d39d825be33d68b7053c1ea.jpg?w=860&q=75" group-title="RTP",Chega e PS disponíveis para trabalhar com Governo em reforma educativa
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTReaxPartidos_1712ww_481810.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/41/41980e3044820f13ddd1073769aac483_N.jpg?" group-title="RTP",Benfica garante playoff da Champions feminina na Dinamarca
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wReaxBenficaFem24h_1712ww_481791.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/c2/c2496e0abc9401b8793249126c25e90b_N.jpg?" group-title="RTP",Taça de Portugal. Benfica recebe Tondela com rotação anunciada
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wBenficaPrep24h_1712ww_481789.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/50/50e63578375c1c5fe1901eed3167f4d8.jpg?w=860&q=75" group-title="RTP",Municípios vão construir 70 mil casas em 2027
 https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPintoLuzHabtTj_1612ww_481762.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/0d/0db3c8107e2208537c8a5ebcc4fd5774_N.jpg?w=860&q=90" group-title="RTP",Técnico português na final da Taça Intercontinental
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wTugaIntercont24h_1612ww_481699.mp4
