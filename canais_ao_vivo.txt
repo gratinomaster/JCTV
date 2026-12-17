@@ -1,67 +1,69 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 17/12/2026 09:17:21
+Data de extração: 17/12/2026 17:40:14
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Ao vivo
 
-Por Você
+Autoclassificação etária: livre
+AL
+
+Jornal Hoje
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 14
+14
 
-Cine Hahaha
+Sessão Nostalgia - Toma Lá Da
 
-Tô De Graça - O Filme
+Sururu no Matagal
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Copa Intercontinental Da FIFA 2026™️
+5. Ao vivo
 
-Psg (Fra) X Mamelodi Sundowns Fc (Afr) - Final - Doha, Catar
+Seleção sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Mundial De Clubes De Vôlei Feminino
 
-Brasileirão 2026 - 38ª Rodada
+Osasco X Nec Red Rockets Kawasaki
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Premiere Retrô
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão 2015 - Santos X São Paulo - 24ª Rodada - 09/09/2015
+Coritiba X Remo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Classificação etária: 14
+14
 
-Sua Maravilhosa
+Que História É Essa, Porchat?
 
-A Mãe, Avó e Estudante Maravilhosa
+Thiago Pantaleão + Daniel Furlan + Maria Bopp
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: livre
+L
 
-Força Do Querer, A
-
-A Força Do Querer
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: 10
+10
 
-Malhação - 1998
+Malhação Id
+
+Temp. 17 - Ep. 176
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Mala
+Jornais Picados
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
