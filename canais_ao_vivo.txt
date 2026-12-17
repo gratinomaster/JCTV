@@ -1,69 +1,69 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 17/12/2026 17:40:14
+Data de extração: 17/12/2026 21:47:44
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 14
+A14
 
-Autoclassificação etária: livre
-AL
+Vale a Pena Ver De Novo: A Dona do Pedaço
 
-Jornal Hoje
+A Dona do Pedaço
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Estúdio i
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 14
-14
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - Toma Lá Da
+O Dono Do Lar
 
-Sururu no Matagal
+De Perna Bamba
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Seleção sportv
+Circuito Mundial De Surfe - Etapa De Pipeline - Havaí,Eua
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Mundial De Clubes De Vôlei Feminino
+6. Ao vivo
 
-Osasco X Nec Red Rockets Kawasaki
+Superliga Masculina De Vôlei
+
+Sesi Bauru X Suzano
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Coritiba X Remo
+Atlético-MG X São Paulo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 14
-14
+8. Autoclassificação etária: livre
+AL
 
-Que História É Essa, Porchat?
+Cozinha Prática Com Rita Lobo
 
-Thiago Pantaleão + Daniel Furlan + Maria Bopp
+Especiarias
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Classificação etária: livre
 L
 
-O Profeta
+Tropicaliente
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Autoclassificação etária: livre
+AL
 
-Malhação Id
-
-Temp. 17 - Ep. 176
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Jornais Picados
+O Machado
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
