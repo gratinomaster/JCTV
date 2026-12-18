@@ -1,63 +1,59 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 17/12/2026 21:47:44
+Data de extração: 18/12/2026 03:59:38
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: livre
+AL
 
-Vale a Pena Ver De Novo: A Dona do Pedaço
-
-A Dona do Pedaço
+Jornal da Globo
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews Edição das 18h
+Jornal GloboNews Edição da Meia-noite
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-O Dono Do Lar
+Melhores Do Ano
 
-De Perna Bamba
+Caetano Veloso
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Circuito Mundial De Surfe - Etapa De Pipeline - Havaí,Eua
+NFL - San Francisco 49ers X Los Angeles Chargers
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Nfl
 
-Superliga Masculina De Vôlei
-
-Sesi Bauru X Suzano
+New York Giants X Seattle Seahawks
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Atlético-MG X São Paulo
+Vasco X Grêmio
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Classificação etária: 12
+12
 
-Cozinha Prática Com Rita Lobo
+Avisa Lá Que Eu Vou
 
-Especiarias
+Goiás Velho
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Classificação etária: livre
 L
 
-Tropicaliente
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -71,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Machado
+O Brechó
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
