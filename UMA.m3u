@@ -31,9 +31,6 @@ https://redirector.rudo.video/hls/ghcl/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CHV Streaming" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_73e1b62f02da3d96b9ff20a070b0949e1796518881.png" group-title="REALITY",CHV Streaming (canal oficial Chilevisión/Rudo) - ReAct Gran Hermano
 https://redirector.rudo.video/hls/chveventos/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano (nova edição prevista para 2027)
-https://cdnbarinas.tvzamora.com/telefe/index.m3u8
-
 #EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - Bigg Boss Hindi 20
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
 
