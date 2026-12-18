@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
+#EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 #EXTINF:-1 tvg-id="CINE.ar" tvg-name="Cine.AR" tvg-logo="https://cine.ar/favicon-192.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
@@ -19,7 +19,7 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8
 
 #EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-name="UNIFE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/UNIFE.jpg" group-title="ARGENTINA",UNIFE 25.1 - TDA 25.1
-https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleSUR.ar" tvg-name="teleSUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TeleSUR_Logo.jpg" group-title="ARGENTINA",teleSUR 25.4 - TDA 25.4
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
@@ -58,6 +58,12 @@ https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" tvg-logo="https://cn247.tv/wp-content/uploads/2021/10/cropped-logo-rounded-247-270x270.png" group-title="ARGENTINA",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/C5NLOGO2017.png" group-title="ARGENTINA",C5N
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4728.m3u8
+
+#EXTINF:-1 tvg-id="CronicaTV.ar" tvg-name="Crónica TV" tvg-logo="https://www.cronica.com.ar/files/image/117/117017/68f786ecbb2da.png" group-title="ARGENTINA",Crónica TV
+http://31.43.191.125:8080/SVIP0137173265033423/21748980902062/4746
+
 #EXTINF:-1 tvg-id="MultivisionFederal.ar" tvg-name="Multivision Federal" tvg-logo="https://multivision.tv/wp-content/uploads/2025/08/cropped-icono-192x192.png" group-title="ARGENTINA",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 
@@ -95,7 +101,7 @@ https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-de-la-ciudad-ar.png" group-title="ARGENTINA",Canal de la Ciudad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
-https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
+https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8
 
 # ===== Canais locais / provinciais =====
 #EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-name="Canal 4 Posadas" tvg-logo="https://graph.facebook.com/canalcuatroposadas/picture?type=large" group-title="ARGENTINA",Canal 4 Posadas
@@ -162,9 +168,6 @@ https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 
 #EXTINF:-1 tvg-id="MisionesCuatro.ar@SD" tvg-name="Misiones Cuatro" tvg-logo="https://graph.facebook.com/misionescuatro/picture?type=large" group-title="ARGENTINA",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CeltaTV.ar@SD" tvg-name="Celta TV" tvg-logo="https://wsrv.nl/?url=siemprecelta.com.ar/logos_grilla/procesadosanalogo/finales/2%20CELTAtv.png" group-title="ARGENTINA",Celta TV
-https://vivo.solumedia.com:19360/celta/celta.m3u8
 
 #EXTINF:-1 tvg-id="Uniteve.ar@SD" tvg-name="Uniteve" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Uniteve.png/500px-Uniteve.png" group-title="ARGENTINA",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
