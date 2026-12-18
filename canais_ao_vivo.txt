@@ -1,65 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 18/12/2026 03:59:38
+Data de extração: 18/12/2026 11:59:54
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
+2. Autoclassificação etária: 12
+A12
 
-Jornal da Globo
+Comédia Na Madruga - Vai Que Cola
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews Edição da Meia-noite
+GloboNews Radar
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Melhores Do Ano
+Tô De Graça
 
-Caetano Veloso
+Apagando A Velhinha
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-NFL - San Francisco 49ers X Los Angeles Chargers
+sportv News
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Campeonato Brasileiro De Futebol
 
-New York Giants X Seattle Seahawks
+Grêmio X Palmeiras
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Premiere Retrô
 
-Vasco X Grêmio
+Brasileiro 2019 - Santos X Atlético-Mg - 09/06/2019
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 12
-12
-
-Avisa Lá Que Eu Vou
-
-Goiás Velho
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: livre
-L
-
-O Profeta
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Autoclassificação etária: livre
+8. Autoclassificação etária: livre
 AL
 
-Malhação - 1998
+Decora
+
+Cozinha Nova É Que Faz Comida Boa
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Autoclassificação etária: 10
+A10
+
+Final Feliz
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
+
+10. Classificação etária: 10
+10
+
+Malhação Id
+
+Temp. 17 - Ep. 178
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Brechó
+Matinta Pereira
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
