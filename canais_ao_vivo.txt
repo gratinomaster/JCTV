@@ -1,53 +1,55 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 18/12/2026 11:59:54
+Data de extração: 18/12/2026 17:38:20
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Ao vivo
 
-Comédia Na Madruga - Vai Que Cola
+Autoclassificação etária: livre
+AL
+
+Jornal Hoje
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Radar
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 14
+14
 
-Tô De Graça
+Sessão Nostalgia - Toma Lá Da
 
-Apagando A Velhinha
+Sururu no Matagal
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-sportv News
+Seleção sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Campeonato Brasileiro De Futebol
+6. Superliga Feminina De Vôlei
 
-Grêmio X Palmeiras
+Sesi Bauru X Praia Clube
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Premiere Retrô
 
-Brasileiro 2019 - Santos X Atlético-Mg - 09/06/2019
+Brasileirão 2022 - Santos X Flamengo - 38ª Rodada - 08/12/2019
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Classificação etária: 14
+14
 
-Decora
+Que História É Essa, Porchat?
 
-Cozinha Nova É Que Faz Comida Boa
+Alice Carvalho + Diego Martins + João Vítor Silva
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Autoclassificação etária: 10
@@ -69,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Matinta Pereira
+O Machado
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
