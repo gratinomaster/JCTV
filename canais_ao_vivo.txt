@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 19/12/2026 03:55:08
+Data de extração: 19/12/2026 11:30:20
 Total de canais: 13
 ================================================================================
 
@@ -11,41 +11,41 @@ Total de canais: 13
 2. Autoclassificação etária: livre
 AL
 
-Jornal da Globo
+É de Casa
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Em Pauta
+3. Cidades e Soluções
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - A Grande Família
+Tô De Graça
 
-Nenê, Esposa Carinhosa, Corpo Escultural
+Comunidade Tem Talento
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Giro Da Rodada
+5. Supercopa De Futebol Sub-17
 
-Brasileirão 2026 - 37ª Rodada
+Corinthians X Athletico-Pr - Final
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Campeonato Brasileiro De Futebol
+6. Giro Da Rodada
 
-Grêmio X Palmeiras
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Giro Da Rodada
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão - 12ª Rodada
+Botafogo X Remo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 12
-12
+8. Autoclassificação etária: 12
+A12
 
-Avisa Lá Que Eu Vou
+Avisa Lá Que Eu Vou T5
 
-Monsenhor Gil
+Marujada - PA
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Classificação etária: livre
@@ -65,7 +65,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Dia Da Brinquelândia
+Feijoada Da Sissi
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
