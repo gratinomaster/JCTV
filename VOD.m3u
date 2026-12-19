@@ -1,103 +1,163 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46616_77587_12514.png?v=3&w=860" group-title="RTP",Bom Dia Portugal de 18 dez 2026
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46711_77644_35636.png?v=3&w=860" group-title="RTP",Ensaio de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261218090118e252t0377.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/42993_66988_15884.png?v=3&w=860" group-title="RTP",Mundo Automóvel de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16201/p16201_1_20261218141131e197t0445.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48540_79100_46240.png?v=3&w=860" group-title="RTP",Jornal da Tarde Açores de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261218161005e297t1753d_lo.mp4,/h264/512x384/p14428/p14428_1_20261218161005e297t1753d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46618_77589_75229.png?v=3&w=860" group-title="RTP",Jornal da Tarde de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16190/p16190_1_20261218142134et6053.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48049_77574_67921.png?v=3&w=860" group-title="RTP",Notícias 14 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261218135718e352t0412.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16160/p16160_1_20261218142731e332t3554.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/44952_73377_8101.jpg?v=3&w=860" group-title="RTP",Artes & Espetáculos Episódio 51 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261218205118e352t0529.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46712_77584_54941.png?v=3&w=860" group-title="RTP",24 Horas de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16065/p16065_1_20261218145734e051t7817.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/1115_34640_70001.jpg?v=3&w=860" group-title="RTP",A Fé dos Homens de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261218000000e346t8011.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47963_77557_69722.png?v=3&w=860" group-title="RTP",Portugal em Rede de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/fehomens/fehomens_1_20261218150452e068t2478.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48051_77576_95149.png?v=3&w=860" group-title="RTP",Notícias 15 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16049/p16049_1_20261218181718e246t0371.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16161/p16161_1_20261218151732e351t8190.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47969_77603_26708.jpg?v=3&w=860" group-title="RTP",Notícias África de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261218161004e188t6758d_lo.mp4,/h264/512x384/p16075/p16075_1_20261218161004e188t6758d.mp4,.urlset/master.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16208/p16208_1_20261218155737e252t1101.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41786_67541_70147.jpg?v=3&w=860" group-title="RTP",Folha de Sala de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16076/p16076_1_20261218161004e323t6978d_lo.mp4,/h264/512x384/p16076/p16076_1_20261218161004e323t6978d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41916_64561_11224.jpg?v=3&w=860" group-title="RTP",A Prova dos Factos Episódio 38 - de 18 dez 2026
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16129/p16129_1_20261218213118e038t0328.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261218161004e188t6758d_lo.mp4,/h264/512x384/p16075/p16075_1_20261218161004e188t6758d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a05/48873_79078_7094.jpg?v=3&w=860" group-title="RTP",O Segredo dos Números de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261218102725e301t1037.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48046_77571_53842.png?v=3&w=860" group-title="RTP",Notícias 11 de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261218161005e091t1659d_lo.mp4,/h264/512x384/p16566/p16566_1_20261218161005e091t1659d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48052_77577_32444.png?v=3&w=860" group-title="RTP",Notícias 16 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261218112126e346t8397.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48047_77572_10651.png?v=3&w=860" group-title="RTP",Notícias 12 de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16169/p16169_1_20261218161733e349t8646.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48053_77578_10207.png?v=3&w=860" group-title="RTP",Notícias 17 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16159/p16159_1_20261218122127e346t5879.mp4,.urlset/master.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16162/p16162_1_20261218172740e350t4609.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48424_78475_21163.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16297/p16297_1_20261218172747e346t1923.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a18/48541_79103_58996.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico Açores de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16180/p16180_1_20261218172941et2863.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47963_77557_69722.png?v=3&w=860" group-title="RTP",Portugal em Rede de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16049/p16049_1_20261218181718e246t0371.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48054_77579_57011.png?v=3&w=860" group-title="RTP",Notícias Seis da Tarde de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16163/p16163_1_20261218183740e348t1207.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/21220_78478_38084.jpg?v=3&w=860" group-title="RTP",Notícias das 19 (Madeira) de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/rtpmadeira19/rtpmadeira19_1_20261218192558e183t6638.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48055_77580_14129.png?v=3&w=860" group-title="RTP",Notícias Sete da Tarde de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16164/p16164_1_20261218193142e344t0397.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 18 dez 2026
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a10/49728_80894_25305.jpg?v=3&w=860" group-title="RTP",Natal Mais Perto Episódio 18 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261218220147e346t5424.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48059_77630_17654.png?v=3&w=860" group-title="RTP",Notícias Noite 2ª Edição de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17457/p17457_1_20261218193550e018t9491.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48056_77581_40232.png?v=3&w=860" group-title="RTP",Jogo Político de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261218000000e257t1169.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46617_75909_98195.png?v=3&w=860" group-title="RTP",Praça da Alegria de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16196/p16196_1_20261218200145e214t0556.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/47994_79086_94844.jpg?v=3&w=860" group-title="RTP",Jornal d´ África de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261218105118e229t0301.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 18 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261218212750et0731.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 18 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261218220736e347t2946.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41790_64332_46081.jpg?v=3&w=860" group-title="RTP",Janela Global de 18 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16221/p16221_1_20261218224746e039t9480.mp4,.urlset/master.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16533/p16533_1_20261218200148e190t6424.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46823_75191_44663.jpg?v=3&w=860" group-title="RTP",Açores Hoje de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16227/p16227_1_20261218200149et9265.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41699_64197_24162.jpg?v=3&w=860" group-title="RTP",Madeira Viva Episódio 181 - de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16192/p16192_1_20261218201148et7692.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261218205118e352t0529.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48564_79101_87581.png?v=3&w=860" group-title="RTP",Meteorologia Açores de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261218205949et4028.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/40484_61505_86585.jpg?v=3&w=860" group-title="RTP",Parlamento Açores Episódio 39 - de 18 dez 2026
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/2599_48282_15354.jpg?v=3&w=860" group-title="RTP",Tempos de Antena - Madeira Episódio 8 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16298/p16298_1_20261218231356et9035.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a11/49521_80531_51714.jpg?v=3&w=860" group-title="RTP",Semifrio Episódio 12 - de 18 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16188/p16188_1_20261218210151e008t5034.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17187/p17187_1_20261218234151e012t1737.mp4,.urlset/master.m3u8
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261218212750et0731.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41916_64561_11224.jpg?v=3&w=860" group-title="RTP",A Prova dos Factos Episódio 38 - de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16129/p16129_1_20261218213118e038t0328.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261218213152e350t6518.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/d6/d6e5752179bc9504d64d0e131e9d0e77.jpg?w=860&q=75&auto=format" group-title="RTP",Mais de metade das 159 cidades portuguesas não têm cinema
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTCaldasCinema_1812ww_481922.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/73/73236d1adc1578f737a76e34219c5133.jpg?w=860&q=75&auto=format" group-title="RTP","Contado por Mulheres". Gravada segunda temporada de telefilmes
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261218220147e346t5424.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41695_64229_9908.jpg?v=3&w=860" group-title="RTP",Músicas d´África Episódio 49 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTTelefilme_1812ww_481920.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/d7/d78eeb3759d42fd6bc2e44d132f84acc.jpeg?w=860&q=75&auto=format" group-title="RTP",Adiamento da discussão do Orçamento preocupa eurodeputados
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16154/p16154_1_20261218220151e049t5850.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTEstrasburgo_1812ww_481910.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/64/6438541a12c86108e15e2a76603d6117.jpg?w=860&q=75&auto=format" group-title="RTP",Guerra na Ucrânia intensifica-se antes da trégua de Natal
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261218220736e347t2946.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a19/49678_80827_92060.jpg?v=3&w=860" group-title="RTP",Planeta Mulher |T2 Episódio 8 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTUcrania_1812ww_481908.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/8f/8f1e050e554642fff731521698aeebd6_N.jpg?" group-title="RTP",Crianças aguardam com expetativa a chegada do Pai Natal
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17396/p17396_1_20261218221154et4969.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41790_64332_46081.jpg?v=3&w=860" group-title="RTP",Janela Global de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wCriancNatalTj_1812ww_481962.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/78/783dfcc31e2d625a556ce847ab3cc4ef.jpg?w=860&q=75&auto=format" group-title="RTP",Mau tempo no fim de semana. Aviso vermelho por causa da agitação marítima
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16221/p16221_1_20261218224746e039t9480.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/40484_61505_86585.jpg?v=3&w=860" group-title="RTP",Parlamento Açores Episódio 39 - de 18 dez 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wDianeMautempTj_1812ww_481957.mp4
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16298/p16298_1_20261218231356et9035.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/49756_80930_99134.jpg?v=3&w=860" group-title="RTP",Festa é Festa 2026 Episódio 1 - de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17460/p17460_1_20261218233556e001t2540.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a11/49521_80531_51714.jpg?v=3&w=860" group-title="RTP",Semifrio Episódio 12 - de 18 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17187/p17187_1_20261218234151e012t1737.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46629_77588_70587.png?v=3&w=860" group-title="RTP",Bom Dia Portugal Fim de Semana de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261219090118e101t0493.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261219102724e302t9281.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48046_77571_53842.png?v=3&w=860" group-title="RTP",Notícias 11 de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261219114726e347t2181.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/43341_67724_85584.jpg?v=3&w=860" group-title="RTP",Palavra aos Diretores Episódio 35 - de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16217/p16217_1_20261219115726e035t4774.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a11/48897_79464_67678.jpg?v=3&w=860" group-title="RTP",Terra Europa Episódio 38 - de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16571/p16571_1_20261219120127e038t5932.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/42993_66988_15884.png?v=3&w=860" group-title="RTP",Mundo Automóvel de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261219161004e298t8087d_lo.mp4,/h264/512x384/p14428/p14428_1_20261219161004e298t8087d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/1556_46051_23280.jpg?v=3&w=860" group-title="RTP",Primeiro Amor Episódio 19 - de 19 dez 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261219161102e019t1350d_lo.mp4,/h264/512x384/p7453/p7453_1_20261219161102e019t1350d.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/60/607969790b14bc1aa4065dd43dec8446.jpg?w=860&q=75&auto=format" group-title="RTP",Projeto "Fast Heroes 112" ensina crianças a reconhecer sinais de AVC e a saber como atuar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTFastHeroes_1812ww_481918.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/73/73236d1adc1578f737a76e34219c5133.jpg?w=860&q=75&auto=format" group-title="RTP","Contado por Mulheres". Gravada segunda temporada de telefilmes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTTelefilme_1812ww_481920.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/d6/d6e5752179bc9504d64d0e131e9d0e77.jpg?w=860&q=75&auto=format" group-title="RTP",Mais de metade das 159 cidades portuguesas não têm cinema
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTCaldasCinema_1812ww_481922.mp4
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/ae/ae2a9dcd971eb1fc27bacdae6eb6e94f_N.jpg?" group-title="RTP",33 anos na RTP. Judite Sousa foi uma das principais caras da televisão pública
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPercursJuditTj_1812ww_481955.mp4
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/4c/4c1e7f76fd9ab7020f2f3259ab4172c9.jpg?w=860&q=75&auto=format" group-title="RTP",IL diz que Governo perdeu "mais um ano" sem resolver problemas
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTMariana_1812ww_481906.mp4
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/e6/e6e0311747acef95ae75d936b5286051.jpg?w=860&q=75&auto=format" group-title="RTP",Pobreza em Portugal. PR exige políticas públicas "mais robustas"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPRvidaPtj_1812ww_481956.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/78/783dfcc31e2d625a556ce847ab3cc4ef.jpg?w=860&q=75&auto=format" group-title="RTP",Mau tempo no fim de semana. Aviso vermelho por causa da agitação marítima
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wDianeMautempTj_1812ww_481957.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/fd/fd3b9881daf0380222b49c5136a44765_N.jpg?" group-title="RTP",Guerra Ucrânia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wUcranTj_1812ww_481958.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/8f/8f1e050e554642fff731521698aeebd6_N.jpg?" group-title="RTP",Crianças aguardam com expetativa a chegada do Pai Natal
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wCriancNatalTj_1812ww_481962.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/f9/f9e5322060520923d1292f4db6563efa_N.jpg?" group-title="RTP",França. Segurança reforçada para responder a 500 manifestações
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wdiretofrancajt_1912ww_481980.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/68/68850827cb4769a91faa2dccaf87299f_N.jpg?" group-title="RTP",Trump ameaça Cuba dizendo que alguns regimes "vão cair"
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wbocacubajt_1912ww_481981.mp4
