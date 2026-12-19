@@ -7,8 +7,7 @@
 # Logos: oficiais e atualizados — site oficial de cada emissora e o canal oficial do Canal 10 no YouTube, em PNG ou JPEG.
 #EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4 Uruguay" tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="URUGUAY - TV Aberta",Canal 4 Uruguay (TDT 4.1)
 http://186.33.57.100:8000/play/a2s8/index.m3u8
-#EXTINF:-1 tvg-id="[CXB10].CANAL.10.uy" tvg-name="Canal 10 Uruguay" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_np0rr7qb_zGRxwTYJXxFGXeVAoGKrlPj8s4SUyJwsRLA=s176-c-k-c0x00ffffff-no-rj" group-title="URUGUAY - TV Aberta",Canal 10 Uruguay (TDT 10.1) - Gran Hermano 24h
-https://183.giatvcdn.com/ssh101/ssh101/minitv/chunks.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
 https://canalmasuruguay.com/hls/master-abr.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal ALMA" tvg-logo="https://canalalma.tv/gallery/favicons/favicon-192x192.png" group-title="URUGUAY - TV Aberta",Canal ALMA
