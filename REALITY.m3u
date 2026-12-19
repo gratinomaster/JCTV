@@ -12,13 +12,5 @@ http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146917.ts
 http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146918.ts
 #EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="REALITY",Elita live 1
 http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/76012.ts
-#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="http://1.bigtv.rs/logo/11ed8ad6488bedcd17f5915a79c5e609.png" group-title="REALITY",Elita live 1
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146915.ts
-#EXTINF:-1 tvg-id="1368" tvg-name="Elita live 2" tvg-logo="http://1.bigtv.rs/logo/41ec6e7958d9f6a991cb2e9e183d2ad5.png" group-title="REALITY",Elita live 2
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146916.ts
-#EXTINF:-1 tvg-id="1369" tvg-name="Elita live 3" tvg-logo="http://1.bigtv.rs/logo/b52078ffd0de2741a82f068a30f7e75f.png" group-title="REALITY",Elita live 3
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146917.ts
-#EXTINF:-1 tvg-id="1370" tvg-name="Elita live 4" tvg-logo="http://1.bigtv.rs/logo/b9c5b447afca0385217481976857b5e2.png" group-title="EXYU Local",Elita live 4
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146918.ts
-#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="EXYU Local",Elita live 1
+#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="REALITY",Elita live 1
 http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/76012.ts
