@@ -1,20 +1,24 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 19/12/2026 11:30:20
+Data de extração: 19/12/2026 16:32:12
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
+2. Ao vivo
+
+Autoclassificação etária: livre
 AL
 
-É de Casa
+Jornal Hoje
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Cidades e Soluções
+3. GloboNews 30 Anos
+
+GloboNews 30 anos - A ciência tem limites?
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
@@ -22,42 +26,44 @@ A12
 
 Tô De Graça
 
-Comunidade Tem Talento
+O Impostor
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Supercopa De Futebol Sub-17
+5. Ao vivo
 
-Corinthians X Athletico-Pr - Final
+sportv News
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Superliga Masculina De Vôlei
 
-Brasileirão 2026 - 38ª Rodada
+Sesi Bauru X Suzano
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Giro Da Rodada
 
-Botafogo X Remo
+Brasileirão - 14ª Rodada
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
-
-Avisa Lá Que Eu Vou T5
-
-Marujada - PA
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: livre
-L
-
-O Profeta
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Autoclassificação etária: livre
+8. Autoclassificação etária: livre
 AL
 
-Malhação - 1998
+Que Seja Doce T12
+
+Com Muito Queijo
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: 14
+14
+
+Belíssima
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
+
+10. Classificação etária: livre
+L
+
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2646
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -65,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Feijoada Da Sissi
+O Invasor
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
