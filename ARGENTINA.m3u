@@ -1,8 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
-#EXTINF:-1 tvg-id="CINE.ar" tvg-name="Cine.AR" tvg-logo="https://cine.ar/favicon-192.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
-http://200.50.155.180:8010/play/a0h12/index.m3u8
+
 
 #EXTINF:-1 tvg-id="TelevisionPublica.ar@SD" tvg-name="Canal 7 (TV Pública)" tvg-logo="https://www.canal7.com.ar/apple-touch-icon.png" group-title="ARGENTINA",TV PUBLICA ARGENTINA 23.1 - TDA 23.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
