@@ -21,15 +21,6 @@ https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
 https://video-auth6.iol.pt/live_tvi_direct/live_tvi_direct/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMDoyNzozMCBQTSZoYXNoX3ZhbHVlPUx3OEo3UDIxRnl5VjdBeUI1MEhUaUE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0xZTY5OTA3Ni1mNGEzLTRiMzctYjU4OS0wZTVhMjgxZjBkMDg=
 
-#EXTINF:-1 tvg-id="V+TVI.pt" tvg-name="V+ TVI" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/v+tvi-pt.png" group-title="REALITY",V+ TVI (Portugal) - canal do grupo TVI
-https://video-auth7.iol.pt/live_vmais/live_vmais/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMDoyNzozMCBQTSZoYXNoX3ZhbHVlPThPTVYxRFBUOW13UkZLL3NmTUZnZEE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hZTJjMzAwOC05MDNmLTQwMmEtOGVhOS1jNjViZTBjMjU2MDk=
-
-#EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-internacional-pt.png" group-title="REALITY",TVI Internacional (Portugal) - canal internacional do grupo TVI
-https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMDoyNzozMSBQTSZoYXNoX3ZhbHVlPVpQSHNCUUJyd0N2NHlZajBReWJVOVE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD03NGYyZGRhMC1jOWJmLTRkMjItODFiYi1iMmI4ZjJmZTVjNTc=
-
-#EXTINF:-1 tvg-id="" tvg-name="TVI Ficção" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TVI_Fic%C3%A7%C3%A3o_(2017).png" group-title="REALITY",TVI Ficção (Portugal) - canal oficial de ficção do grupo TVI
-https://video-auth8.iol.pt/live_tvi_ficcao/live_tvi_ficcao/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMDoyNzozMSBQTSZoYXNoX3ZhbHVlPVdKcHFmbmJpUHZWYllKdkl4VFVXUFE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0zNTA1Yjc4OS1mYTQ4LTQyMmQtYTBkYi02YWU3MTk0NWI4ODE=
-
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026, com José Miguel Viñuela)
 http://186.33.57.100:8000/play/a13e/index.m3u8
 
