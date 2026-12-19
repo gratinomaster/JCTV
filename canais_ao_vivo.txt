@@ -1,28 +1,28 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 19/12/2026 20:54:08
+Data de extração: 19/12/2026 23:44:13
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 10
-A10
+2. Autoclassificação etária: livre
+AL
 
-Caldeirão Com Mion
+Jornal Nacional
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Globonews Documento
+3. GloboNews 30 Anos
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - Tapas E Bei
+Vai Que Cola
 
-Um Duplo Triângulo Amoroso Em Copacabana
+O Penúltimo Voo da Nave
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
@@ -30,30 +30,28 @@ Um Duplo Triângulo Amoroso Em Copacabana
 Circuito Mundial De Surfe - Ás 15hs - Etapa De Pipeline - Havaí,Eua - 19122026
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Mundial De Clubes De Vôlei Feminino
 
-São José X Monte Carmelo
+Osasco X Nec Red Rockets Kawasaki
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Vasco X Athletico-PR
+Santos X Coritiba
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: 12
+A12
 
-Eliana
+Chef De Alto Nível
 
-Daniel e Família
+Episódio 17
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 10
+10
 
-Maria Mercedes
-
-Capítulo 53
+Rock Story
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -61,7 +59,7 @@ Capítulo 53
 
 Malhação Id
 
-Temp. 17 - Ep. 174
+Temp. 17 - Ep. 180
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Matinta Pereira
+Concurso De Empanadas
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
