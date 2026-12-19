@@ -1,69 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 19/12/2026 16:32:12
+Data de extração: 19/12/2026 20:54:08
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 10
+A10
 
-Autoclassificação etária: livre
-AL
-
-Jornal Hoje
+Caldeirão Com Mion
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews 30 Anos
-
-GloboNews 30 anos - A ciência tem limites?
+3. Globonews Documento
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Tô De Graça
+Sessão Nostalgia - Tapas E Bei
 
-O Impostor
+Um Duplo Triângulo Amoroso Em Copacabana
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-sportv News
+Circuito Mundial De Surfe - Ás 15hs - Etapa De Pipeline - Havaí,Eua - 19122026
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Superliga Masculina De Vôlei
 
-Sesi Bauru X Suzano
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Giro Da Rodada
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão - 14ª Rodada
+Vasco X Athletico-PR
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Autoclassificação etária: 10
+A10
 
-Que Seja Doce T12
+Eliana
 
-Com Muito Queijo
+Daniel e Família
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 14
-14
+9. Autoclassificação etária: 14
+A14
 
-Belíssima
+Maria Mercedes
+
+Capítulo 53
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
+Malhação Id
 
-Temp. - Ep. 2646
+Temp. 17 - Ep. 174
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Invasor
+Matinta Pereira
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
