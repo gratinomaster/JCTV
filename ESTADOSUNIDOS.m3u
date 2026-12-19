@@ -1,2 +1,16 @@
-#EXTINF:-1 tvg-id="Telemundo.pr" tvg-logo="https://iptv-epg.org/images/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
+#EXTM3U url-tvg="https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-us.xml.gz"
+# ESTADOSUNIDOS — emissoras de TV aberta dos EUA e Porto Rico, atualizada em 19/12/2026 (revalidação de links, logos e EPG às 13:20 UTC).
+# Ordem: Telemundo Puerto Rico (canal já existente, preservado), Univision (rede aberta em espanhol nos EUA) e EstrellaTV (rede aberta em espanhol nos EUA); as duas adições seguem o mesmo estilo hispânico/TV aberta do canal existente.
+# EPG: epg-us (https://iptv-epg.org/files/epg-us.xml.gz), fonte HTTPS única; Telemundo.pr, Univision.us e EstrellaTV.us existem no XMLTV e têm programação para hoje, 19/12/2026 (conferido no XMLTV baixado na data 20261219; ids reais, sem IDs inventados).
+# Testes com ffprobe/ffmpeg em 19/12/2026 às 13:14-13:16 UTC: os três links decodificam vídeo (Telemundo Puerto Rico 1080p; Univision 432p; EstrellaTV 360p) e tiveram frame capturado confirmando a emissora (Telemundo PR, logo Univision e watermark ESTRELLATV). Nenhum canal precisou ser removido por estar offline.
+# Logos: PNG por HTTPS, todos respondidos com HTTP 200 e sem SVG nem i.imgur.com; o logo de Telemundo Puerto Rico e o de EstrellaTV vêm do próprio EPG epg-us e o da Univision do repositório tv-logos.
+# Fontes conferidas: https://www.telemundo.com/ ; https://www.univision.com/ ; https://www.estrellatv.com/ ; https://iptv-epg.org/ ; https://epgshare01.online/ ; https://github.com/tv-logo/tv-logos
+
+#EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-logo="https://iptv-epg.org/images/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/univision-us.png" group-title="EUA",Univision (EUA, TV aberta)
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
+
+#EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="EstrellaTV" tvg-logo="https://iptv-epg.org/images/Qyji90LnAFwQ_yIaRoJ53JVW0B13pbcEVtex7m-9g_J1EBlj2xffQepj9RuNIuM0bKuUlUdVASR4FuIv4wWTFS-1Z9Ewf6M_6kmHh2ZVXUQ" group-title="EUA",EstrellaTV (EUA, TV aberta)
+https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8
