@@ -1,3 +1,5 @@
+
+
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz"
 # UMA — Big Brother / Gran Hermano, atualizada em 19/12/2026 (revalidação de links, tokens e EPG às 06:20 UTC) a partir do panorama bbb.txt e de conferência própria das emissoras e das grades de hoje.
 # Em exibição (bbb.txt): Sérvia (Zadruga / Elita na TV PINK 10, no ar desde 05/09/2026, sem previsão oficial de encerramento); Chile (Gran Hermano 3 estreou em 15/12/2026 na Chilevisión, com José Miguel Viñuela, 20 participantes anônimos e painel de debate com Constanza Capelli e Michelle Carvalho); Portugal (Big Brother All Stars de 06/09/2026 a 31/12/2026 na TVI e TVI Reality, com Maria Botelho Moniz, 18 concorrentes e prêmio final de € 50 mil); Espanha (Gran Hermano VIP 9 desde 18/11/2026 na Telecinco e Mediaset Infinity, com Jorge Javier Vázquez, Ion Aramendi, Belén Esteban como infiltrada e o paralelo "GH: Al otro lado de la casa"); México (La Granja VIP 2 desde 06/09/2026 na Azteca Uno e Disney+, com Adal Ramones e Kristal Silva, na reta final com 5 finalistas e os Premios Granjeros 2026 exibidos em 17/12/2026); Índia (Bigg Boss Hindi 20 na Colors e JioHotstar, com Salman Khan e grande final em 20/12/2026; Tamil 10 na Star Vijay, Telugu 10 na Star Maa, Kannada 13 na Colors Kannada e Malayalam 8 na Asianet, todas desde 06/09/2026); Filipinas (Pinoy Big Brother Collab 3.0 na GMA Network e ABS-CBN Studios desde 24/10/2026, com 24 participantes e sem data oficial confirmada para a final).
@@ -53,3 +55,28 @@ https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="MTV Latinoamérica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
 https://streaming.onnethn.com/MTV/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Pink" tvg-name="Pink" tvg-logo="http://1.bigtv.rs/logo/7af5af7ae8dab9c020840d403927dde4.png" group-title="REALITY",Pink
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/2.ts
+#EXTINF:-1 tvg-id="Pink" tvg-name="Pink FHD" tvg-logo="http://1.bigtv.rs/logo/7af5af7ae8dab9c020840d403927dde4.png" group-title="REALITY",Pink FHD
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/71136.ts
+#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="http://1.bigtv.rs/logo/11ed8ad6488bedcd17f5915a79c5e609.png" group-title="REALITY",Elita live 1
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146915.ts
+#EXTINF:-1 tvg-id="1368" tvg-name="Elita live 2" tvg-logo="http://1.bigtv.rs/logo/41ec6e7958d9f6a991cb2e9e183d2ad5.png" group-title="REALITY",Elita live 2
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146916.ts
+#EXTINF:-1 tvg-id="1369" tvg-name="Elita live 3" tvg-logo="http://1.bigtv.rs/logo/b52078ffd0de2741a82f068a30f7e75f.png" group-title="REALITY",Elita live 3
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146917.ts
+#EXTINF:-1 tvg-id="1370" tvg-name="Elita live 4" tvg-logo="http://1.bigtv.rs/logo/b9c5b447afca0385217481976857b5e2.png" group-title="REALITY",Elita live 4
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146918.ts
+#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="REALITY",Elita live 1
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/76012.ts
+#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="http://1.bigtv.rs/logo/11ed8ad6488bedcd17f5915a79c5e609.png" group-title="REALITY",Elita live 1
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146915.ts
+#EXTINF:-1 tvg-id="1368" tvg-name="Elita live 2" tvg-logo="http://1.bigtv.rs/logo/41ec6e7958d9f6a991cb2e9e183d2ad5.png" group-title="REALITY",Elita live 2
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146916.ts
+#EXTINF:-1 tvg-id="1369" tvg-name="Elita live 3" tvg-logo="http://1.bigtv.rs/logo/b52078ffd0de2741a82f068a30f7e75f.png" group-title="REALITY",Elita live 3
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146917.ts
+#EXTINF:-1 tvg-id="1370" tvg-name="Elita live 4" tvg-logo="http://1.bigtv.rs/logo/b9c5b447afca0385217481976857b5e2.png" group-title="EXYU Local",Elita live 4
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146918.ts
+#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="EXYU Local",Elita live 1
+http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/76012.ts
