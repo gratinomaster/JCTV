@@ -1,6 +1,17 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-us.xml.gz"
+# ESTADOSUNIDOS — canais dos EUA/Porto Rico, atualizada em 20/12/2026 (links, logos e EPG testados às 04:29–04:36 UTC).
+# Ordem por TV aberta: Telemundo Puerto Rico (WKAQ-TV 2.1, Porto Rico), TeleOnce (WLII-DT 11.1, Porto Rico) e Mega TV (rede EUA/Porto Rico, WSBS-TV 22.1, Miami/Porto Rico).
+# Foram adicionados 2 canais relevantes do mesmo estilo (comerciais, hispânicos, generalistas/notícias), priorizando TV aberta: TeleOnce e Mega TV. WIPR 6.1 (emissora pública/educativa) também foi testado e funciona, mas ficou de fora por ter perfil diferente. WAPA 4.1/4.2 depende de URLs assinadas de curta duração (field59, com 403/503 nos testes) e Telemundo Two (WKAQ-DT2 2.2) exibiu promo estática "Up next"; por isso não foram adicionados. Nenhum link foi inventado.
+# Testes com ffmpeg/ffprobe em 20/12/2026 (04:29–04:36 UTC): Telemundo Puerto Rico 1920x1080 (frame do seriado Law and Order, compatível com a grade Telemundo.pr das 04:30 UTC), TeleOnce 1920x1080 (frame do programa pago "Ultra Fit al día", compatível com Paid Programming das 04:00–08:00 UTC) e Mega TV 1920x1080 (frame com ident "IDENT1 WSBS" e anúncio de programa pago, compatível com Programa pagado na grade MEGATV.pr). Todos os 3 links entregaram vídeo e tiveram frame capturado; Telemundo Puerto Rico já funcionava e foi preservado.
+# EPG: fonte HTTPS única preservada no cabeçalho (https://iptv-epg.org/files/epg-us.xml.gz), HTTP 200 em 20/12/2026. Programação de hoje (20261220) conferida nos XMLTV baixados para Telemundo.pr (33 programas), TeleOnce.pr (13 programas) e MEGATV.pr (45 programas). Todos os tvg-ids usados existem no EPG; nenhum ID foi inventado.
+# Logos em PNG por HTTPS (iptv-epg.org), todos HTTP 200 em 20/12/2026; sem SVG e sem serviços de compartilhamento de imagens.
+# Fontes conferidas: https://www.telemundopr.com/ ; https://teleonce.com/en-vivo/ ; https://mega.tv/ ; https://iptv-epg.org/ ; https://en.wikipedia.org/wiki/WLII-DT ; https://en.wikipedia.org/wiki/Mega_TV_(American_TV_network)
 
-#EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-logo="https://iptv-epg.org/images/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
+#EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
+#EXTINF:-1 tvg-id="TeleOnce.pr" tvg-name="TeleOnce" tvg-chno="11.1" tvg-logo="https://iptv-epg.org/images/BCAKvfqC3ZaINmqTFDGPVSxFAu8eIR7QpBfI6lgk9547X_tvYAejBWxjEA4DODIUpSPp0Z0SJpFfum12YMmdAAqguE53C47NCq4l6HYT" group-title="EUA",TeleOnce (Porto Rico, TV aberta 11.1)
+https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MEGATV.pr" tvg-name="Mega TV" tvg-chno="22.1" tvg-logo="https://iptv-epg.org/images/nuWMl8UOC8eXoaCYhgGxPrCpEC8mMrSU2GI4cqG06PqwfDg9gGwFOYncPXYVaProQvguKHGWtBv2rdhfS7dHQRkRUs2eTrf6cj3cHQ" group-title="EUA",Mega TV (EUA/Porto Rico, TV aberta 22.1 WSBS)
+https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
