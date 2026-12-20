@@ -1,1 +1,11 @@
-#EXTM3U 
+#EXTM3U url-tvg="https://www.open-epg.com/files/brazil.xml.gz" x-tvg-url="https://www.open-epg.com/files/brazil.xml.gz"
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo SP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo São Paulo
+https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo RJ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo Rio de Janeiro
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboBeloHorizonte.br" tvg-name="Globo Belo Horizonte" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo Minas (Belo Horizonte)
+https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboBrasilia.br" tvg-name="Globo Brasília" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo Brasília
+https://live.lixe.net/hls/g3/GLOBO%20Brasilia%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboRBSTVPoa.br" tvg-name="Globo RBS TV Poa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo RBS TV Porto Alegre
+https://live.lixe.net/hls/g3/GLOBO%20RS%20HD%20TV/index.m3u8
