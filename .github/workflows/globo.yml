@@ -185,7 +185,6 @@ jobs:
           name: jctv-${{ github.workflow_sha }}-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/jctv-diagnostics/
-            UMA.m3u
-            NEWSWORLDNOVOS.m3u
+            GLO.m3u
           if-no-files-found: warn
           retention-days: 7
