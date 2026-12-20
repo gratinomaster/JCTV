@@ -23,9 +23,6 @@ https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX
 https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiAzOjU4OjU2IFBNJmhhc2hfdmFsdWU9cWdWUzJuQXRkcEJwdTVhZVJoZ0g3QT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWU5MDAyMTg5LTI3ZTQtNGFmNS04ZjA2LWNmZTZiYWIzZjQ5Ng==
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026, com José Miguel Viñuela)
-http://186.33.57.100:8000/play/a13e/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 1) - Gran Hermano 3
 http://15.204.246.24:8080/CHVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 2) - Gran Hermano 3
