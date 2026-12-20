@@ -1,14 +1,17 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 20/12/2026 03:43:43
+Data de extração: 20/12/2026 11:40:09
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Jungle Fight
+2. Autoclassificação etária: 12
+A12
+
+Comédia Na Madruga - Vai Que Cola
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Liderança S/A GloboNews
@@ -17,46 +20,46 @@ Total de canais: 13
 4. Autoclassificação etária: 12
 A12
 
-Vai Que Cola
+O Dono Do Lar
 
-Vai Que Cola - Especulação Imobiliária - 4° Temp
+De Perna Bamba
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Campeonato Alemão De Futebol
 
-NFL
-
-Chicago Bears X Buffalo Bills
+Bayern De Munique X Werder Bremen - 14ª Rodada
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Superliga Masculina De Vôlei
 
-New York Giants X Seattle Seahawks
+Sesi Bauru X Suzano
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Corinthians X Atlético-MG
+Remo X São Paulo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Bem Juntinhos
+Morar
 
-Corpo
+Morar Em Belo Horizonte
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Classificação etária: livre
 L
 
-O Profeta
+Tropicaliente
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: 10
+10
 
-Malhação - 1998
+Malhação Id
+
+Temp. 17 - Ep. 174
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -64,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Sumiço Dos Sapatos
+A Horta Genial
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
