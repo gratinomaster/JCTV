@@ -1,20 +1,17 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 19/12/2026 23:44:13
+Data de extração: 20/12/2026 03:43:43
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
-
-Jornal Nacional
+2. Jungle Fight
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews 30 Anos
+3. Liderança S/A GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
@@ -22,44 +19,44 @@ A12
 
 Vai Que Cola
 
-O Penúltimo Voo da Nave
+Vai Que Cola - Especulação Imobiliária - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Circuito Mundial De Surfe - Ás 15hs - Etapa De Pipeline - Havaí,Eua - 19122026
+NFL
+
+Chicago Bears X Buffalo Bills
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Mundial De Clubes De Vôlei Feminino
+6. Nfl
 
-Osasco X Nec Red Rockets Kawasaki
+New York Giants X Seattle Seahawks
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Santos X Coritiba
+Corinthians X Atlético-MG
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Autoclassificação etária: livre
+AL
 
-Chef De Alto Nível
+Bem Juntinhos
 
-Episódio 17
+Corpo
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: livre
+L
 
-Rock Story
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Autoclassificação etária: livre
+AL
 
-Malhação Id
-
-Temp. 17 - Ep. 180
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +64,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Concurso De Empanadas
+O Sumiço Dos Sapatos
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
