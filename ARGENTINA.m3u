@@ -54,6 +54,11 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
 
+#EXTINF:-1 tvg-id="CronicaTV.ar" tvg-name="Crónica TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cronica-hd-ar.png" group-title="ARGENTINA",Crónica TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
+https://g1.vxral-hor.transport.edge-access.net/a14/ngrp:cronicatv_video1-100044_all/playlist.m3u8?sense=true
+
 #EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="América Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-sports-ar.png" group-title="ARGENTINA",América Sports
 http://200.50.155.180:8010/play/a0h0d/index.m3u8
 
@@ -102,7 +107,12 @@ https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
 # ===== Canais locais / provinciais =====
 
-#EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-name="Canal 4 Posadas" tvg-logo="https://canalcuatroposadas.com.ar/wp-content/uploads/2026/04/Logo-chico-2.png" group-title="ARGENTINA",Canal 4 Posadas
+#EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-de-la-ciudad-ar.png" group-title="ARGENTINA",Canal de la Ciudad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
+https://g4.proy-hor.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
+
+#EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-name="Canal 4 Posadas" tvg-logo="https://wsrv.nl/?url=canalcuatroposadas.com.ar%2Fwp-content%2Fuploads%2F2026%2F04%2FLogo-chico-2.png&output=png&w=500" group-title="ARGENTINA",Canal 4 Posadas
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal13LaRioja.ar@SD" tvg-name="Canal 13 La Rioja" tvg-logo="https://www.cruzandocaminos.ar/canales_provinciales/la_rioja/assets/logo-canal13.webp" group-title="ARGENTINA",Canal 13 La Rioja
@@ -160,7 +170,7 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 
 # ===== Radio / Musica / Outros =====
 
-#EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Más FM 95.9" tvg-logo="https://masfm.com/emisora/wp-content/uploads/2026/09/logo-mas-fm-santa-fe-112-112.webp" group-title="ARGENTINA",Más FM 95.9
+#EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Más FM 95.9" tvg-logo="https://graph.facebook.com/masfm959/picture?type=large" group-title="ARGENTINA",Más FM 95.9
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 
 #EXTINF:-1 tvg-id="BeatsRadio.ar@SD" tvg-name="Beats Radio" tvg-logo="https://graph.facebook.com/beatsesmusica/picture?type=large" group-title="ARGENTINA",Beats Radio
