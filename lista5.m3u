@@ -1,47 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz" x-tvg-url="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/dvt2=exp=1797843526~url=%2Flas1%2Fva01%2Fdisneyplus%2Fchannel%2F79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620%2F~psid=66a3df84-7885-449e-b7dd-a68890d668c9~did=fc8a2428-8ef0-429d-8958-f301e256f43f~country=US~kid=k02~hmac=32cadbceeb174b233b3e07956209c494e9ab45ea8911937b42d01447d1ffda38/las1/va01/disneyplus/channel/79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620/ctr-all-hdri-sliding.m3u8?r=720&v=1&hash=d8dc809f48ff6f9ac77972ca7130043ec0a53afe
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/dvt2=exp=1797843526~url=%2Flas1%2Fva01%2Fdisneyplus%2Fchannel%2F79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620%2F~psid=66a3df84-7885-449e-b7dd-a68890d668c9~did=fc8a2428-8ef0-429d-8958-f301e256f43f~country=US~kid=k02~hmac=32cadbceeb174b233b3e07956209c494e9ab45ea8911937b42d01447d1ffda38/las1/va01/disneyplus/channel/79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620/cmaf-cenc-ctr-1700K/1700_hdri_slide.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/214c364d-cd03-433b-bcf6-9456c7116ada/unenc-all-d2b02eb0-701d-4332-a380-23dfe5256e6f-38d287a0-bbfb-499d-b2d6-aa298f7df228.m3u8?a=1&fr=60&r=720&v=1&xp=1&hash=2f882385ef9e52beaef35f38e52f543f7774aa5a
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/214c364d-cd03-433b-bcf6-9456c7116ada/r/68b439b9-bc2f-4142-9c2e-eaeed47dc0d0/1dac-MAIN/03/128_complete.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/214c364d-cd03-433b-bcf6-9456c7116ada/r/14a35e5d-b747-428a-965b-b70d6dff773c/1dac-MAIN/03/1200_complete-6e10ae66-3b55-40af-9340-197daafc2d8d.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/214c364d-cd03-433b-bcf6-9456c7116ada/r/14a35e5d-b747-428a-965b-b70d6dff773c/1dac-MAIN/03/1800_complete-6e10ae66-3b55-40af-9340-197daafc2d8d.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/47c6dfb1-05ed-45a2-839c-7180c50b92ad/unenc-all-46b0eed9-3c0a-4f44-8a33-03d906efa796-0c79e9e4-64ba-4ca0-9b98-9c1ac127d064.m3u8?a=1&fr=60&r=720&v=1&xp=1&hash=2f882385ef9e52beaef35f38e52f543f7774aa5a
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/47c6dfb1-05ed-45a2-839c-7180c50b92ad/r/ac86b2f4-3b34-46c7-bf28-963b4bb85cdd/9c1d-MAIN/03/1800_complete-4494f084-f5b1-4ba6-af69-70235e808b07.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/47c6dfb1-05ed-45a2-839c-7180c50b92ad/r/5a75b64f-4a70-4d1b-8ceb-dd8bfacf8287/9c1d-MAIN/03/128_complete.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/dvt2=exp=1797843542~url=%2Flas1%2Fva01%2Fdisneyplus%2Fchannel%2F79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620%2F~psid=5ddb9536-90a8-4c25-8bf4-f84128fff46a~did=d33624ca-f7e2-494a-9c4e-6bd0727ff7b0~country=US~kid=k02~hmac=6be2835f0fcc618578290fdea894f62a5d728113000663ac2873ad78b58218f6/las1/va01/disneyplus/channel/79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620/ctr-all-hdri-sliding.m3u8?r=720&v=1&hash=d8dc809f48ff6f9ac77972ca7130043ec0a53afe
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/dvt2=exp=1797843542~url=%2Flas1%2Fva01%2Fdisneyplus%2Fchannel%2F79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620%2F~psid=5ddb9536-90a8-4c25-8bf4-f84128fff46a~did=d33624ca-f7e2-494a-9c4e-6bd0727ff7b0~country=US~kid=k02~hmac=6be2835f0fcc618578290fdea894f62a5d728113000663ac2873ad78b58218f6/las1/va01/disneyplus/channel/79449312-79dd-473d-873c-515ebf4b5e5f-1795601515620/cmaf-cenc-ctr-1700K/1700_hdri_slide.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/bb144e5a-f093-431a-afe1-efa4852c3ee8/unenc-all-9f9cdb96-9123-4191-a3d3-7defed5c8af3-8b7ec394-c74d-4177-ab79-c6b866408ba3.m3u8?a=1&fr=60&r=720&v=1&xp=1&hash=2f882385ef9e52beaef35f38e52f543f7774aa5a
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/bb144e5a-f093-431a-afe1-efa4852c3ee8/r/37f94e56-5c1d-4446-9a40-a11b18163487/0c07-MAIN/03/128_complete.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/bb144e5a-f093-431a-afe1-efa4852c3ee8/r/19bf25de-4e9b-4b56-8ebc-ef4c34a2182c/0c07-MAIN/03/1200_complete-ef3b4c96-8499-48d3-97d5-ac6b07c29537.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/bb144e5a-f093-431a-afe1-efa4852c3ee8/r/19bf25de-4e9b-4b56-8ebc-ef4c34a2182c/0c07-MAIN/03/1800_complete-ef3b4c96-8499-48d3-97d5-ac6b07c29537.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/ha/714977fa-eed6-4f3a-9cef-f70783820643/unenc-all-e66e2d54-5b9d-45a3-a1cb-19b1e7191063.m3u8?a=1&fr=60&r=720&v=1&xp=1&hash=2f882385ef9e52beaef35f38e52f543f7774aa5a
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/ha/714977fa-eed6-4f3a-9cef-f70783820643/r/52518986-e04e-4c1b-8aad-c1827c418bff/e66e-MAIN/03/64_complete.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://linear-abcnews-ftc-na-west-1.media.dssott.com/int/ps01/disney/ha/714977fa-eed6-4f3a-9cef-f70783820643/r/f81a848c-a3b9-4f6b-bbfc-106ec6082497/e66e-MAIN/03/1000_complete.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
 https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index_3.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live - ABC News
-https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index_4_0.m3u8
 #EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg" group-title="NEWS WORLD",Fox Business Go | Fox News Video
-https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+https://247.foxbusiness.com/hls/live/2003756/FBNHLSv3/master.m3u8?hdnea=exp=1797782602~acl=/*~hmac=c2d66b7a6f2e366feb9efea153dea5297236287ff1e432dc1056154cba4a7847
 #EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg" group-title="NEWS WORLD",Watch Fox News Channel Online | Stream Fox News
-https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+https://247.foxnews.com/hls/live/2003586/FNCHLSv3/master.m3u8?hdnea=exp=1797782602~acl=/*~hmac=c2d66b7a6f2e366feb9efea153dea5297236287ff1e432dc1056154cba4a7847
