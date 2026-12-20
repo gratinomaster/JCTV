@@ -1,65 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 20/12/2026 11:40:09
+Data de extração: 20/12/2026 16:51:41
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: livre
+AL
 
-Comédia Na Madruga - Vai Que Cola
+Terra da Gente
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Liderança S/A GloboNews
+3. GloboNews Especial
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-O Dono Do Lar
+Vila, A
 
-De Perna Bamba
+Casamento De Lupércio
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Alemão De Futebol
+5. Ao vivo
 
-Bayern De Munique X Werder Bremen - 14ª Rodada
+Supercopa Saudita De Futebol
+
+Al Nassr X Al Kholood - Semifinal
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Giro Da Rodada
 
-Sesi Bauru X Suzano
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Remo X São Paulo
+Mirassol X Grêmio
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Autoclassificação etária: 12
+A12
 
-Morar
+Diogo Na Cozinha
 
-Morar Em Belo Horizonte
+Xande de Pilares e Toni Garrido
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
-
-Tropicaliente
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Classificação etária: 10
+9. Classificação etária: 10
 10
 
-Malhação Id
+Rock Story
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-Temp. 17 - Ep. 174
+10. Autoclassificação etária: livre
+AL
+
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Horta Genial
+Matinta Pereira
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
