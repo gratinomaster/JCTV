@@ -1,65 +1,71 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 20/12/2026 16:51:41
+Data de extração: 20/12/2026 21:06:48
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
+2. Autoclassificação etária: 14
+A14
 
-Terra da Gente
+Tapas e Beijos
+
+Djalma Noivas pode mudar de dono
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Especial
+3. Ao vivo
+
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Vila, A
+Sessão Nostalgia - Tapas E Bei
 
-Casamento De Lupércio
+Fátima E Sueli Voltam Às Noites De Terça-Feira
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Supercopa Saudita De Futebol
-
-Al Nassr X Al Kholood - Semifinal
+sportv News
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Ao vivo
 
-Brasileirão 2026 - 38ª Rodada
+Pré-Jogo
+
+NFL - Dallas Cowboys X Los Angeles Rams
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Mirassol X Grêmio
+Vasco X Mirassol
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
-
-Diogo Na Cozinha
-
-Xande de Pilares e Toni Garrido
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: 10
-10
-
-Rock Story
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Autoclassificação etária: livre
+8. Autoclassificação etária: livre
 AL
 
-Malhação - 1998
+Cozinha Prática Com Rita Lobo
+
+Assados
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: 14
+14
+
+Belíssima
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
+
+10. Classificação etária: livre
+L
+
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2643
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +73,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Matinta Pereira
+O Martelo Misterioso
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
