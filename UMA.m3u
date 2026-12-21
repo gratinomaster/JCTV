@@ -36,25 +36,6 @@ https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 
 
-
-#EXTINF:-1 tvg-id="Canale.5.it" tvg-name="Canale 5" tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/c5.png" group-title="REALITY",Canale 5 (Itália, TV aberta, Mediaset) - entretenimento
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Italia.1.it" tvg-name="Italia 1" tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/i1.png" group-title="REALITY",Italia 1 (Itália, TV aberta, Mediaset) - entretenimento
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-1-it.png" group-title="REALITY",Rai 1 (Itália, TV aberta) - entretenimento
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-2-it.png" group-title="REALITY",Rai 2 (Itália, TV aberta) - entretenimento
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-3-it.png" group-title="REALITY",Rai 3 (Itália, TV aberta) - entretenimento
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Rete.4.it" tvg-name="Rete 4" tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/r4.png" group-title="REALITY",Rete 4 (Itália, TV aberta, Mediaset) - entretenimento
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
-
 #EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - canal de entretenimento/reality (grade de hoje com Bigg Boss e Laughter Chef)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
 
