@@ -1,33 +1,37 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 21/12/2026 04:00:16
+Data de extração: 21/12/2026 14:16:18
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Ao vivo
 
-A Grande Família
+Autoclassificação etária: 10
+A10
+
+Encontro Com Patrícia Poeta
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Fantástico
+3. Ao vivo
+
+Conexão GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Os Suburbanos
+Chapolin
 
-Tatau
+Em Casa De Fantasmas, Até Os Mortos Se Assustam
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Paulistão F
+5. Ao vivo
 
-Ferroviária X Palmeiras - Final - Jogo Volta
+Redação sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Copa Libertadores De Futebol
@@ -37,23 +41,23 @@ Palmeiras X Estudiantes
 
 7. Campeonato Brasileiro de Futebol
 
-Palmeiras X Internacional
+Palmeiras X Vasco
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Autoclassificação etária: livre
+AL
 
-No Fogo Com Bronze
+Superbonita
 
-Na Brasa Com Os Vegetais
+Beleza Em Trânsito
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: 10
+10
 
-Força Do Querer, A
+Escolha Do Público (Batalha De Novelas)
 
-A Força Do Querer
+O Cravo E A Rosa
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -61,7 +65,7 @@ A Força Do Querer
 
 Malhação Id
 
-Temp. 17 - Ep. 177
+Temp. 17 - Ep. 179
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +73,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-As Tatuagens
+O Sumiço Dos Sapatos
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
