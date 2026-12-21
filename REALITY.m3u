@@ -2,17 +2,4 @@
 https://183.giatvcdn.com/ssh101/ssh101/minitv/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24 horas da casa) - GH Chile 3
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
-#EXTINF:-1 tvg-id="Pink" tvg-name="Pink" tvg-logo="http://1.bigtv.rs/logo/7af5af7ae8dab9c020840d403927dde4.png" group-title="REALITY",Pink
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/2.ts
-#EXTINF:-1 tvg-id="Pink" tvg-name="Pink FHD" tvg-logo="http://1.bigtv.rs/logo/7af5af7ae8dab9c020840d403927dde4.png" group-title="REALITY",Pink FHD
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/71136.ts
-#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="http://1.bigtv.rs/logo/11ed8ad6488bedcd17f5915a79c5e609.png" group-title="REALITY",Elita live 1
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146915.ts
-#EXTINF:-1 tvg-id="1368" tvg-name="Elita live 2" tvg-logo="http://1.bigtv.rs/logo/41ec6e7958d9f6a991cb2e9e183d2ad5.png" group-title="REALITY",Elita live 2
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146916.ts
-#EXTINF:-1 tvg-id="1369" tvg-name="Elita live 3" tvg-logo="http://1.bigtv.rs/logo/b52078ffd0de2741a82f068a30f7e75f.png" group-title="REALITY",Elita live 3
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146917.ts
-#EXTINF:-1 tvg-id="1370" tvg-name="Elita live 4" tvg-logo="http://1.bigtv.rs/logo/b9c5b447afca0385217481976857b5e2.png" group-title="REALITY",Elita live 4
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/146918.ts
-#EXTINF:-1 tvg-id="1371" tvg-name="Elita live 1" tvg-logo="" group-title="REALITY",Elita live 1
-http://1.bigtv.rs:80/live/E6RyJnd7Dq/TPSI8BruWy/76012.ts
+
