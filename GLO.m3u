@@ -19,3 +19,13 @@ https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TVCentroAmericaCuiaba.br" tvg-name="TV Centro América Cuiabá" tvg-logo="https://images.open-epg.com/14377.png" group-title="TV Aberta",TV Centro América Cuiabá
 https://live.lixe.net/hls/g3/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-name="Rede Amazônica Rio Branco" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Rede Amazônica Rio Branco
+https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVAnhangueraPalmas.br" tvg-name="TV Anhanguera Palmas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Anhanguera Palmas
+https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVMorena.br" tvg-name="TV Morena" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Morena (Campo Grande)
+https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Sudoeste" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Sudoeste (Globo)
+https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
+https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
