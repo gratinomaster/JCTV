@@ -1,71 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 20/12/2026 21:06:48
+Data de extração: 21/12/2026 04:00:16
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 12
+A12
 
-Tapas e Beijos
-
-Djalma Noivas pode mudar de dono
+A Grande Família
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-Jornal GloboNews Edição das 18h
+3. Fantástico
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - Tapas E Bei
+Os Suburbanos
 
-Fátima E Sueli Voltam Às Noites De Terça-Feira
+Tatau
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Paulistão F
 
-sportv News
+Ferroviária X Palmeiras - Final - Jogo Volta
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Copa Libertadores De Futebol
 
-Pré-Jogo
-
-NFL - Dallas Cowboys X Los Angeles Rams
+Palmeiras X Estudiantes
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Vasco X Mirassol
+Palmeiras X Internacional
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Autoclassificação etária: 12
+A12
 
-Cozinha Prática Com Rita Lobo
+No Fogo Com Bronze
 
-Assados
+Na Brasa Com Os Vegetais
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 14
-14
+9. Classificação etária: 12
+12
 
-Belíssima
+Força Do Querer, A
+
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
+Malhação Id
 
-Temp. - Ep. 2643
+Temp. 17 - Ep. 177
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -73,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Martelo Misterioso
+As Tatuagens
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
