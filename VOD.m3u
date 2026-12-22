@@ -1,40 +1,263 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48051_77576_95149.png?v=3&w=860" group-title="RTP",Notícias 15 de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16161/p16161_1_20261221152733e354t6446.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48049_77574_67921.png?v=3&w=860" group-title="RTP",Notícias 14 de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16160/p16160_1_20261221142731e334t2030.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46618_77589_75229.png?v=3&w=860" group-title="RTP",Jornal da Tarde de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261221135718e355t0295.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48540_79100_46240.png?v=3&w=860" group-title="RTP",Jornal da Tarde Açores de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16190/p16190_20261221142932et8124.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48047_77572_10651.png?v=3&w=860" group-title="RTP",Notícias 12 de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16159/p16159_1_20261221122731e349t6765.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48046_77571_53842.png?v=3&w=860" group-title="RTP",Notícias 11 de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261221112726e349t9208.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261221102125e303t2859.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46616_77587_12514.png?v=3&w=860" group-title="RTP",Bom Dia Portugal de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261221090118e253t0380.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48071_77599_34391.png?v=3&w=860" group-title="RTP",Esta Língua Que Nos Une de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261221093725e244t0640.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/42993_66988_15884.png?v=3&w=860" group-title="RTP",Mundo Automóvel de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261221161004e299t3901d_lo.mp4,/h264/512x384/p14428/p14428_1_20261221161004e299t3901d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a05/48873_79078_7094.jpg?v=3&w=860" group-title="RTP",O Segredo dos Números de 21 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261221161004e092t3820d_lo.mp4,/h264/512x384/p16566/p16566_1_20261221161004e092t3820d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a20/49979_81235_79296.jpg?v=3&w=860" group-title="RTP",Quarta Parede - Rui Reininho, Rita Braga e Leonardo Pinto Episódio 1 - de 21 dez 2026 - RTP Palco
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17598/p17598_1_2026121822893.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a03/49978_81232_11760.jpg?v=3&w=860" group-title="RTP",Lisa Sereno Episódio 1 - de 21 dez 2026 - RTP Palco
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17597/p17597_1_2026121822894.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/escondite-programa-4-final-temporada-1/01797838066696.jpg" group-title="VOD",El escondite - Programa 4: Final Temporada 1
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_ELECON/mp4/6/5/1797364687556.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17368477
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/persona-favorita-programa-8-pablo-lluch/01797843790880.jpg" group-title="VOD",Mi persona favorita - Programa 8 - Pablo Lluch
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMMIP2/mp4/9/6/1797533242069.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17368598
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/revuelta-manuel-alonso-domingo-21122026/01797888454480.jpg" group-title="VOD",La Revuelta - Manuel Alonso Domingo (21/12/2026)
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMLAR3/mp4/7/7/1797891920377.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369786
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/futbol-calle-programa-10-se-armo-belen-futbol-calle/01797885565715.jpg" group-title="VOD",Fútbol de calle - Programa 10 - Se armó el Belén en Fútbol de Calle
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_FUTDEP/mp4/4/2/1797886880124.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369857
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cine-bello-vivir/1671805139916.jpg" group-title="VOD",Cine - Qué bello es vivir
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCN7PRE/mp4/0/9/1797443129290.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=6760703
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cine-jumanji-siguiente-nivel/01754646890688.jpg" group-title="VOD",Cine - Jumanji. Siguiente nivel
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCINEL1/mp4/8/8/1754863047188.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=16691369
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/cine-cazafantasmas-imperio-helado/01761741618392.jpg" group-title="VOD",Cine - Cazafantasmas. Imperio helado
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCINEL1/mp4/4/1/1797269840314.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=16791948
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/otras-navidades/01797340765113.jpg" group-title="VOD",Otras navidades
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPF56X/mp4/8/9/1797340757398.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358663
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiktok-investigada-pedofilia/01797340323157.jpg" group-title="VOD",TikTok, investigada por pedofilia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SK8OB6/mp4/7/8/1797340320187.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358541
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/maria-jose-rubio-aventurera-ida-pfeiffer/1797501300919.jpg" group-title="VOD",María José Rubio. La aventurera Ida Pfeiffer
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLAAVE/mp4/2/4/1797501305942.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363730
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/revuelta-manuel-alonso-domingo-entrenador-como-hijo/01797885760156.jpg" group-title="VOD",La Revuelta | Manuel Alonso Domingo: "Mi entrenador es como mi hijo"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_LARENT/mp4/6/4/1797891087146.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369595
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/manuel-alonso-plusmarquista-mundial-800-pista-cubierta/1616533890545.jpg" group-title="VOD",Manuel Alonso, plusmarquista mundial de 800 m en pista cubierta
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDDEPO/mp4/5/4/1616532916945.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=5825619
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/promesa-temporada-5-episodio-973/01797836459318.jpg" group-title="VOD",La Promesa - Temporada 5 - Episodio 973
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMLAP2/mp4/1/2/1797363293121.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17368453
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-andalucia-2-211226/1797867541478.jpg" group-title="VOD",Noticias Andalucía 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SANDA01/mp4/0/0/1797867545000.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369591
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-aragon-21122026/01797866098301.png" group-title="VOD",Noticias Aragón 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SARGO01/mp4/6/3/1797862171436.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369494
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/panorama-regional-2-181226/01797605955121.jpg" group-title="VOD",Panorama Regional 2 - 18/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPANO01/mp4/5/0/1797605829105.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366439
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias-21122026/1797861352488.jpg" group-title="VOD",Telecanarias - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/1/0/1797861357601.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369343
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecantabria-2-211226/1797865373370.jpg" group-title="VOD",TeleCantabria 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCNTCOM/mp4/7/8/1797865377087.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369475
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-21122026/01797865027591.jpg" group-title="VOD",L'Informatiu 2 - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/4/2/1797864704824.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369434
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-21122026/1797859239934.jpg" group-title="VOD",L'Informatiu - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/9/7/1797859246079.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369148
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-19122026/1797687284645.jpg" group-title="VOD",L'Informatiu - 19/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/2/9/1797687291392.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17367410
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-18122026/01797607372717.jpg" group-title="VOD",L'Informatiu 2 - 18/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/7/9/1797606866497.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366500
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-18122026/1797600742127.jpg" group-title="VOD",L'Informatiu - 18/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/2/6/1797600748162.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366156
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-17122026/01797521224051.jpg" group-title="VOD",L'Informatiu 2 - 17/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/6/7/1797520671576.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364746
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-17122026/1797513876828.jpg" group-title="VOD",L'Informatiu - 17/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/0/4/1797513883140.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364326
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-16122026/01797434394147.jpg" group-title="VOD",L'Informatiu 2 - 16/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/2/1/1797434022612.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360850
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-16122026/1797427706689.jpg" group-title="VOD",L'Informatiu - 16/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/5/1/1797427712815.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360442
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-15122026/01797349832173.jpg" group-title="VOD",L'Informatiu 2 - 15/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/2/1/1797349130312.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17359001
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-15122026/1797340835797.jpg" group-title="VOD",L'Informatiu - 15/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/2/2/1797340841422.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358556
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-14122026/01797261328875.jpg" group-title="VOD",L'Informatiu 2 - 14/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/4/1/1797260179214.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357227
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-14122026/1797254760609.jpg" group-title="VOD",L'Informatiu - 14/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/9/0/1797254766709.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17356771
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-13122026/1797168433249.jpg" group-title="VOD",L'Informatiu - 13/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/9/6/1797168439669.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17355573
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-12122026/01797082927041.jpg" group-title="VOD",L'Informatiu - 12/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/7/6/1797082656267.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17354996
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-11122026/01797002697868.jpg" group-title="VOD",L'Informatiu 2 - 11/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/1/8/1797002615981.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17354187
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-11122026/1796995326196.jpg" group-title="VOD",L'Informatiu - 11/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/0/4/1796995332940.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17353642
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-10122026/01796916832505.jpg" group-title="VOD",L'Informatiu 2 - 10/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/7/5/1796916067057.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17352159
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-10122026/01796908938505.jpg" group-title="VOD",L'Informatiu - 10/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/5/6/1796908817165.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17351569
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-2-09122026/01796828393220.jpg" group-title="VOD",L'Informatiu 2 - 09/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/5/9/1796828006595.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17350094
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-mancha-2-21122026/1797865294680.jpg" group-title="VOD",Noticias de Castilla-La Mancha 2 - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAST01/mp4/3/4/1797865298043.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369463
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-castilla-leon-2/1797864800897.jpg" group-title="VOD",Noticias de Castilla y León 2
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCYLCOM/mp4/3/4/1797864804243.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369436
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-2-211226/01797864863680.jpg" group-title="VOD",L'Informatiu Comunitat Valenciana 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SVALCOM/mp4/1/1/1797864778711.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369430
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-extremadura-2-21122026/1797864973595.jpg" group-title="VOD",Noticias de Extremadura 2 - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SEXTR01/mp4/4/0/1797864977404.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369454
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telexornal-galicia-2-21-12-2026/1797864835039.jpg" group-title="VOD",Telexornal Galicia 2 21-12-2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SGALCOM/mp4/9/9/1797864839099.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369443
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-211226/1797864771664.jpg" group-title="VOD",Informatiu Balear 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/4/6/1797864775264.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369441
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-telerioja-2-211226/1797864992116.jpg" group-title="VOD",Informativo Telerioja 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRIOCOM/mp4/1/6/1797864996261.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369478
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-madrid-1-211226/1797865666041.jpg" group-title="VOD",Informativo Madrid 1 – 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/8/7/1797865671478.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369492
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-murcia-2-21122026/1797864854098.jpg" group-title="VOD",Noticias Murcia 2 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SMURCOM/mp4/5/4/1797864857645.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369445
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenavarra-2-21122026/1797864616485.jpg" group-title="VOD",Telenavarra 2 - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SNAVCOM/mp4/1/2/1797864620021.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369447
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenorte-2-pais-vasco-21122026/01797865156370.png" group-title="VOD",Telenorte 2 País Vasco - 21/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPVACOM/mp4/1/3/1797864951431.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369451
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/anuncio-loteria-navidad-2026-corazonadas-eligen-compartir/01793960723611.jpg" group-title="VOD",Anuncio de la Lotería de Navidad 2026: corazonadas que eligen compartir
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLOTE11/mp4/4/1/1793958037114.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17302893
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/presentacion-canciones-del-benidorm-fest-2027/01797525362871.jpg" group-title="VOD",Presentación de las canciones del Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/4/1797525068346.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364909
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/escucha-todas-canciones-benidorm-fest-2027-exclusiva-playlist-oficial-rtve-play/01797513439406.jpg" group-title="VOD",Escucha todas las canciones de Benidorm Fest 2027 en exclusiva con la playlist oficial de RTVE Play
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/3/4/1797520989243.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364268
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-practico-romantico-video-musical-cancion-alba-morena/01797520730514.png" group-title="VOD",Benidorm Fest 2027 | "Práctico y romántico", vídeo musical de la canción de Alba Morena
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/8/4/1797517609548.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363799
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alba-morena-va-haber-parte-nueva-cancion-voy-servir-voz/01797529488028.jpg" group-title="VOD",Alba Morena: "Va a haber una parte nueva de la canción y voy a servir voz"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/3/6/1797529447763.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364090
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-raiz-video-musical-cancion-andres-koi/01797520851827.png" group-title="VOD",Benidorm Fest 2027 | "La Raíz", vídeo musical de la canción de Andrés Koi
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/5/1797517916456.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363840
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/andres-koi-yo-hablo-historias-canciones-no-se-escribir-sobre-algo-no-he-vivido/01797528396499.jpg" group-title="VOD",Andrés Koi: "Yo hablo de mis historias en mis canciones, no sé escribir sobre algo que no he vivido"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/8/1797528670580.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364104
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-cuando-empiezas-bailar-video-musical-cancion-bombai/01797521063102.png" group-title="VOD",Benidorm Fest 2027 | "Cuando empiezas a bailar", vídeo musical de la canción Bombai
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/0/1797519869106.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363847
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/bombai-no-hemos-ido-ninguna-boda-como-banda/01797527110017.png" group-title="VOD",Bombai: "No hemos ido a ninguna boda como banda"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/4/1797527200540.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364108
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-jugadora-video-musical-cancion-chema-rivas/01797521258509.png" group-title="VOD",Benidorm Fest 2027 | "LA JUGADORA", vídeo musical de la canción de Chema Rivas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/0/1797519952009.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363871
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chema-rivas-voy-ser-dj-oficial-del-benidorm-fest-2027/01797526347875.jpg" group-title="VOD",Chema Rivas: "Voy a ser el DJ oficial del Benidorm Fest 2027"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/7/5/1797526341857.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364111
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-tic-tac-video-musical-cancion-dani-dicostas/01797521463107.png" group-title="VOD",Benidorm Fest 2027 | "TIC TAC", vídeo musical de la canción de dani dicostas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/9/1797520079499.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363890
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dani-dicostas-no-voy-decir-mucho-puesta-escena/01797526184916.png" group-title="VOD",dani dicostas: "No voy a decir mucho de la puesta en escena"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/7/3/1797526122437.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364120
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-libres-video-musical-cancion-fran-tuduri/01797521569823.png" group-title="VOD",Benidorm Fest 2027 | "Libres", vídeo musical de la canción de Fran Tuduri
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/7/1/1797520218517.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363901
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/fran-tuduri-compuse-tres-canciones-camp-benidorm-fest/01797527782099.jpg" group-title="VOD",Fran Tuduri: "Compuse tres canciones en el 'camp' de Benidorm Fest"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/3/5/1797528047853.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364122
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-no-pares-video-musical-cancion-gale/01797521711127.png" group-title="VOD",Benidorm Fest 2027 | "No Me Pares", vídeo musical de la canción de GALE
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/4/3/1797520358134.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363906
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/gale-adoro-aitana-superestrella-gran-amiga/01797528772829.jpg" group-title="VOD",GALE: "Adoro a Aitana, es una superestrella y una gran amiga"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/8/9/1797528813598.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364133
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-caminante-video-musical-cancion-isabel-aaiun/01797521917782.png" group-title="VOD",Benidorm Fest 2027 | "CAMINANTE", vídeo musical de la canción de ISABEL AAIÚN
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/5/9/1797520517595.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363914
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/isabel-aaiun-estoy-muy-contenta-mary-nebulossa-amadrine/01797528280855.png" group-title="VOD",ISABEL AAIÚN: "Estoy muy contenta de que Mary (Nebulossa) me amadrine"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/4/4/1797528342244.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364136
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-quieres-rollo-video-musical-cancion-ladilla-rusa/01797522154795.png" group-title="VOD",Benidorm Fest 2027 | "¿Quieres rollo?", vídeo musical de la canción de Ladilla Rusa
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/2/1797520577026.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363943
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-sigue-bailando-video-musical-cancion-merche/01797522459392.png" group-title="VOD",Benidorm Fest 2027 | "Sigue bailando", vídeo musical de la canción de Merche
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/1/4/1797518554041.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363935
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/merche-cancion-expresa-mucha-positividad/01797527698445.png" group-title="VOD",Merche: "Es una canción que expresa mucha positividad"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/8/8/1797527755988.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364237
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-falta-video-musical-cancion-pipiolas/01797522567331.png" group-title="VOD",Benidorm Fest 2027 | "La Falta", vídeo musical de la canción de Pipiolas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/7/9/1797518946497.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363941
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-golpes-video-musical-cancion-polo-nandez-sebastian-llosa/01797522834719.png" group-title="VOD",Benidorm Fest 2027 | "A Golpes", vídeo musical de la canción de Polo Nández & Sebastián Llosa
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/0/7/1797518702070.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363931
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/polo-nandez-sebastian-llosa-hay-mucho-nivel-pero-confiamos-mucho-nuestra-cancion/01797529174083.png" group-title="VOD",Polo Nández & Sebastián Llosa: "Hay mucho nivel, pero confiamos mucho en nuestra canción"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/3/6/1797529215763.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364248
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-vertigo-amar-video-musical-cancion-rossa/01797523018220.png" group-title="VOD",Benidorm Fest 2027 | "Vértigo de amar", vídeo musical de la canción de ROSSA
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/1/7/1797518869271.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363925
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/rossa-oreja-plata-pista-sobre-puesta-escena/01797527316638.jpg" group-title="VOD",ROSSA: "Mi oreja plata es una pista sobre mi puesta en escena"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/8/3/1797527472138.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364251
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-european-girl-video-musical-cancion-sara-abad/01797523243621.png" group-title="VOD",Benidorm Fest 2027 | "EUROPEAN GIRL", vídeo musical de la canción de SARA ABAD
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/3/8/1797519106683.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363918
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sara-abad-no-quiero-saber-nada-del-pasado-hay-mirar-hacia-delante/01797529578767.jpg" group-title="VOD",Sara Abad: "No quiero saber nada del pasado, hay que mirar hacia delante"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/5/3/1797529697435.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364267
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-querer-como-antes-video-musical-cancion-sevs/01797523428079.png" group-title="VOD",Benidorm Fest 2027 | "Querer como antes", vídeo musical de la canción de Sev's
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/3/0/1797519209203.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363903
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sev-s-creo-cancion-preciosa-no-falto-respeto-nadie/01797526143012.jpg" group-title="VOD",Sev’s: "Creo que la canción es preciosa y no le falto el respeto a nadie"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/6/1797526009662.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364255
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-loteria-video-musical-cancion-suzete/01797523801472.png" group-title="VOD",Benidorm Fest 2027 | "LOTERÍA", vídeo musical de la canción de Suzete
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/3/4/1797519387943.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363893
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/suzete-voy-dar-mucho-dembow-festival/01797526510936.png" group-title="VOD",Suzete: "Voy a dar mucho dembow en el festival"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/5/1/1797526584515.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364238
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-static-video-musical-cancion-tami-tamako/01797524067209.png" group-title="VOD",Benidorm Fest 2027 | "STATIC", vídeo musical de la canción de Tami Tamako
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/1/3/1797519449031.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363875
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tami-tamako-criticas-positivas-han-servido-mucho-para-aumentar-confianza/01797526614712.jpg" group-title="VOD",Tami Tamako: "Las críticas positivas me han servido mucho para aumentar mi confianza"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/0/1797526882600.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364230
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-2027-no-hables-amor-video-musical-cancion-vicco/01797524149978.png" group-title="VOD",Benidorm Fest 2027 | "No me hables de amor", vídeo musical de la canción de Vicco
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/7/5/1797519620357.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363863
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vicco-creo-gente-no-se-esperaba-cancion-eso-queria-sorprender/01797528962808.jpg" group-title="VOD",Vicco: "Creo que la gente no se esperaba mi canción y eso es lo que quería, sorprender"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/1/8/1797529028381.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364228
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alba-morena-participante-del-benidorm-fest-2027-estaba-muy-nerviosa-ser-primera/01791996463375.jpg" group-title="VOD",Alba Morena, participante del Benidorm Fest 2027: "Estaba muy nerviosa al ser la primera"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/0/8/1791996441280.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264729
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/andres-koi-primer-adelanto-su-cancion-benidorm-fest-2027/01797331520404.png" group-title="VOD",Andrés Koi: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/0/1797336592906.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357853
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/andres-koi-participante-del-benidorm-fest-2027-seguridad-van-salir-amistades-aqui/01792000034493.jpg" group-title="VOD",Andrés Koi, participante del Benidorm Fest 2027: "Con seguridad van a salir amistades de aquí"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/1/6/1792000166261.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264776
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/bombai-participantes-del-benidorm-fest-2027-su-promesa-si-ganan-certamen/01791997149108.jpg" group-title="VOD",Bombai, participantes del Benidorm Fest 2027: Su promesa si ganan el certamen
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/6/1791997079962.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264783
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chema-rivas-primer-adelanto-su-cancion-benidorm-fest-2027/01797331709889.png" group-title="VOD",Chema Rivas: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/2/6/1797336547262.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357867
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chema-rivas-suerte-poder-aprender-tantos-artistas-consagrados/1663585934970.png" group-title="VOD",Chema Rivas: "Es una suerte poder aprender de tantos artistas consagrados"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SDUOINC/mp4/9/2/1663233243329.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=6692394
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/chema-rivas-participante-del-benidorm-fest-2027-si-gano-tatuo-tu-nombre/01791996593035.jpg" group-title="VOD",Chema Rivas, participante del Benidorm Fest 2027: "Si gano, me tatúo tu nombre"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/8/7/1791996242278.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264798
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dani-dicostas-participante-del-benidorm-fest-2027-impactado-mucho-estar-aqui/01791999725474.jpg" group-title="VOD",dani dicostas, participante del Benidorm Fest 2027: "Me ha impactado mucho estar aquí"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/1/4/1791999801841.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264803
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/fran-tuduri-participante-del-benidorm-fest-2027-gente-se-va-sentir-identificada/01791997064723.jpg" group-title="VOD",Fran Tuduri, participante del Benidorm Fest 2027: "La gente se va a sentir identificada"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/0/1791996933002.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264808
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/gale-participante-del-benidorm-fest-2027-fascina-trabajar-aitana/01791998937875.jpg" group-title="VOD",GALE, participante del Benidorm Fest 2027: "Me fascina trabajar con Aitana"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/6/6/1791999196766.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264812
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/isabel-aaiun-participante-del-benidorm-fest-2027-tema-tiene-mensaje-muy-bonito/01791998389488.jpg" group-title="VOD",ISABEL AAIÚN, participante del Benidorm Fest 2027: "El tema tiene un mensaje muy bonito"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/4/2/1791998220924.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264816
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/ladilla-rusa-participantes-del-benidorm-fest-2027-va-haber-muchos-giros-guion/01791997477831.jpg" group-title="VOD",Ladilla rusa, participantes del Benidorm Fest 2027: "Va a haber muchos giros de guion"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/7/0/1791997649807.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264826
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/pipiolas-participantes-del-benidorm-fest-2027-queriamos-traer-termino-pipiolo-vuelta/01791998430939.jpg" group-title="VOD",Pipiolas, participantes del Benidorm Fest 2027: "Queríamos traer el término "pipiolo" de vuelta"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/3/1/1791998456613.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264975
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/polo-nandez-participante-del-benidorm-fest-2027-entere-estando-dentista/01791997932087.jpg" group-title="VOD",Polo Nández, participante del Benidorm Fest 2027: "Me enteré estando en el dentista"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/6/1/1791997981916.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264977
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/polo-nandez-sebastian-llosa-primer-adelanto-su-cancion-benidorm-fest-2027/01797332338894.png" group-title="VOD",Polo Nández & Sebastián Llosa: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/2/1797337369529.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357889
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/rossa-participante-del-benidorm-fest-2027-tengo-bloqueo-emocional-increible/01791996760988.jpg" group-title="VOD",Rossa, participante del Benidorm Fest 2027: "Tengo un bloqueo emocional increíble"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/7/1791996750572.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264984
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sevs-participante-del-benidorm-fest-2027-decian-eres-muy-bueno-pero-faltan-numeros/01791998911590.jpg" group-title="VOD",Sev's, participante del Benidorm Fest 2027: "Me decían: 'Eres muy bueno, pero te faltan números'"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/1/3/1791999020931.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17265033
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sara-abad-participante-del-benidorm-fest-2027-vais-ver-mucha-alegria-mucho-color-mucho-baile/01791997965877.jpg" group-title="VOD",SARA ABAD, participante del Benidorm Fest 2027: "Vais a ver mucha alegría, mucho color, mucho baile"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/9/4/1791997882149.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17265020
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/suzete-participante-del-benidorm-fest-2027-creo-hay-mucha-variedad-estilos/01791997486439.jpg" group-title="VOD",Suzete, participante del Benidorm Fest 2027: "Creo que hay mucha variedad de estilos"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/2/8/1791997395582.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17265034
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tami-tamako-participante-del-benidorm-fest-2027-gente-va-querer-bailar-cancion/01791999628446.jpg" group-title="VOD",Tami Tamako, participante del Benidorm Fest 2027: "La gente va a querer bailar con mi canción"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/1/8/1791999554481.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17265036
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/benidorm-fest-vicco-canta-nochentera-final/1675548985253.jpg" group-title="VOD",Benidorm Fest - Vicco canta "Nochentera" en la final
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBENFEST/mp4/9/9/1675548761599.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=6800493
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/entrevista-vicco-participante-del-benidorm-fest-2027/01792000934760.jpg" group-title="VOD",Entrevista a Vicco, participante del Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_CLOENT/mp4/9/3/1792000883339.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17265040
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/artistas-del-benidorm-fest-2027-desvelan-adelantos-18-canciones/01797330458546.jpg" group-title="VOD",Los artistas del Benidorm Fest 2027 desvelan los adelantos de las 18 canciones
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/8/2/1797336492028.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358174
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/alba-morena-primer-adelanto-su-cancion-benidorm-fest-2027/01797331572793.png" group-title="VOD",Alba Morena: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/5/0/1797336567505.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357841
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/bombai-primer-adelanto-su-cancion-benidorm-fest-2027/01797331324023.png" group-title="VOD",Bombai: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/5/6/1797336557565.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357862
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/dani-dicostas-primer-adelanto-su-cancion-benidorm-fest-2027/01797331266708.png" group-title="VOD",dani dicostas: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/4/1797336498849.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357871
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/fran-tuduri-primer-adelanto-su-cancion-benidorm-fest-2027/01797330747520.png" group-title="VOD",Fran Tuduri: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/5/5/1797337406555.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357873
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/gale-primer-adelanto-su-cancion-benidorm-fest-2027/01797330460779.png" group-title="VOD",GALE: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/8/4/1797336406948.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357876
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/isabel-aaiun-primer-adelanto-su-cancion-benidorm-fest-2027/01797330395567.png" group-title="VOD",ISABEL AAIÚN: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/8/1797336517689.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357877
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/ladilla-rusa-primer-adelanto-su-cancion-benidorm-fest-2027/01797330310600.png" group-title="VOD",Ladilla Rusa: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/0/3/1797336506830.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357881
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/merche-primer-adelanto-su-cancion-benidorm-fest-2027/01797332460408.png" group-title="VOD",Merche: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/2/1/1797336538412.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357883
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/pipiolas-primer-adelanto-su-cancion-benidorm-fest-2027/01797332393463.png" group-title="VOD",Pipiolas: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/2/5/1797336482152.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357887
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/rossa-primer-adelanto-su-cancion-benidorm-fest-2027/01797332201336.png" group-title="VOD",ROSSA: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/9/2/1797336452729.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357891
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sara-abad-primer-adelanto-su-cancion-benidorm-fest-2027/01797332041619.png" group-title="VOD",SARA ABAD: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/4/6/1797336488364.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357895
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/sevs-primer-adelanto-su-cancion-benidorm-fest-2027/01797331960940.png" group-title="VOD",Sev's: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/8/5/1797336465758.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357898
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/suzete-primer-adelanto-su-cancion-benidorm-fest-2027/01797331880391.png" group-title="VOD",Suzete: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/5/0/1797336597105.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357899
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tami-tamako-primer-adelanto-su-cancion-benidorm-fest-2027/01797331834409.png" group-title="VOD",Tami Tamako: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/0/8/1797336586280.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357902
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/vicco-primer-adelanto-su-cancion-benidorm-fest-2027/01797331783093.png" group-title="VOD",Vicco: primer adelanto de su canción en el Benidorm Fest 2027
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_BENBEN3/mp4/6/8/1797336438286.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357906
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/guardiola-privilegios-son-ganar/1298650290358.jpg" group-title="VOD",Guardiola: "Mis privilegios son por ganar"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDDEPO/mp4/8/5/0000000011958.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=1030545
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/rey-leon/1563805225804.jpg" group-title="VOD",'El rey león'
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SECDCES/mp4/2/8/1563804925482.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=5354103
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/valle-salvaje-avance-semanal-del-21-24-diciembre/01797617744888.jpg" group-title="VOD",Valle Salvaje - Avance semanal del 21 al 24 de diciembre
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_VALSER/mp4/2/5/1797614807352.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17352328
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/promesa-avance-semanal-del-21-24-diciembre/01797602722401.jpg" group-title="VOD",La Promesa - Avance semanal del 21 al 24 de diciembre
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLAPROM/mp4/0/2/1797602828820.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17365304
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/semana-pepa-bueno-salud-dinero-amor-algo-mas/01797865410947.jpg" group-title="VOD",La Semana, con Pepa Bueno - Salud, dinero y amor… ¿algo más?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEA_TEMLAS4/mp4/8/6/1797871848368.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360932
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/video-avance-escuela-salamanca-origen-del-pensamiento-moderno/01797531631850.jpg" group-title="VOD",VÍDEO | Avance de "La Escuela de Salamanca, origen del pensamiento moderno"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCUNASR/mp4/0/2/1797530274420.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17365064
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/disney-signa-tres-canciones-peliculas-lengua-signos-americana/1778488701435.jpg" group-title="VOD",Disney signa tres canciones de sus películas en lengua de signos americana
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLENGSI/mp4/6/6/1778488704666.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17071165
