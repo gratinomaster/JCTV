@@ -1,49 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41791_64333_92384.jpg?v=3&w=860" group-title="RTP",Trio d´Ataque Episódio 35 - de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16168/p16168_1_20261221225145e035t3484.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261221205118e355t0342.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261221213747e353t8399.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261221211545et9166.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261221161003e189t9518d_lo.mp4,/h264/512x384/p16075/p16075_1_20261221161003e189t9518d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/1556_46051_23280.jpg?v=3&w=860" group-title="RTP",Primeiro Amor Episódio 21 - de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261221161103e021t0712d_lo.mp4,/h264/512x384/p7453/p7453_1_20261221161103e021t0712d.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46617_75909_98195.png?v=3&w=860" group-title="RTP",Praça da Alegria de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261221105718e230t0314.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47963_77557_69722.png?v=3&w=860" group-title="RTP",Portugal em Rede de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16049/p16049_1_20261221181118e247t0323.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48424_78475_21163.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16297/p16297_1_20261221173142e353t7490.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a18/48541_79103_58996.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico Açores de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16180/p16180_1_20261221172938et5719.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/21220_78478_38084.jpg?v=3&w=860" group-title="RTP",Notícias das 19 (Madeira) de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/rtpmadeira19/rtpmadeira19_1_20261221192744e184t1794.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48055_77580_14129.png?v=3&w=860" group-title="RTP",Notícias Sete da Tarde de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16164/p16164_1_20261221193147e347t7005.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48054_77579_57011.png?v=3&w=860" group-title="RTP",Notícias Seis da Tarde de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16163/p16163_1_20261221183738e351t9060.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48058_77629_60206.png?v=3&w=860" group-title="RTP",Notícias Noite 1ª Edição de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16195/p16195_1_20261221223742e216t6735.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261221214744e349t9973.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48053_77578_10207.png?v=3&w=860" group-title="RTP",Notícias 17 de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16162/p16162_1_20261221172135e353t0710.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48052_77577_32444.png?v=3&w=860" group-title="RTP",Notícias 16 de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16169/p16169_1_20261221162134e352t6144.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48051_77576_95149.png?v=3&w=860" group-title="RTP",Notícias 15 de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16161/p16161_1_20261221152733e354t6446.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48564_79101_87581.png?v=3&w=860" group-title="RTP",Meteorologia Açores de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261221205945et7740.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/47994_79086_94844.jpg?v=3&w=860" group-title="RTP",Jornal d´ África de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16533/p16533_1_20261221200142e191t8378.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261221220731e350t7717.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48056_77581_40232.png?v=3&w=860" group-title="RTP",Jogo Político de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16196/p16196_1_20261221200139e214t4050.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/43898_68733_66380.png?v=3&w=860" group-title="RTP",Conversas com Ciência de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16228/p16228_1_20261221221154et5377.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46712_77584_54941.png?v=3&w=860" group-title="RTP",24 Horas de 21 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261221000000e349t9786.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/maria-jose-rubio-aventurera-ida-pfeiffer/1797501300919.jpg" group-title="VOD",María José Rubio. La aventurera Ida Pfeiffer
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLAAVE/mp4/2/4/1797501305942.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17363730
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/11076-gordo-loteria-navidad-2026/01797936192782.jpg" group-title="VOD",El 11076, el Gordo de la Lotería de Navidad 2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLOTE11/mp4/4/6/1797935198464.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366029
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/loteria-navidad-2026-mejor-del-sorteo/01797941223481.jpg" group-title="VOD",Lotería de Navidad 2026: lo mejor del sorteo
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SEC_LOTLOT7/mp4/5/7/1797942830375.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17370640
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/otras-navidades/01797340765113.jpg" group-title="VOD",Otras navidades
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPF56X/mp4/8/9/1797340757398.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358663
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tiktok-investigada-pedofilia/01797340323157.jpg" group-title="VOD",TikTok, investigada por pedofilia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SK8OB6/mp4/7/8/1797340320187.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358541
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/tosha-schareina-sobre-rally-dakar-2027-ano-mejor-preparado-estoy-mentalmente-fisicamente/01797887734339.jpg" group-title="VOD",Tosha Schareina, sobre el Rally Dakar 2027: "Es el año que mejor preparado estoy mentalmente y físicamente"
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_DEPINF/mp4/1/9/1797886454391.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369905
