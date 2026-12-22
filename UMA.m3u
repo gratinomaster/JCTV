@@ -1,10 +1,14 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz"
+# Revisão em 22/12/2026: bbb.txt pede "elita 10" (TV PINK 10, Sérvia, no ar desde 05/09/2026) e "Chile — Gran Hermano 3 (Nova estreia!)", sem reprises de temporadas antigas.
+# Elita 10 / TV PINK 10: nenhum sinal público verificável encontrado nesta data (CDN pink.rs sem resposta/403/404; buscas em iptv-org, GitHub/Sourcegraph e listas públicas sem HLS ativo). Não incluído para não inventar link; histórico já havia removido 12 links quebrados. Mantidos apenas os sinais atuais 24/7: TVI Reality (Big Brother All Stars, 06/09 a 31/12/2026) e Gran Hermano Chile 24h (CHV/Rudo); sem reprises antigas.
+# 5 sinais alternativos da Record Internacional: buscas em iptv-org (ID real RecordTVInternational.br no EPG br), URL histórica netplus (fora do ar/timeout), site oficial (Cloudflare/fora de área) e listas públicas não retornaram nenhum HLS público funcional. Não incluídos para não inventar links nem usar Record Brasil/afiliadas/Globo no lugar.
+# Também em 22/12/2026: TVI/TVI Reality renovados (novo token IOL, 1440 min); CHV alternativo 3 e Telefe substituídos por mirrors testados no FFmpeg (os links 403 anteriores saíram). Adicionados 2 canais de TV aberta do mesmo estilo (reality/entretenimento): 13 Realities e Canal 13 (Chile).
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
-https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjA4OjI2IEFNJmhhc2hfdmFsdWU9RmxOMi9HL2hvU3hDcDE2Rk13N3NoUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWI3MWE0N2NiLTA0YWItNGUwZi1hMzQwLTBkMjlkYWQzYmQwNg==
+https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjIvMjAyNiAxMDoxMjoxMyBQTSZoYXNoX3ZhbHVlPVRjZm5CUXhGVVh1Y2o0UWFJRC9oNkE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0zOWQ5MmY4OS05OTE2LTRkMWItYWE1Yy0zMWQ1ODE5NTlhZDQ=
 
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
-https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjA4OjI2IEFNJmhhc2hfdmFsdWU9RmxOMi9HL2hvU3hDcDE2Rk13N3NoUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWI3MWE0N2NiLTA0YWItNGUwZi1hMzQwLTBkMjlkYWQzYmQwNg==
+https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjIvMjAyNiAxMDoxMjoxMyBQTSZoYXNoX3ZhbHVlPVRjZm5CUXhGVVh1Y2o0UWFJRC9oNkE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0zOWQ5MmY4OS05OTE2LTRkMWItYWE1Yy0zMWQ1ODE5NTlhZDQ=
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026)
 http://186.33.57.100:8000/play/a13e/index.m3u8
@@ -16,7 +20,7 @@ http://45.162.193.35/CHILEVISION/index.m3u8
 http://181.78.79.131:8000/play/a0r0
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 3) - Gran Hermano 3
-http://205.235.6.29:8000/play/a10w/index.m3u8?hls
+http://15.204.246.24:8080/CHVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 4) - Gran Hermano 3
 http://181.79.87.130:8000/play/a0cy/index.m3u8
@@ -31,7 +35,7 @@ https://redirector.rudo.video/hls/chveventos/playlist.m3u8
 https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Tz61AgQgLnVqlncp10DGUSosMGVKi_nQy2C95320CeSEh2PNAJEXgk3AObXyzRdl5WfaGWDZ5tT2G4CaWbwovR9Kdou40TtQK2EMAkWgVRcjSg" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano; grade de hoje com MasterChef Celebrity
-https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+http://200.115.120.1:8000/play/ca016/index.m3u8
 
 
 #EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - canal de entretenimento/reality (grade de hoje com Bigg Boss e Laughter Chef)
@@ -51,6 +55,12 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist
 
 #EXTINF:-1 tvg-id="COLORS.MARATHI.HD.in" tvg-name="Colors Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Marathi_HD.png" group-title="REALITY",Colors Marathi HD (Índia) - canal generalista de entretenimento (Marathi), emissora do Bigg Boss Marathi
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="13 Realities" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/13-realities-cl.png" group-title="REALITY",13 Realities (Chile, subcanal de TV aberta do Canal 13) - realities 24h
+https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
+
+#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 (Chile, TV aberta) - canal generalista com realities (grade de hoje: Teletrece, Tres Gracias)
+http://186.33.57.100:8000/play/a1yh/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cf/Mtv3logo.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother Suomi 2026–2027 (estreia em 27/12/2026)
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
