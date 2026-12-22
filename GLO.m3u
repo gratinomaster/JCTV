@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://www.open-epg.com/files/brazil.xml.gz" x-tvg-url="https://www.open-epg.com/files/brazil.xml.gz"
+#EXTM3U url-tvg="https://www.open-epg.com/files/brazil.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz" x-tvg-url="https://www.open-epg.com/files/brazil.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz"
 #EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo SP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo São Paulo
 https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo RJ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo Rio de Janeiro
@@ -27,5 +27,19 @@ https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Sudoeste" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Sudoeste (Globo)
 https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
+#EXTINF:-1 tvg-id="TVVanguardaSaoJosedosCampos.br" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
 https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboAnhanguera.br" tvg-name="Globo Anhanguera" tvg-logo="https://images.open-epg.com/26904903.png" group-title="TV Aberta",Globo Anhanguera (Goiânia)
+https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
+#EXTINF:-1 tvg-id="EPTVCampinas.br" tvg-name="EPTV Campinas" tvg-logo="https://images.open-epg.com/26904883.png" group-title="TV Aberta",EPTV Campinas (Globo)
+https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="EPTVRibeiraoPreto.br" tvg-name="EPTV Ribeirão Preto" tvg-logo="https://images.open-epg.com/26904883.png" group-title="TV Aberta",EPTV Ribeirão Preto (Globo)
+https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVTribunaSantos.br" tvg-name="TV Tribuna Santos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Tribuna Santos (Globo)
+https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="TV Santa Cruz" tvg-logo="https://images.open-epg.com/14475.png" group-title="TV Aberta",TV Santa Cruz (Globo)
+https://live.lixe.net/hls/g3/TV%20SANTA%20CRUZ%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT.br" tvg-name="SBT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="TV Aberta",SBT
+https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="BandRJ.br" tvg-name="Band RJ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-br.png" group-title="TV Aberta",Band Rio de Janeiro
+https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8
