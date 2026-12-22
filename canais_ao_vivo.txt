@@ -1,51 +1,53 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 22/12/2026 05:37:59
+Data de extração: 22/12/2026 13:30:38
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: livre
+AL
 
-Por Você
+Bom Dia Brasil
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Em Pauta
+3. Ao vivo
+
+GloboNews Radar
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Classificação etária: 10
+10
 
-Chapolin
+Chaves
 
-Em Casa De Fantasmas, Até Os Mortos Se Assustam
+Bombinhas São Perigosas, Ainda Mais Em Mãos Erradas
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Alemão De Futebol
+5. Ao vivo
 
-Bayern De Munique X Werder Bremen - 14ª Rodada
+Redação sportv
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Copa Libertadores De Futebol
 
-San Francisco 49ers X Los Angeles Chargers
+Palmeiras X Estudiantes
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Giro Da Rodada
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão 2026 - 26ª Rodada
+Vitória X Cruzeiro
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Autoclassificação etária: livre
+AL
 
-Avisa Lá Que Eu Vou T5
+Mais Cor, Por Favor!
 
-Xingu - MT
+Quintal Mineiro
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Autoclassificação etária: 14
@@ -56,12 +58,12 @@ Deha - Entre O Bem E O Mal
 Capítulo 13
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Classificação etária: livre
+L
 
-Malhação Id
+Malhação - Múltipla Escolha
 
-Temp. 17 - Ep. 182
+Temp. - Ep. 2652
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
