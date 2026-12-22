@@ -39,7 +39,21 @@ https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="TV Santa Cruz" tvg-logo="https://images.open-epg.com/14475.png" group-title="TV Aberta",TV Santa Cruz (Globo)
 https://live.lixe.net/hls/g3/TV%20SANTA%20CRUZ%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="TV Liberal Belém" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Liberal (Belém)
+https://live.lixe.net/hls/g3/TV%20Liberal%20Belem%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RPCCuritiba.br" tvg-name="RPC Curitiba" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",RPC Curitiba (Globo)
+https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RPCPontaGrossa.br" tvg-name="RPC Ponta Grossa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",RPC Ponta Grossa (Globo)
+https://live.lixe.net/hls/g3/RPC%20Ponta%20Grossa%20TV/index.m3u8
+#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="NSC TV Chapecó" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",NSC TV Chapecó
+https://live.lixe.net/hls/g3/NSC%20TV%20Chapeco%20TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="EPTV Central" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",EPTV Central (Globo)
+https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8
 #EXTINF:-1 tvg-id="SBT.br" tvg-name="SBT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="TV Aberta",SBT
 https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="BandRJ.br" tvg-name="Band RJ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-br.png" group-title="TV Aberta",Band Rio de Janeiro
 https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-name="Record TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-br.png" group-title="TV Aberta",Record TV
+https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV Cultura" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-cultura-br.png" group-title="TV Aberta",TV Cultura
+https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8
