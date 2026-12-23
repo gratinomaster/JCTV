@@ -49,12 +49,6 @@ http://203.156.125.132:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying&
 #EXTINF:-1 tvg-id="読売テレビ_jp" tvg-name="読売テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD5-101-400x400.png" group-title="JAPÃO",読売テレビ
 http://203.156.125.132:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 
-#EXTINF:-1 tvg-id="jcom_2_19480_32451" tvg-name="YTS山形テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC3-051-400x400.png" group-title="JAPÃO",YTS山形テレビ
-https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-
-#EXTINF:-1 tvg-id="jcom_2_19488_32452" tvg-name="テレビユー山形" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC4-061-400x400.png" group-title="JAPÃO",テレビユー山形
-https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
-
 #EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
 http://203.156.125.132:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
 
@@ -270,6 +264,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow8
 
 #EXTINF:-1 tvg-id="rch_106" tvg-name="that’s 90s00s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/229_thats_90s00s_002.png" group-title="JAPÃO",that’s 90s00s
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rch_107" tvg-name="that’s Rock" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/230_thats_rock_002.png" group-title="JAPÃO",that’s Rock
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rch_141" tvg-name="九州・沖縄　街ネタ" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/188_kyushu_002.png" group-title="JAPÃO",九州・沖縄　街ネタ
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rch_85" tvg-name="演歌・歌謡" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/232_enka.png" group-title="JAPÃO",演歌・歌謡
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
