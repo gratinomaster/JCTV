@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 22/12/2026 20:41:20
+Data de extração: 23/12/2026 01:03:07
 Total de canais: 13
 ================================================================================
 
@@ -14,40 +14,38 @@ A14
 Quem Ama Cuida
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-GloboNews Mais
+3. Jornal das Dez
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Sessão Nostalgia - Tapas E Bei
+Vai Que Cola
 
-A Disputa Por Uma Promoção
+Vai Que Cola - O Túnel Do Amor - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Saudita De Futebol
+5. Ao vivo
 
-Al Ittihad X Al Shabab
+Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Nfl
 
-São José X Monte Carmelo
+San Francisco 49ers X Los Angeles Chargers
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Cruzeiro X São Paulo
+São Paulo X Vitória
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Classificação etária: 14
+14
 
-Tempero De Família
+Que História É Essa, Porchat?
 
-Pernil Assado, Salpicão E Torta De Nozes
+Maurício Meirelles + Rodrigo França + Samantha Jones
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Autoclassificação etária: 14
@@ -55,15 +53,15 @@ A14
 
 Maria Mercedes
 
-Capítulo 55
+Capítulo 56
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Classificação etária: livre
+L
 
-Malhação Id
+Malhação - Múltipla Escolha
 
-Temp. 17 - Ep. 182
+Temp. - Ep. 2653
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Drone - Final 1
+O Drone - Final 2
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
