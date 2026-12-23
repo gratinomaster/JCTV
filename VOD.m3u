@@ -1,13 +1,97 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46712_77584_54941.png?v=3&w=860" group-title="RTP",24 Horas de 22 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261222000000e350t4471.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46617_75909_98195.png?v=3&w=860" group-title="RTP",Praça da Alegria de 22 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261222105718e231t0391.mp4,.urlset/master.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 22 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261222161004e190t9152d_lo.mp4,/h264/512x384/p16075/p16075_1_20261222161004e190t9152d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48069_77602_65059.png?v=3&w=860" group-title="RTP",Contraponto de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16203/p16203_20261222081220et7168.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/47994_79086_94844.jpg?v=3&w=860" group-title="RTP",Jornal d´ África de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16533/p16533_20261222091507et4180.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a16/49670_80784_98547.jpg?v=3&w=860" group-title="RTP",De Cá Pra Lá | T5 Episódio 9 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17374/decaprala_1_20261222103123et8867.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/45040_71718_60567.jpg?v=3&w=860" group-title="RTP",Super Especial Episódio 18 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16186/p16186_20261222140505e018t6725.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48049_77574_67921.png?v=3&w=860" group-title="RTP",Notícias 14 de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16160/p16160_1_20261222141732e334t0685.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48540_79100_46240.png?v=3&w=860" group-title="RTP",Jornal da Tarde Açores de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16190/p16190_1_20261222142134et3378.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48051_77576_95149.png?v=3&w=860" group-title="RTP",Notícias 15 de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16161/p16161_1_20261222152134e355t0857.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47969_77603_26708.jpg?v=3&w=860" group-title="RTP",Notícias África de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16208/p16208_1_20261222160137e254t0076.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a06/48892_79133_60950.jpg?v=3&w=860" group-title="RTP",Dona da Casa Episódio 26 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16629/p16629_1_20261222161004e026t9784d_lo.mp4,/h264/512x384/p16629/p16629_1_20261222161004e026t9784d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41786_67541_70147.jpg?v=3&w=860" group-title="RTP",Folha de Sala de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16076/p16076_1_20261222161004e327t9083d_lo.mp4,/h264/512x384/p16076/p16076_1_20261222161004e327t9083d.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/49506_80422_89143.jpg?v=3&w=860" group-title="RTP",Programa Cautelar Episódio 11 - de 22 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17197/p17197_1_20261222161006e011t3034d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48052_77577_32444.png?v=3&w=860" group-title="RTP",Notícias 16 de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16169/p16169_1_20261222163142e353t9138.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48053_77578_10207.png?v=3&w=860" group-title="RTP",Notícias 17 de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16162/p16162_1_20261222171736e354t5631.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48424_78475_21163.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16297/p16297_1_20261222172743e354t4483.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a18/48541_79103_58996.jpg?v=3&w=860" group-title="RTP",Notícias do Atlântico Açores de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16180/p16180_1_20261222172942et5153.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/47963_77557_69722.png?v=3&w=860" group-title="RTP",Portugal em Rede de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16049/p16049_1_20261222181118e248t0494.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48054_77579_57011.png?v=3&w=860" group-title="RTP",Notícias Seis da Tarde de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16163/p16163_1_20261222185146e352t2185.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/21220_78478_38084.jpg?v=3&w=860" group-title="RTP",Notícias das 19 (Madeira) de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/rtpmadeira19/rtpmadeira19_1_20261222192745e185t6338.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48055_77580_14129.png?v=3&w=860" group-title="RTP",Notícias Sete da Tarde de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16164/p16164_1_20261222193139e348t7996.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a10/49728_80894_25305.jpg?v=3&w=860" group-title="RTP",Natal Mais Perto Episódio 22 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17457/p17457_1_20261222193745e022t3111.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48056_77581_40232.png?v=3&w=860" group-title="RTP",Jogo Político de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16196/p16196_1_20261222200140e215t7061.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/41699_64197_24162.jpg?v=3&w=860" group-title="RTP",Madeira Viva Episódio 183 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16192/p16192_1_20261222202745e183t8722.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46621_77591_31583.png?v=3&w=860" group-title="RTP",Telejornal de 22 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261222205118e356t0300.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48564_79101_87581.png?v=3&w=860" group-title="RTP",Meteorologia Açores de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261222205949et0084.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/2599_48282_15354.jpg?v=3&w=860" group-title="RTP",Tempos de Antena - Madeira de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16188/p16188_1_20261222210749e003t1311.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/48546_79102_36934.png?v=3&w=860" group-title="RTP",Telejornal Açores de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261222212147et2570.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/15790_78474_74190.jpg?v=3&w=860" group-title="RTP",Telejornal Madeira de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261222213552e354t8905.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48057_77582_52847.png?v=3&w=860" group-title="RTP",Notícias 21 de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261222220144e350t5942.mp4,.urlset/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46763_77590_96860.png?v=3&w=860" group-title="RTP",Jornal 2 de 22 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261222220733e351t6395.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48034_77565_17888.jpg?v=3&w=860" group-title="RTP",Choque Ideológico Episódio 41 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16213/p16213_1_20261222230143e041t5292.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48059_77630_17654.png?v=3&w=860" group-title="RTP",Notícias Noite 2ª Edição de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261222232744e260t4981.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a08/49756_80930_99134.jpg?v=3&w=860" group-title="RTP",Festa é Festa 2026 Episódio 5 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17460/p17460_1_20261222234151e005t9178.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/21614_51582_18420.png?v=3&w=860" group-title="RTP",Minuto Verde de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/mverde/p55_1_2026122322915.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a14/49878_81082_99668.jpg?v=3&w=860" group-title="RTP",Mal-Amanhados - Continente Ilhéu Episódio 3 - de 22 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p17522/p17522_2_2026122322916.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46616_77587_12514.png?v=3&w=860" group-title="RTP",Bom Dia Portugal de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261223090118e255t0624.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48438_78650_70185.jpg?v=3&w=860" group-title="RTP",Bem-vindos Episódio 186 - de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16229/p16229_1_20261223093124e186t7203.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48071_77599_34391.png?v=3&w=860" group-title="RTP",Esta Língua Que Nos Une de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261223093724e246t4538.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48045_77570_83890.png?v=3&w=860" group-title="RTP",Notícias 10 de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261223102125e305t2094.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46617_75909_98195.png?v=3&w=860" group-title="RTP",Praça da Alegria de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261223105718e232t0606.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48046_77571_53842.png?v=3&w=860" group-title="RTP",Notícias 11 de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261223112126e351t5029.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/48047_77572_10651.png?v=3&w=860" group-title="RTP",Notícias 12 de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16159/p16159_1_20261223123128e351t6078.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/46618_77589_75229.png?v=3&w=860" group-title="RTP",Jornal da Tarde de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16047/p16047_1_20261223135718e357t0416.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/1115_34640_70001.jpg?v=3&w=860" group-title="RTP",A Fé dos Homens de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/fehomens/fehomens_1_20261223144529e187t4316.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/42993_66988_15884.png?v=3&w=860" group-title="RTP",Mundo Automóvel de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261223161004e301t9573d_lo.mp4,/h264/512x384/p14428/p14428_1_20261223161004e301t9573d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a05/48873_79078_7094.jpg?v=3&w=860" group-title="RTP",O Segredo dos Números de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261223161004e094t9450d_lo.mp4,/h264/512x384/p16566/p16566_1_20261223161004e094t9450d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/a02/48425_80486_62881.jpg?v=3&w=860" group-title="RTP",Sociedade Civil de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261223161004e191t4555d_lo.mp4,/h264/512x384/p16075/p16075_1_20261223161004e191t4555d.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/EPG/imagens/1556_46051_23280.jpg?v=3&w=860" group-title="RTP",Primeiro Amor Episódio 23 - de 23 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261223161101e023t8449d_lo.mp4,/h264/512x384/p7453/p7453_1_20261223161101e023t8449d.mp4,.urlset/master.m3u8
