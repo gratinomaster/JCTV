@@ -35,29 +35,10 @@ https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
 
-#EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-in.png" group-title="REALITY",Colors (Índia, feed internacional) - canal de entretenimento/reality (grade de hoje com Bigg Boss e Laughter Chef)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada (Índia) - Bigg Boss Kannada 13
+#EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada HD (Índia) - Bigg Boss Kannada 13
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ASIANET.HD.in" tvg-name="Asianet HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" group-title="REALITY",Asianet HD (Índia) - emissora do Bigg Boss Malayalam 8
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 
-#EXTINF:-1 tvg-id="VIJAY.HD.in" tvg-name="Star Vijay HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="REALITY",Star Vijay (Índia, feed internacional) - Bigg Boss Tamil 10
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="COLORS.TAMIL.HD.in" tvg-name="Colors Tamil HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Tamil_HD.png" group-title="REALITY",Colors Tamil HD (Índia) - Bigg Boss Tamil (na grade de hoje)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="COLORS.MARATHI.HD.in" tvg-name="Colors Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Marathi_HD.png" group-title="REALITY",Colors Marathi HD (Índia) - canal generalista de entretenimento (Marathi), emissora do Bigg Boss Marathi
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="13 Realities" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/13-realities-cl.png" group-title="REALITY",13 Realities (Chile, subcanal de TV aberta do Canal 13) - realities 24h
-https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
-
-#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 (Chile, TV aberta) - canal generalista com realities (grade de hoje: Teletrece, Tres Gracias)
-http://186.33.57.100:8000/play/a1yh/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cf/Mtv3logo.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother Suomi 2026–2027 (estreia em 27/12/2026)
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
