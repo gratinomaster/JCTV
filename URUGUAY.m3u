@@ -5,7 +5,7 @@
 # Adicionados em 23/12/2026 para atender aos 2 canais relevantes (priorizando TV aberta/local): La Elegida TV (canal local online de música/entretenimento, site oficial laelegidafm.com, frame conferido) e VTV Plus (esporte uruguaio da Tenfield, com tvg-id real [VTVMUR].VTV.PLUS.uy e grade de hoje com "Baloncesto Liga Uruguaya", conferida por frame; o logo oficial é JPEG). Em 22/12/2026 já haviam sido adicionados Desde El Sur TV (Sur Multimedios, sinal nacional online, frame "DESDE EL SUR TV") e Mision Vida TV (canal religioso local de misionvida.org, frame "MISIÓN VIDA"). Nenhum link foi inventado.
 # Identidade conferida antes dos nomes: títulos oficiais da API Antel (2s6r2=TV CIUDAD, 2s6pw=Cardinal TV, 2s6r5=33 TV), EPG UY1 (VTV PLUS) e títulos dos sites oficiais dos demais. "TV Universal Uruguay" é o canal local universal.org.uy (NÃO é a Universal TV da NBC, por isso não recebeu o tvg-id Universal.HD.uy). "Canal Once" é o sinal oficial de canal11.uy (Maldonado).
 # Logos: oficiais e atualizados — sites oficiais das emissoras, em PNG ou JPEG (raster, sem formatos vetoriais ou hospedagem bloqueada).
-#EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4 Uruguay" tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="URUGUAY - TV Aberta",Canal 4 Uruguay (TDT 4.1)
+#EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4 Uruguay" tvg-chno="4.1" tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="URUGUAY - TV Aberta",Canal 4 Uruguay (TDT 4.1)
 http://186.33.57.100:8000/play/a2s8/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
