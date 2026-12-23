@@ -2109,3 +2109,47 @@ https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRTVERE/mp4/9/3/17959573
 https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRTVERE/mp4/8/2/1796129826828.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339243
 #EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/yatdigo-digital/01796129800509.jpg" group-title="VOD",YaTDigo: en digital
 https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRTVERE/mp4/7/8/1796129802787.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339251
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/video-especial-radio-3-bime-2025-francisca-valenzuela-291025/01761752068410.jpg" group-title="VOD",VÍDEO: BIME 2025 con Francisca Valenzuela
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SESPER3/mp4/6/9/1761751500696.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=16792419
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-091226/1796822525970.jpg" group-title="VOD",Informatiu Balear 1 - 09/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/0/6/1796822531860.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17349730
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-101226/1796908777202.jpg" group-title="VOD",Informatiu Balear 1 - 10/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/0/6/1796908782460.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17351726
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-111226/1796995119736.jpg" group-title="VOD",Informatiu Balear 1 - 11/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/6/4/1796995125346.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17353627
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-141226/1797254436043.jpg" group-title="VOD",Informatiu Balear 1 - 14/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/8/6/1797254441668.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17356748
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-151226/1797341181020.jpg" group-title="VOD",Informatiu Balear 1 - 15/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/8/9/1797341186898.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358576
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-161226/1797427282513.jpg" group-title="VOD",Informatiu Balear 1 - 16/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/3/9/1797427288593.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360401
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-171226/1797513754698.jpg" group-title="VOD",Informatiu Balear 1 - 17/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/2/8/1797513760582.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364321
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-181226/1797600101016.jpg" group-title="VOD",Informatiu Balear 1 - 18/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/8/7/1797600107478.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366133
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-211226/1797859259262.jpg" group-title="VOD",Informatiu Balear 1 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/1/9/1797859265391.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369150
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-1-221226/1797945690318.jpg" group-title="VOD",Informatiu Balear 1 - 22/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/8/8/1797945696788.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17370794
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-091226/1796827829885.jpg" group-title="VOD",Informatiu Balear 2 - 09/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/9/9/1796827833699.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17350072
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-101226/1796914558392.jpg" group-title="VOD",Informatiu Balear 2 - 10/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/4/1/1796914561914.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17352044
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-111226/1797000673302.jpg" group-title="VOD",Informatiu Balear 2 - 11/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/5/8/1797000677085.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17354034
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-141226/1797259883302.jpg" group-title="VOD",Informatiu Balear 2 - 14/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/6/1/1797259887016.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357129
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-151226/1797346323410.jpg" group-title="VOD",Informatiu Balear 2 - 15/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/4/7/1797346327474.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358862
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-161226/1797432679644.jpg" group-title="VOD",Informatiu Balear 2 - 16/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/3/9/1797432683593.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360753
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-171226/1797519057228.jpg" group-title="VOD",Informatiu Balear 2 - 17/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/8/3/1797519061638.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364633
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-181226/1797605396243.jpg" group-title="VOD",Informatiu Balear 2 - 18/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/9/1/1797605400119.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366414
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear-2-211226/1797864771664.jpg" group-title="VOD",Informatiu Balear 2 - 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/4/6/1797864775264.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369441
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/comienza-venta-loteria-navidad-2023-toda-espana/1694694822423.jpg" group-title="VOD",Comienza la venta de la Lotería de Navidad 2023 en toda España
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SLOTE11/mp4/0/5/1689168752250.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=6933615
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-21-horas-221226/1797970268565.jpg" group-title="VOD",Telediario - 21 horas - 22/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STELED2/mp4/0/6/1797972429460.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17371585
