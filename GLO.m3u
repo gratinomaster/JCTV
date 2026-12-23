@@ -27,7 +27,7 @@ https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Sudoeste" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Sudoeste (Globo)
 https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
-#EXTINF:-1 tvg-id="TVVanguardaSaoJosedosCampos.br" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
+#EXTINF:-1 tvg-id="" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
 https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
 #EXTINF:-1 tvg-id="GloboAnhanguera.br" tvg-name="Globo Anhanguera" tvg-logo="https://images.open-epg.com/26904903.png" group-title="TV Aberta",Globo Anhanguera (Goiânia)
 https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
@@ -35,7 +35,7 @@ https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
 #EXTINF:-1 tvg-id="EPTVRibeiraoPreto.br" tvg-name="EPTV Ribeirão Preto" tvg-logo="https://images.open-epg.com/26904883.png" group-title="TV Aberta",EPTV Ribeirão Preto (Globo)
 https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
-#EXTINF:-1 tvg-id="TVTribunaSantos.br" tvg-name="TV Tribuna Santos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Tribuna Santos (Globo)
+#EXTINF:-1 tvg-id="GloboTVTribuna.br" tvg-name="TV Tribuna Santos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Tribuna Santos (Globo)
 https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="TV Santa Cruz" tvg-logo="https://images.open-epg.com/14475.png" group-title="TV Aberta",TV Santa Cruz (Globo)
 https://live.lixe.net/hls/g3/TV%20SANTA%20CRUZ%20TV/index.m3u8
@@ -57,3 +57,17 @@ https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV Cultura" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-cultura-br.png" group-title="TV Aberta",TV Cultura
 https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo São Paulo" tvg-logo="https://images.open-epg.com/26904908.png" group-title="TV Aberta",Globo São Paulo (Alternativo)
+https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo Rio de Janeiro" tvg-logo="https://images.open-epg.com/26904907.png" group-title="TV Aberta",Globo Rio de Janeiro (Alternativo)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="GloboBeloHorizonte.br" tvg-name="Globo Minas" tvg-logo="https://images.open-epg.com/14011.png" group-title="TV Aberta",Globo Minas (Alternativo)
+https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV TEM Bauru" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV TEM Bauru (Globo)
+https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="NSC TV Florianópolis" tvg-logo="https://images.open-epg.com/14097.png" group-title="TV Aberta",NSC TV Florianópolis (Alternativo)
+https://live.lixe.net/hls/g3/NSC%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-brasil-br.png" group-title="TV Aberta",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="RedeTVSP.br" tvg-name="RedeTV! SP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! São Paulo
+https://cdn-6.nxplay.com.br/REDETV_SP/index.m3u8
