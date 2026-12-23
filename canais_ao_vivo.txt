@@ -1,67 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 23/12/2026 01:03:07
+Data de extração: 23/12/2026 09:35:12
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 12
+A12
 
-Quem Ama Cuida
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Jornal das Dez
+3. Ao vivo
+
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Vai Que Cola
+Vila, A
 
-Vai Que Cola - O Túnel Do Amor - 4° Temp
+Dia Dos Namorados
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Supercopa De Futebol Sub-17
 
-Troca De Passes
+Corinthians X Athletico-Pr - Final
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Giro Da Rodada
 
-San Francisco 49ers X Los Angeles Chargers
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Giro Da Rodada
 
-São Paulo X Vitória
+Brasileirão 2026 - 31ª Rodada
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 14
-14
+8. Autoclassificação etária: 12
+A12
 
-Que História É Essa, Porchat?
+Dani-Se
 
-Maurício Meirelles + Rodrigo França + Samantha Jones
+Originalidade
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 12
+12
 
-Maria Mercedes
+Força Do Querer, A
 
-Capítulo 56
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2653
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Drone - Final 2
+Lavando Roupa Suja
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
