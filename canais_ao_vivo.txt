@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 23/12/2026 09:35:12
+Data de extração: 23/12/2026 18:40:40
 Total de canais: 13
 ================================================================================
 
@@ -11,51 +11,51 @@ Total de canais: 13
 2. Autoclassificação etária: 12
 A12
 
-Por Você
+Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Em Ponto
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
-
-Vila, A
-
-Dia Dos Namorados
-   URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
-
-5. Supercopa De Futebol Sub-17
-
-Corinthians X Athletico-Pr - Final
-   URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
-
-6. Giro Da Rodada
-
-Brasileirão 2026 - 38ª Rodada
-   URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
-
-7. Giro Da Rodada
-
-Brasileirão 2026 - 31ª Rodada
-   URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
-
-8. Autoclassificação etária: 12
-A12
-
-Dani-Se
-
-Originalidade
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: 12
+4. Classificação etária: 12
 12
 
-Força Do Querer, A
+Vai Que Cola
 
-A Força Do Querer
+O Homem da Lei
+   URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
+
+5. Ao vivo
+
+Copa Maria Bonita
+
+Sport X Piripiri (Pi) - Final
+   URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
+
+6. Mundial De Clubes Masculino De Vôlei
+
+Aluron Cmc Warta Zawiercie (POL) X Campinas (BRA)
+   URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
+
+7. Campeonato Brasileiro de Futebol
+
+Grêmio X Athletico-PR
+   URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
+
+8. Classificação etária: 12
+12
+
+Avisa Lá Que Eu Vou
+
+Círio de Nazaré
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: 10
+10
+
+Rock Story
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -69,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Lavando Roupa Suja
+O Sal Sumiu!
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
