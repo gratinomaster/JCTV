@@ -85,3 +85,17 @@ https://cdn-6.nxplay.com.br/REDETV_SP/index.m3u8
 https://cdn-6.nxplay.com.br/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-news-br.png" group-title="TV Aberta",Record News
 https://cdn-6.nxplay.com.br/RECORD_NEWS/index.m3u8
+#EXTINF:-1 tvg-id="InterTVGrandeMinas.br" tvg-name="InterTV Grande Minas" tvg-logo="https://images.open-epg.com/14052.png" group-title="TV Aberta",InterTV Grande Minas (Globo) (Alternativo)
+https://governosptx.org/3llohwk4g9/kwf099q30o/1168937.ts
+#EXTINF:-1 tvg-id="EPTVSulDeMinas.br" tvg-name="EPTV Sul de Minas" tvg-logo="https://images.open-epg.com/13972.png" group-title="TV Aberta",EPTV Sul de Minas (Globo) (Alternativo)
+https://governosptx.org/3llohwk4g9/kwf099q30o/1168933.ts
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="InterTV Cabugi" tvg-logo="https://images.open-epg.com/14050.png" group-title="TV Aberta",InterTV Cabugi (Globo) (Alternativo)
+https://governosptx.org/3llohwk4g9/kwf099q30o/1168975.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="NSC TV Blumenau" tvg-logo="https://images.open-epg.com/14093.png" group-title="TV Aberta",NSC TV Blumenau (Globo) (Alternativo)
+https://governosptx.org/3llohwk4g9/kwf099q30o/1168990.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Rede Amazônica Manaus" tvg-logo="https://images.open-epg.com/14169.png" group-title="TV Aberta",Rede Amazônica Manaus (Globo) (Alternativo)
+https://governosptx.org/3llohwk4g9/kwf099q30o/1168926.ts
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-gazeta-br.png" group-title="TV Aberta",TV Gazeta
+https://cdn-6.nxplay.com.br/TV_GAZETA/index.m3u8
+#EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/cancao-nova-tv-br.png" group-title="TV Aberta",Canção Nova
+https://cdn-6.nxplay.com.br/CANCAO_NOVA/index.m3u8
