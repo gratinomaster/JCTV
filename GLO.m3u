@@ -49,6 +49,16 @@ https://live.lixe.net/hls/g3/RPC%20Ponta%20Grossa%20TV/index.m3u8
 https://live.lixe.net/hls/g3/NSC%20TV%20Chapeco%20TV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="EPTV Central" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",EPTV Central (Globo)
 https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RPCFozDoIguacu.br" tvg-name="RPC Foz do Iguaçu" tvg-logo="https://images.open-epg.com/14228.png" group-title="TV Aberta",RPC Foz do Iguaçu (Globo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451665.m3u8
+#EXTINF:-1 tvg-id="RPCMaringa.br" tvg-name="RPC Maringá" tvg-logo="https://images.open-epg.com/14230.png" group-title="TV Aberta",RPC Maringá (Globo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451667.m3u8
+#EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-name="TV Verdes Mares" tvg-logo="https://images.open-epg.com/14502.png" group-title="TV Aberta",TV Verdes Mares (Globo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/39088.m3u8
+#EXTINF:-1 tvg-id="TVCaboBranco.br" tvg-name="TV Cabo Branco" tvg-logo="https://images.open-epg.com/26904996.png" group-title="TV Aberta",TV Cabo Branco (Globo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/993836.m3u8
+#EXTINF:-1 tvg-id="TVMiranteSaoLuis.br" tvg-name="TV Mirante São Luís" tvg-logo="https://images.open-epg.com/14445.png" group-title="TV Aberta",TV Mirante São Luís (Globo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/993834.m3u8
 #EXTINF:-1 tvg-id="SBT.br" tvg-name="SBT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="TV Aberta",SBT
 https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="BandRJ.br" tvg-name="Band RJ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-br.png" group-title="TV Aberta",Band Rio de Janeiro
@@ -90,15 +100,15 @@ https://cdn-6.nxplay.com.br/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-news-br.png" group-title="TV Aberta",Record News
 https://cdn-6.nxplay.com.br/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="InterTVGrandeMinas.br" tvg-name="InterTV Grande Minas" tvg-logo="https://images.open-epg.com/14052.png" group-title="TV Aberta",InterTV Grande Minas (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168937.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451639.m3u8
 #EXTINF:-1 tvg-id="EPTVSulDeMinas.br" tvg-name="EPTV Sul de Minas" tvg-logo="https://images.open-epg.com/13972.png" group-title="TV Aberta",EPTV Sul de Minas (Globo) (Alternativo)
 https://governosptx.org/3llohwk4g9/kwf099q30o/1168933.ts
 #EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="InterTV Cabugi" tvg-logo="https://images.open-epg.com/14050.png" group-title="TV Aberta",InterTV Cabugi (Globo) (Alternativo)
 https://governosptx.org/3llohwk4g9/kwf099q30o/1168975.ts
 #EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="NSC TV Blumenau" tvg-logo="https://images.open-epg.com/14093.png" group-title="TV Aberta",NSC TV Blumenau (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168990.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451641.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Rede Amazônica Manaus" tvg-logo="https://images.open-epg.com/14169.png" group-title="TV Aberta",Rede Amazônica Manaus (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168926.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/38930.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Gazeta Vitória" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Vitória (Globo) (Alternativo)
 https://governosptx.org/3llohwk4g9/kwf099q30o/1168959.ts
 #EXTINF:-1 tvg-id="TVRoraima.br" tvg-name="TV Roraima" tvg-logo="https://images.open-epg.com/14474.png" group-title="TV Aberta",Rede Amazônica Boa Vista (TV Roraima) (Globo) (Alternativo)
@@ -113,3 +123,7 @@ https://governosptx.org/3llohwk4g9/kwf099q30o/1169009.ts
 https://cdn-6.nxplay.com.br/TV_GAZETA/index.m3u8
 #EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/cancao-nova-tv-br.png" group-title="TV Aberta",Canção Nova
 https://cdn-6.nxplay.com.br/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" tvg-logo="https://images.open-epg.com/13843.png" group-title="TV Aberta",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://images.open-epg.com/3241.png" group-title="TV Aberta",Rede Vida
+https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8
