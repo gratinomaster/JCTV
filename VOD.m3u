@@ -2321,3 +2321,32 @@ https://ztnr.rtve.es/ztnr/31012.m3u8
 https://ztnr.rtve.es/ztnr/23713.m3u8
 #EXTINF:-1 tvg-logo="https://img.rtve.es/v/raphael-canta-cancion-del-tamborilero-1965_17242497.png" group-title="VOD",Raphael canta "La canción del tamborilero" (1965)
 https://ztnr.rtve.es/ztnr/17242497.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/c7/c7876dccbed645074ae920e77187ae30_N.jpg?" group-title="RTP",Cascais tem a maior unidade de hospitalização domicliária do país
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wHospitalCasaTj_2312ww_482286.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/b4/b4f822101954fe8161a7bca5c02cda25_N.jpg?" group-title="RTP",A quase 200 km/hora. PSP deteta condutor
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/w190kmTj_2312ww_482285.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/22/22bce18cf21ecdfd4026d263827621fb_N.jpg?" group-title="RTP",Zelensky distingue Rangel. "Relevante contributo pessoal" no apoio a Kiev
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/woffPaulRangContribTj_2312ww_482283.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/10/10b444b8a1f4a93169c7adffd499087f_N.jpg?" group-title="RTP",Ministério Público acusa manifestante por incitar à violência contra primeiro-ministro
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/woffMpHomemAcampTj_2312ww_482282.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/45/4541e57d6d4b15d601a983903db30017_N.jpg?" group-title="RTP",Sem-abrigo em Lisboa. Legião da Boa Vontade distribui refeições de Natal
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wCeiasSemAbrigTj_2312ww_482278.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/17/178257b02bac503b4be9805d0a8b3c95_N.jpg?" group-title="RTP",Esperados problemas nas urgências de obstetrícia na véspera e dia de Natal
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wUrgencNatalTj_2312ww_482277.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/8d/8dc008078720d5ab2a44f9af62b9e58a_N.jpg?" group-title="RTP",IL manifesta indignação por Orçamento ter sido lidado "como um jogo de poker"
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/winicLibrReaxJorgeTeixrtpn_2312ww_482262.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/7f/7f7de10479008b5d4e2032e2007b2256_N.jpg?" group-title="RTP",Chega diz que Seguro deveria sinalizar ao Governo que "lei é para cumprir"
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wChegaReaxVenturartpn_2312ww_482261.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/ef/ef723defc39e78beb34bb93e66db0e75_N.jpg?" group-title="RTP",Núncio fala em grande vitória do Governo PSD/CDS-PP
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPaulNuncCdsRtpn_2312ww_482260.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/db/dbc26fd263d5fd1b75aaac2a7b0f5b7d_N.jpg?" group-title="RTP",Socialistas entendem que é o TC que deve decidir sobre constitucionalidade
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wAntMendesPSreaxRtpn_2312ww_482259.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/6d/6d93f36dc221aa3df335ab4d4d21e14a_N.jpg?" group-title="RTP",PSD fala num Orçamento em que o Governo não previa qualquer aumento de impostos
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPsdReaxAlexPocoRtpn_2312ww_482256.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/79/79bd4ffbac35f5b89d394a70a2c80e99.jpg?w=860&q=75&auto=format" group-title="RTP",Estação de Artes. Mostra reúne obras de Susana Cereja
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/westacaoartes_2312ww_482250.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/images/1a/1aa5c82a27e53ffdbeebd2e9576b6afa_N.jpg?" group-title="RTP","Vamos deixar a questão da arbitragem de lado", afirma o técnico do Sporting
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wreaxalvalade_2312ww_482241.mp4
+#EXTINF:-1 tvg-logo="https://cdn-images.rtp.pt/icm/noticias/images/99/996516c1798a2278ffbcc748b117bfd6.jpeg?w=860&q=75&auto=format" group-title="RTP",Ocupação hoteleira no Natal quase nos 80% superou expetativas da ACIF
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wocupacaohoteleira_2312ww_482240.mp4
