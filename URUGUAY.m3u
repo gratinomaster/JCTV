@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz"
-# URUGUAY — revisado em 23/12/2026. Ordem conforme line-up virtual da TDT uruguaia (ISDB-Tb) em Montevideo: 4.1 (Canal 4), 5.1 (Canal 5), 6.1 (TV Ciudad), 10.1 (Canal 10), 12.1 (Teledoce). Canais sem número virtual na TDT ou sem HLS público estável ficam no fim da lista.
-# EPG: somente epgshare01 UY1 (HTTPS; baixado com gzip íntegro). IDs reais com programação em 23/12/2026 usados abaixo: [MONTTV].Canal.4.uy e [VTVMUR].VTV.PLUS.uy. Os IDs CANAL.5..uy, CANAL.10.HD.uy, TELEDOCE.HD..uy e TV.CIUDAD.HD..uy também existem no XMLTV, mas esses canais seguem sem HLS público estável. Canal Más, Canal ALMA, TV Universal Uruguay, Canal Once (Maldonado), Desde El Sur TV, Mision Vida TV e La Elegida TV não possuem ID real neste XMLTV: tvg-id vazio de propósito, sem invenção.
-# Testes com ffmpeg em 23/12/2026: todos os links abaixo decodificam vídeo (Canal 4, Canal Más, Canal ALMA, TV Universal Uruguay, Canal Once, Desde El Sur TV, Mision Vida TV, La Elegida TV e VTV Plus). "Canal 8 Salto" (VERA 2s6nr) foi descartado: "La señal no está disponible en este momento". Canal 5 da API Antel (2s6nd) está geo-bloqueado ("SOLOUY"); Canal 10 oficial (canal10.com.uy) exige login; TV Ciudad (VERA) gera token assinado por IP que expira em horas; Teledoce não expõe HLS público estável. O stream 183.giatvcdn.com/.../minitv exibe a casa do Gran Hermano 24h (marca DIRECTV DGO), não a grade principal do Canal 10, e por isso não foi rotulado como Canal 10 (TDT 10.1).
+# URUGUAY — revisado em 24/12/2026. Ordem conforme line-up virtual da TDT uruguaia (ISDB-Tb) em Montevideo: 4.1 (Canal 4), 5.1 (Canal 5), 6.1 (TV Ciudad), 10.1 (Canal 10), 12.1 (Teledoce). Canais sem número virtual na TDT ou sem HLS público estável ficam no fim da lista.
+# EPG: somente epgshare01 UY1 (HTTPS; baixado com gzip íntegro). IDs reais com programação em 23–24/12/2026 usados abaixo: [MONTTV].Canal.4.uy e [VTVMUR].VTV.PLUS.uy. Os IDs CANAL.5..uy, CANAL.10.HD.uy, TELEDOCE.HD..uy e TV.CIUDAD.HD..uy também existem no XMLTV, mas esses canais seguem sem HLS público estável. Canal Más, Canal ALMA, TV Universal Uruguay, Canal Once (Maldonado), Desde El Sur TV, Mision Vida TV e La Elegida TV não possuem ID real neste XMLTV: tvg-id vazio de propósito, sem invenção.
+# Testes com ffmpeg em 24/12/2026 (sequenciais): todos os links abaixo decodificam vídeo e áudio (Canal 4, Canal Más, Canal ALMA, TV Universal Uruguay, Canal Once, Desde El Sur TV, Mision Vida TV, La Elegida TV e VTV Plus). "Canal 8 Salto" (VERA 2s6nr) foi descartado: "La señal no está disponible en este momento". Canal 5 da API Antel (2s6nd) está geo-bloqueado ("SOLOUY"); Canal 10 oficial (canal10.com.uy) exige login; TV Ciudad (VERA) gera token assinado por IP que expira em horas; Teledoce não expõe HLS público estável. O stream 183.giatvcdn.com/.../minitv exibe a casa do Gran Hermano 24h (marca DIRECTV DGO), não a grade principal do Canal 10, e por isso não foi rotulado como Canal 10 (TDT 10.1). Sem HLS público estável encontrado para os canais TDT 5.1, 6.1, 10.1 e 12.1; nenhum link foi inventado.
 # Adicionados em 23/12/2026 para atender aos 2 canais relevantes (priorizando TV aberta/local): La Elegida TV (canal local online de música/entretenimento, site oficial laelegidafm.com, frame conferido) e VTV Plus (esporte uruguaio da Tenfield, com tvg-id real [VTVMUR].VTV.PLUS.uy e grade de hoje com "Baloncesto Liga Uruguaya", conferida por frame; o logo oficial é JPEG). Em 22/12/2026 já haviam sido adicionados Desde El Sur TV (Sur Multimedios, sinal nacional online, frame "DESDE EL SUR TV") e Mision Vida TV (canal religioso local de misionvida.org, frame "MISIÓN VIDA"). Nenhum link foi inventado.
 # Identidade conferida antes dos nomes: títulos oficiais da API Antel (2s6r2=TV CIUDAD, 2s6pw=Cardinal TV, 2s6r5=33 TV), EPG UY1 (VTV PLUS) e títulos dos sites oficiais dos demais. "TV Universal Uruguay" é o canal local universal.org.uy (NÃO é a Universal TV da NBC, por isso não recebeu o tvg-id Universal.HD.uy). "Canal Once" é o sinal oficial de canal11.uy (Maldonado).
 # Logos: oficiais e atualizados — sites oficiais das emissoras, em PNG ou JPEG (raster, sem formatos vetoriais ou hospedagem bloqueada); o logo da Mision Vida usa o cache i0.wp.com do asset oficial porque a origem retorna 403 para clientes sem navegador.
@@ -10,17 +10,24 @@ http://186.33.57.100:8000/play/a2s8/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
 https://canalmasuruguay.com/hls/master-abr.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Canal ALMA" tvg-logo="https://canalalma.tv/gallery/favicons/favicon-192x192.png" group-title="URUGUAY - TV Aberta",Canal ALMA
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal Uruguay" tvg-logo="https://universal.org.uy/wp-content/uploads/2024/11/logo-universal-header.png" group-title="URUGUAY - TV Aberta",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Canal Once" tvg-logo="https://canal11.uy/static/img/apple-touch-icon.png?v=db95db1f90" group-title="URUGUAY - TV Aberta",Canal Once (Maldonado)
 https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Desde El Sur TV" tvg-logo="https://surmultimedios.com/wp-content/uploads/2024/12/logo.png" group-title="URUGUAY - TV Aberta",Desde El Sur TV (sinal nacional online)
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Mision Vida TV" tvg-logo="https://i0.wp.com/www.misionvida.org/wp-content/themes/veraka_mv/images/logo_mision_vida.png" group-title="URUGUAY - TV Aberta",Mision Vida TV (canal religioso local)
 https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="La Elegida TV" tvg-logo="https://laelegidafm.com/assets/logo.png" group-title="URUGUAY - TV Aberta",La Elegida TV (Uruguay, sinal online)
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="[VTVMUR].VTV.PLUS.uy" tvg-name="VTV Plus" tvg-logo="https://vtv.com.uy/wp-content/uploads/2021/03/cropped-VTV-Uruguay-512x512.png-192x192.jpg" group-title="URUGUAY - TV Aberta",VTV Plus (Uruguay)
 http://186.33.57.100:8000/play/a1st/index.m3u8
