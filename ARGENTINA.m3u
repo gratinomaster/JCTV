@@ -1,18 +1,15 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ARGENTINA — canais verificados em 24/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 24/12/2026: todos os links abaixo decodificaram vídeo. Removidos: Canal 4 San Juan (HTTP 404) e Canal 4 Jujuy (frame inválido).
-# Adicionados em 24/12/2026: El Once TV (Salta) — Canal 11, afiliada à Telefe, stream verificado — e La 100 (rádio), ambos com logotipo atual e programação de hoje no EPG.
+# Testes ffmpeg em 24/12/2026: todos os links abaixo decodificaram vídeo. Removidos: Canal 4 San Juan (HTTP 404), Canal 4 Jujuy (frame inválido) e Pakapaka (HTTP 404, sem substituto verificado). Substituídos: Net TV e El Nueve (links antigos HTTP 404) por streams verificados.
+# Adicionados em 24/12/2026: El Once TV (Salta) — Canal 11, afiliada à Telefe —, La 100 (rádio), Canal 7 Neuquén (Telefe Neuquén) e Canal 7 Bahía Blanca, todos com stream, logotipo atual e programação de hoje no EPG.
 # EPG: as quatro fontes HTTPS existentes foram preservadas e testadas. Todos os tvg-id preenchidos existem em uma delas com programação em 24/12/2026. A fonte anbustamante.github.io está desatualizada (17/12/2026) e foi mantida no cabeçalho; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio em vez de ID desatualizado ou inventado. IDs de fontes que ainda usam nomes antigos foram mantidos quando compatíveis (ex.: TelefeSalta.ar@SD para El Once TV).
-# Logos: PNG/JPEG/WEBP atuais, servidos por HTTPS, sem SVG e sem i.imgur.com; logotipo antigo da Cinecanal substituído pelo atual.
+# Logos: PNG/JPEG/WEBP atuais, servidos por HTTPS, sem SVG e sem i.imgur.com; logotipo antigo da Cinecanal substituído pelo atual; também atualizados os de El Ocho TV, El Once TV, Canal 8 Mar del Plata e Canal 10 Mar del Plata.
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/encuentro-ar.png" group-title="ARGENTINA",Encuentro 22.1 - TDA 22.1
 http://45.179.152.42:8000/play/a03a
-
-#EXTINF:-1 tvg-id="Pakapaka.ar" tvg-name="Pakapaka" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/pakapaka-ar.png" group-title="ARGENTINA",Pakapaka 22.2 - TDA 22.2
-http://177.53.153.207:8000/play/a01w/index.m3u8
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.AR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-ar-ar.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
 http://200.50.155.180:8010/play/a0h12/index.m3u8
@@ -58,7 +55,7 @@ https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-name="Net TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/net-tv-ar.png" group-title="ARGENTINA",Net TV 27.2 - TDA 27.2
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/eltrece-ar.png" group-title="ARGENTINA",El Trece 33.1 - TDA 33.1
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
@@ -67,7 +64,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 http://181.224.255.210:8001/play/a0q5
 
 #EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elnueve-ar.png" group-title="ARGENTINA",El Nueve 35.1 - TDA 35.1
-http://45.188.229.33:8000/play/a1a5/index.m3u8?hls
+http://38.65.175.84:8000/play/a0ql/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTV.ar" tvg-name="America TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-ar.png" group-title="ARGENTINA",América 36.1 - TDA 36.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
@@ -152,10 +149,10 @@ https://streamconex.com:19360/puan/puan.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Mar del Plata" tvg-logo="https://www.canal2mdp.com.ar/logo.jpg" tvg-id="" group-title="ARGENTINA",Canal 2 Mar del Plata
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 
-#EXTINF:-1 tvg-id="Canal8MardelPlata.ar" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-8-mar-del-plata-ar.png" group-title="ARGENTINA",Canal 8 Mar del Plata
+#EXTINF:-1 tvg-id="Canal8MardelPlata.ar" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://mi8.com.ar/wp-content/uploads/2025/02/cropped-favicon-1.png" group-title="ARGENTINA",Canal 8 Mar del Plata
 https://canal8mdq.unpocodeawita.workers.dev
 
-#EXTINF:-1 tvg-id="Canal10MardelPlata.ar" tvg-name="Canal 10 Mar del Plata" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Canal_10_Mar_del_Plata_nuevo_logo.png" group-title="ARGENTINA",Canal 10 Mar del Plata
+#EXTINF:-1 tvg-id="Canal10MardelPlata.ar" tvg-name="Canal 10 Mar del Plata" tvg-logo="https://www.canal10mardelplata.tv/wp-content/themes/canal10/assets/img/logo-canal10.webp" group-title="ARGENTINA",Canal 10 Mar del Plata
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
 https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
@@ -169,14 +166,14 @@ https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Misiones" tvg-logo="https://www.canal2misiones.com.ar/img/f-ch2-2.jpg" tvg-id="" group-title="ARGENTINA",Canal 2 Misiones (Posadas)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 
-#EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="El Ocho TV (Tucumán)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-ocho-tv-ar.png" group-title="ARGENTINA",El Ocho TV (Tucumán)
+#EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="El Ocho TV (Tucumán)" tvg-logo="https://www.elocho.tv/resources/logos/512x512.png" group-title="ARGENTINA",El Ocho TV (Tucumán)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 
 #EXTINF:-1 tvg-name="Canal 7 Salta" tvg-logo="https://canal7salta.com/wp-content/uploads/2018/09/cropped-logo-7-1-270x270.png" tvg-id="" group-title="ARGENTINA",Canal 7 Salta
 https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 
-#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="El Once TV (Salta)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Elonce_TV_Salta.png" group-title="ARGENTINA",El Once TV (Salta)
+#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="El Once TV (Salta)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elonce-ar.png" group-title="ARGENTINA",El Once TV (Salta)
 https://canal11saltatv.unpocodeawita.workers.dev
 
 #EXTINF:-1 tvg-id="TelefeSantaFe.ar" tvg-name="Canal 5 Santa Fe" tvg-logo="https://www.c5sf.com/wp-content/uploads/2018/07/logoc5-460x268.png" group-title="ARGENTINA",Canal 5 Santa Fe
@@ -193,6 +190,12 @@ https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Uniteve" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n1fbX7TLjTbh-nPgXMaKf3oNIhFVInZBLXvH9Ff4bPBHM=s400-c-k-c0x00ffffff-no-rj" tvg-id="" group-title="ARGENTINA",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
+
+#EXTINF:-1 tvg-id="TelefeNeuquen.ar" tvg-name="Canal 7 Neuquén (Telefe)" tvg-logo="https://www.c7neuquen.com.ar/wp-content/themes/neuquentheme/img/logo3.png" group-title="ARGENTINA",Canal 7 Neuquén (Telefe)
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal7BahiaBlanca.ar" tvg-name="Canal 7 Bahía Blanca" tvg-logo="https://www.canalsiete.com.ar/wp-content/uploads/2022/11/Logoweb_2023.png" group-title="ARGENTINA",Canal 7 Bahía Blanca
+https://ohradio.net:2020/hls/canalsiete/canalsiete.m3u8
 
 # ===== Radio / Musica / Outros =====
 
