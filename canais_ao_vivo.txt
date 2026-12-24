@@ -1,59 +1,64 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 24/12/2026 09:52:01
+Data de extração: 24/12/2026 18:19:07
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: 14
+A14
 
-Por Você
+Edição Especial - Roque Santeiro
+
+Roque Santeiro
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Em Ponto
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 14
+14
 
-Os Suburbanos
+Sessão Nostalgia - Toma Lá Da
 
-Edson e Hudson
+Adivinhe Quem Vem Para Mamar
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Copa Do Brasil De Futebol
+5. Autoclassificação etária: livre
+AL
 
-Grêmio X Palmeiras
+Sessão sportv
+
+Alta Fidelidade – As Dez Maiores Torcidas Do Mundo - São Paulo
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Superliga Masculina De Vôlei
 
-Brasileirão 2026 - 38ª Rodada
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Internacional X Vitória
+Grêmio X Mirassol
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
-
-Sua Maravilhosa
-
-A Passista Maravilhosa
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: 14
+8. Classificação etária: 14
 14
 
-Belíssima
+Que História É Essa, Porchat?
+
+IZA + JUNIOR + Ingrid Guimarães
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: livre
+L
+
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -67,7 +72,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Terra Tremeu
+Tv Fantasma
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
