@@ -88,7 +88,7 @@ https://cdn-6.nxplay.com.br/EPTV_CAMPINAS/index.m3u8
 #EXTINF:-1 tvg-id="GloboTVBahia.br" tvg-name="Globo TV Bahia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Bahia (Globo) (Alternativo)
 https://cdn-6.nxplay.com.br/TV_BAHIA/index.m3u8
 #EXTINF:-1 tvg-id="GloboBrasilia.br" tvg-name="Globo Brasília" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo Brasília (Alternativo)
-http://79.127.238.228:14173
+https://celoricdn.online/live/Lucas1234/Lucas1234/38965.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-brasil-br.png" group-title="TV Aberta",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" tvg-logo="https://images.open-epg.com/9242817.png" group-title="TV Aberta",Rede Brasil
@@ -102,23 +102,33 @@ https://cdn-6.nxplay.com.br/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="InterTVGrandeMinas.br" tvg-name="InterTV Grande Minas" tvg-logo="https://images.open-epg.com/14052.png" group-title="TV Aberta",InterTV Grande Minas (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/451639.m3u8
 #EXTINF:-1 tvg-id="EPTVSulDeMinas.br" tvg-name="EPTV Sul de Minas" tvg-logo="https://images.open-epg.com/13972.png" group-title="TV Aberta",EPTV Sul de Minas (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168933.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451630.m3u8
 #EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="InterTV Cabugi" tvg-logo="https://images.open-epg.com/14050.png" group-title="TV Aberta",InterTV Cabugi (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168975.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451634.m3u8
 #EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="NSC TV Blumenau" tvg-logo="https://images.open-epg.com/14093.png" group-title="TV Aberta",NSC TV Blumenau (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/451641.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Rede Amazônica Manaus" tvg-logo="https://images.open-epg.com/14169.png" group-title="TV Aberta",Rede Amazônica Manaus (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/38930.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Gazeta Vitória" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Vitória (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168959.ts
+#EXTINF:-1 tvg-id="TVGazetaSul.br" tvg-name="TV Gazeta Vitória" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Vitória (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451684.m3u8
 #EXTINF:-1 tvg-id="TVRoraima.br" tvg-name="TV Roraima" tvg-logo="https://images.open-epg.com/14474.png" group-title="TV Aberta",Rede Amazônica Boa Vista (TV Roraima) (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168931.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/410451.m3u8
 #EXTINF:-1 tvg-id="TVCentroAmericaCuiaba.br" tvg-name="TV Centro América Cuiabá" tvg-logo="https://images.open-epg.com/14377.png" group-title="TV Aberta",TV Centro América Cuiabá (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1168968.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451624.m3u8
 #EXTINF:-1 tvg-id="TVMorena.br" tvg-name="TV Morena" tvg-logo="https://images.open-epg.com/14448.png" group-title="TV Aberta",TV Morena (Campo Grande) (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1169060.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451690.m3u8
 #EXTINF:-1 tvg-id="RPCCuritiba.br" tvg-name="RPC Curitiba" tvg-logo="https://images.open-epg.com/14227.png" group-title="TV Aberta",RPC Curitiba (Globo) (Alternativo)
-https://governosptx.org/3llohwk4g9/kwf099q30o/1169009.ts
+https://celoricdn.online/live/Lucas1234/Lucas1234/451662.m3u8
+#EXTINF:-1 tvg-id="GloboTeresina.br" tvg-name="Globo Teresina" tvg-logo="https://images.open-epg.com/14009.png" group-title="TV Aberta",Globo Teresina (TV Clube) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/922582.m3u8
+#EXTINF:-1 tvg-id="GloboAracaju.br" tvg-name="Globo Aracaju" tvg-logo="https://images.open-epg.com/14009.png" group-title="TV Aberta",Globo Aracaju (TV Sergipe) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/1093702.m3u8
+#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="NSC TV Joinville" tvg-logo="https://images.open-epg.com/14096.png" group-title="TV Aberta",NSC TV Joinville (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451646.m3u8
+#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="NSC TV Criciúma" tvg-logo="https://images.open-epg.com/14096.png" group-title="TV Aberta",NSC TV Criciúma (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451644.m3u8
+#EXTINF:-1 tvg-id="TVRioSul.br" tvg-name="TV Rio Sul" tvg-logo="https://images.open-epg.com/14470.png" group-title="TV Aberta",TV Rio Sul (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451694.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-gazeta-br.png" group-title="TV Aberta",TV Gazeta
 https://cdn-6.nxplay.com.br/TV_GAZETA/index.m3u8
 #EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/cancao-nova-tv-br.png" group-title="TV Aberta",Canção Nova
