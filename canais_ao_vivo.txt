@@ -1,67 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 24/12/2026 01:11:39
+Data de extração: 24/12/2026 09:52:01
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 12
+A12
 
-Quem Ama Cuida
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Jornal das Dez
+3. Ao vivo
+
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Vai Que Cola
+Os Suburbanos
 
-Vai Que Cola - Empoderamento Feminino - 4° Temp
+Edson e Hudson
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Copa Do Brasil De Futebol
 
-Troca De Passes
+Grêmio X Palmeiras
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Feminina De Vôlei
+6. Giro Da Rodada
 
-Sesi Bauru X Praia Clube
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Giro Da Rodada
+7. Campeonato Brasileiro de Futebol
 
-Brasileirão 2026 - 34ª Rodada
+Internacional X Vitória
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: livre
+AL
 
-Infiltrado Na Cozinha
+Sua Maravilhosa
 
-A Massa Que Eu Gosto
+A Passista Maravilhosa
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 14
+14
 
-Maria Mercedes
-
-Capítulo 57
+Belíssima
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2655
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Professora De Arrumação
+A Terra Tremeu
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
