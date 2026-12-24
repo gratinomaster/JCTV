@@ -1,67 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 23/12/2026 18:40:40
+Data de extração: 24/12/2026 01:11:39
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: 14
+A14
 
-Lá Na Minha Terra
+Quem Ama Cuida
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-Estúdio i
+3. Jornal das Dez
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
 Vai Que Cola
 
-O Homem da Lei
+Vai Que Cola - Empoderamento Feminino - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Copa Maria Bonita
-
-Sport X Piripiri (Pi) - Final
+Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Mundial De Clubes Masculino De Vôlei
+6. Superliga Feminina De Vôlei
 
-Aluron Cmc Warta Zawiercie (POL) X Campinas (BRA)
+Sesi Bauru X Praia Clube
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
-7. Campeonato Brasileiro de Futebol
+7. Giro Da Rodada
 
-Grêmio X Athletico-PR
+Brasileirão 2026 - 34ª Rodada
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 12
-12
+8. Autoclassificação etária: 10
+A10
 
-Avisa Lá Que Eu Vou
+Infiltrado Na Cozinha
 
-Círio de Nazaré
+A Massa Que Eu Gosto
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Autoclassificação etária: 14
+A14
 
-Rock Story
+Maria Mercedes
+
+Capítulo 57
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: livre
+L
 
-Malhação - 1998
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2655
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Sal Sumiu!
+Professora De Arrumação
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
