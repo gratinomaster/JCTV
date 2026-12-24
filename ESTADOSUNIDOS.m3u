@@ -1,21 +1,21 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-us.xml.gz"
-EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
+EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="USA",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
-#EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="EUA",Telemundo West
+#EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="USA",Telemundo West
 https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8?delay=10800
 
-#EXTINF:-1 tvg-id="WIPR.pr" tvg-name="WIPR 6.1" tvg-chno="6.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/50btYWbYWAPvjmA1GSpmxF7tkLrLPdJzmP4QvkWFAbLzwBFkuFGjepOo_a8dmcU-oJQcLGEDV_QlvyANueQfs-wEQrnb0Nds9xw" group-title="EUA",WIPR 6.1 (Porto Rico, TV aberta 6.1, emissora pública)
+#EXTINF:-1 tvg-id="WIPR.pr" tvg-name="WIPR 6.1" tvg-chno="6.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/50btYWbYWAPvjmA1GSpmxF7tkLrLPdJzmP4QvkWFAbLzwBFkuFGjepOo_a8dmcU-oJQcLGEDV_QlvyANueQfs-wEQrnb0Nds9xw" group-title="USA",WIPR 6.1 (Porto Rico, TV aberta 6.1, emissora pública)
 https://streamwipr.pr/hls/stream/index.m3u8
 
-#EXTINF:-1 tvg-id="TeleOnce.pr" tvg-name="TeleOnce" tvg-chno="11.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/BCAKvfqC3ZaINmqTFDGPVSxFAu8eIR7QpBfI6lgk9547X_tvYAejBWxjEA4DODIUpSPp0Z0SJpFfum12YMmdAAqguE53C47NCq4l6HYT" group-title="EUA",TeleOnce (Porto Rico, TV aberta 11.1)
+#EXTINF:-1 tvg-id="TeleOnce.pr" tvg-name="TeleOnce" tvg-chno="11.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/BCAKvfqC3ZaINmqTFDGPVSxFAu8eIR7QpBfI6lgk9547X_tvYAejBWxjEA4DODIUpSPp0Z0SJpFfum12YMmdAAqguE53C47NCq4l6HYT" group-title="USA",TeleOnce (Porto Rico, TV aberta 11.1)
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MEGATV.pr" tvg-name="Mega TV" tvg-chno="22.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/nuWMl8UOC8eXoaCYhgGxPrCpEC8mMrSU2GI4cqG06PqwfDg9gGwFOYncPXYVaProQvguKHGWtBv2rdhfS7dHQRkRUs2eTrf6cj3cHQ" group-title="EUA",Mega TV (EUA/Porto Rico, TV aberta 22.1 WSBS)
+#EXTINF:-1 tvg-id="MEGATV.pr" tvg-name="Mega TV" tvg-chno="22.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/nuWMl8UOC8eXoaCYhgGxPrCpEC8mMrSU2GI4cqG06PqwfDg9gGwFOYncPXYVaProQvguKHGWtBv2rdhfS7dHQRkRUs2eTrf6cj3cHQ" group-title="USA",Mega TV (EUA/Porto Rico, TV aberta 22.1 WSBS)
 https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
 
-#EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Qyji90LnAFwQ_yIaRoJ53JVW0B13pbcEVtex7m-9g_J1EBlj2xffQepj9RuNIuM0bKuUlUdVASR4FuIv4wWTFS-1Z9Ewf6M_6kmHh2ZVXUQ" group-title="EUA",Estrella TV (EUA, rede hispânica)
+#EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Qyji90LnAFwQ_yIaRoJ53JVW0B13pbcEVtex7m-9g_J1EBlj2xffQepj9RuNIuM0bKuUlUdVASR4FuIv4wWTFS-1Z9Ewf6M_6kmHh2ZVXUQ" group-title="USA",Estrella TV (EUA, rede hispânica)
 https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8
 
-#EXTINF:-1 tvg-id="AMERICATEVE.us" tvg-name="América TeVé" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/alcMPG3J5WpxV-cnRWFnkhuxQbOKUpuqvY9Dw8mSpdZjanIgmTu5H1WbnVf6UerXaq7NWK8g4626MjadyToeia2ZliuVeZKpI8M6Xhc-ke5P" group-title="EUA",América TeVé (EUA, TV aberta, Miami 41)
+#EXTINF:-1 tvg-id="AMERICATEVE.us" tvg-name="América TeVé" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/alcMPG3J5WpxV-cnRWFnkhuxQbOKUpuqvY9Dw8mSpdZjanIgmTu5H1WbnVf6UerXaq7NWK8g4626MjadyToeia2ZliuVeZKpI8M6Xhc-ke5P" group-title="USA",América TeVé (EUA, TV aberta, Miami 41)
 https://live.gideo.video/americateve2/master.m3u8
