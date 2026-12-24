@@ -1,10 +1,10 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ARGENTINA — canais verificados em 24/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 24/12/2026: todos os links abaixo decodificaram vídeo. Removidos: Canal 4 San Juan (HTTP 404), Canal 4 Jujuy (frame inválido) e Pakapaka (HTTP 404, sem substituto verificado). Substituídos: Net TV e El Nueve (links antigos HTTP 404) por streams verificados.
-# Adicionados em 24/12/2026: El Once TV (Salta) — Canal 11, afiliada à Telefe —, La 100 (rádio), Canal 7 Neuquén (Telefe Neuquén) e Canal 7 Bahía Blanca, todos com stream, logotipo atual e programação de hoje no EPG.
-# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas. Todos os tvg-id preenchidos existem em uma delas com programação em 24/12/2026. A fonte anbustamante.github.io está desatualizada (17/12/2026) e foi mantida no cabeçalho; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio em vez de ID desatualizado ou inventado. IDs de fontes que ainda usam nomes antigos foram mantidos quando compatíveis (ex.: TelefeSalta.ar@SD para El Once TV).
-# Logos: PNG/JPEG/WEBP atuais, servidos por HTTPS, sem SVG e sem i.imgur.com; logotipo antigo da Cinecanal substituído pelo atual; também atualizados os de El Ocho TV, El Once TV, Canal 8 Mar del Plata e Canal 10 Mar del Plata.
+# Testes ffmpeg em 24/12/2026: todos os links abaixo decodificaram vídeo. Removido: Canal 7 Bahía Blanca (HTTP 404; sem transmissão ao vivo no site oficial e logotipo quebrado).
+# Adicionados em 24/12/2026: Canal 4 San Juan e Canal 4 Jujuy (TV aberta local), com streams verificados e logotipos oficiais atuais; ambos ficaram com tvg-id vazio por não haver EPG público atual com programação de hoje para eles.
+# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless; guia, open-epg e iptv-epg têm programação em 24/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 24/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio em vez de ID desatualizado ou inventado.
+# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; conferidos visualmente. Substituídos o logotipo inválido do Power Max Radio TV (apenas um gradiente sem marca) pelo logotipo oficial atual e o logo da La 100 pela versão atual do site oficial; logotipo da Cinecanal conferido como atual.
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
@@ -140,6 +140,9 @@ https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Telesol (Canal 5 San Juan)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tls-telesol-ar.png" tvg-id="" group-title="ARGENTINA",Telesol (Canal 5 San Juan)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Canal 4 San Juan" tvg-logo="https://canal4sanjuan.com.ar/wp-content/uploads/2026/09/LOGO-CANAL-4-COLORES-300x200.png" tvg-id="" group-title="ARGENTINA",Canal 4 San Juan
+https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Canal 79 Mar del Plata" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" tvg-id="" group-title="ARGENTINA",Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
 
@@ -162,6 +165,9 @@ https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy (Telefe)" tvg-logo="https://canal7dejujuy.com.ar/wp-content/uploads/2026/11/canal7-siete-jujuy-logo.png" group-title="ARGENTINA",Canal 7 Jujuy (Telefe)
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canal 4 Jujuy" tvg-logo="https://static-c4-1.s3.amazonaws.com/assets/img/logos/canalcuatro-logo-500x500.png" tvg-id="" group-title="ARGENTINA",Canal 4 Jujuy
+https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 2 Misiones" tvg-logo="https://www.canal2misiones.com.ar/img/f-ch2-2.jpg" tvg-id="" group-title="ARGENTINA",Canal 2 Misiones (Posadas)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
@@ -194,12 +200,9 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-id="TelefeNeuquen.ar" tvg-name="Canal 7 Neuquén (Telefe)" tvg-logo="https://www.c7neuquen.com.ar/wp-content/themes/neuquentheme/img/logo3.png" group-title="ARGENTINA",Canal 7 Neuquén (Telefe)
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal7BahiaBlanca.ar" tvg-name="Canal 7 Bahía Blanca" tvg-logo="https://www.canalsiete.com.ar/wp-content/uploads/2022/11/Logoweb_2023.png" group-title="ARGENTINA",Canal 7 Bahía Blanca
-https://ohradio.net:2020/hls/canalsiete/canalsiete.m3u8
-
 # ===== Radio / Musica / Outros =====
 
-#EXTINF:-1 tvg-id="RadioLa100.ar" tvg-name="La 100" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="ARGENTINA",La 100
+#EXTINF:-1 tvg-id="RadioLa100.ar" tvg-name="La 100" tvg-logo="https://cloudfront-arc.cienradios.com/la100/logo/logoog.png" group-title="ARGENTINA",La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 
 #EXTINF:-1 tvg-name="Más FM 95.9" tvg-logo="https://graph.facebook.com/masfm959/picture?type=large" tvg-id="" group-title="ARGENTINA",Más FM 95.9
@@ -208,7 +211,7 @@ https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-name="Beats Radio" tvg-logo="https://graph.facebook.com/beatsesmusica/picture?type=large" tvg-id="" group-title="ARGENTINA",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 
-#EXTINF:-1 tvg-name="Power Max Radio TV" tvg-logo="https://fmpowermax.com.ar/wp-content/uploads/2026/04/FM-Power-Max-Logo.png" tvg-id="" group-title="ARGENTINA",Power Max Radio TV
+#EXTINF:-1 tvg-name="Power Max Radio TV" tvg-logo="https://fmpowermax.com.ar/wp-content/uploads/2026/05/FM-Power-Max_Logo_Color_00_Recreo.png" tvg-id="" group-title="ARGENTINA",Power Max Radio TV
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 
 #EXTINF:-1 tvg-name="Radio Realpolitik" tvg-logo="https://realpolitik.com.ar/uploads/cliente/touch-icons/touch-icon-192x192/20250820111234_apple-icon-180x180.png" tvg-id="" group-title="ARGENTINA",Radio Realpolitik
