@@ -35,7 +35,7 @@ https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
 #EXTINF:-1 tvg-id="EPTVRibeiraoPreto.br" tvg-name="EPTV Ribeirão Preto" tvg-logo="https://images.open-epg.com/26904883.png" group-title="TV Aberta",EPTV Ribeirão Preto (Globo)
 https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Tribuna Santos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Tribuna Santos (Globo)
+#EXTINF:-1 tvg-id="GloboTVTribuna.br" tvg-name="TV Tribuna Santos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Tribuna Santos (Globo)
 https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="TV Santa Cruz" tvg-logo="https://images.open-epg.com/14475.png" group-title="TV Aberta",TV Santa Cruz (Globo)
 https://live.lixe.net/hls/g3/TV%20SANTA%20CRUZ%20TV/index.m3u8
@@ -109,7 +109,7 @@ https://celoricdn.online/live/Lucas1234/Lucas1234/451634.m3u8
 https://celoricdn.online/live/Lucas1234/Lucas1234/451641.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Rede Amazônica Manaus" tvg-logo="https://images.open-epg.com/14169.png" group-title="TV Aberta",Rede Amazônica Manaus (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/38930.m3u8
-#EXTINF:-1 tvg-id="TVGazetaSul.br" tvg-name="TV Gazeta Vitória" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Vitória (Globo) (Alternativo)
+#EXTINF:-1 tvg-id="" tvg-name="TV Gazeta Vitória" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Vitória (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/451684.m3u8
 #EXTINF:-1 tvg-id="TVRoraima.br" tvg-name="TV Roraima" tvg-logo="https://images.open-epg.com/14474.png" group-title="TV Aberta",Rede Amazônica Boa Vista (TV Roraima) (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/410451.m3u8
@@ -129,6 +129,16 @@ https://celoricdn.online/live/Lucas1234/Lucas1234/451646.m3u8
 https://celoricdn.online/live/Lucas1234/Lucas1234/451644.m3u8
 #EXTINF:-1 tvg-id="TVRioSul.br" tvg-name="TV Rio Sul" tvg-logo="https://images.open-epg.com/14470.png" group-title="TV Aberta",TV Rio Sul (Globo) (Alternativo)
 https://celoricdn.online/live/Lucas1234/Lucas1234/451694.m3u8
+#EXTINF:-1 tvg-id="TVGazetaSul.br" tvg-name="TV Gazeta Sul" tvg-logo="https://images.open-epg.com/14407.png" group-title="TV Aberta",TV Gazeta Sul (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451681.m3u8
+#EXTINF:-1 tvg-id="RPCParanavai.br" tvg-name="RPC Paranavaí" tvg-logo="https://images.open-epg.com/14232.png" group-title="TV Aberta",RPC Paranavaí (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451668.m3u8
+#EXTINF:-1 tvg-id="TVAmapa.br" tvg-name="TV Amapá" tvg-logo="https://images.open-epg.com/14327.png" group-title="TV Aberta",TV Amapá (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/2168410.m3u8
+#EXTINF:-1 tvg-id="TVRondonia.br" tvg-name="TV Rondônia" tvg-logo="https://images.open-epg.com/14473.png" group-title="TV Aberta",Rede Amazônica Rondônia (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/451658.m3u8
+#EXTINF:-1 tvg-id="TVOeste.br" tvg-name="TV Oeste" tvg-logo="https://images.open-epg.com/12395649.png" group-title="TV Aberta",TV Oeste (Globo) (Alternativo)
+https://celoricdn.online/live/Lucas1234/Lucas1234/1527828.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-gazeta-br.png" group-title="TV Aberta",TV Gazeta
 https://cdn-6.nxplay.com.br/TV_GAZETA/index.m3u8
 #EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/cancao-nova-tv-br.png" group-title="TV Aberta",Canção Nova
@@ -137,3 +147,7 @@ https://cdn-6.nxplay.com.br/CANCAO_NOVA/index.m3u8
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://images.open-epg.com/3241.png" group-title="TV Aberta",Rede Vida
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-camara-br.png" group-title="TV Aberta",TV Câmara
+https://celoricdn.online/live/Lucas1234/Lucas1234/2295403.m3u8
+#EXTINF:-1 tvg-id="TVNovoTempo.br" tvg-name="TV Novo Tempo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png" group-title="TV Aberta",TV Novo Tempo
+https://celoricdn.online/live/Lucas1234/Lucas1234/17945.m3u8
