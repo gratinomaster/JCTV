@@ -40,20 +40,14 @@ http://203.156.125.132:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying&
 #EXTINF:-1 tvg-id="ABCテレビ_jp" tvg-name="ABCテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD3-061-400x400.png" group-title="JAPÃO",ABCテレビ
 http://203.156.125.132:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 
-#EXTINF:-1 tvg-id="テレビ大阪_jp" tvg-name="テレビ大阪" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D76-071-400x400.png" group-title="JAPÃO",テレビ大阪
-http://203.156.125.132:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
-
 #EXTINF:-1 tvg-id="関西テレビ_jp" tvg-name="関西テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD4-081-400x400.png" group-title="JAPÃO",関西テレビ
 http://203.156.125.132:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 
+#EXTINF:-1 tvg-id="テレビ大阪_jp" tvg-name="テレビ大阪" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D76-071-400x400.png" group-title="JAPÃO",テレビ大阪
+http://203.156.125.132:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+
 #EXTINF:-1 tvg-id="読売テレビ_jp" tvg-name="読売テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD5-101-400x400.png" group-title="JAPÃO",読売テレビ
 http://203.156.125.132:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
-
-#EXTINF:-1 tvg-id="jcom_2_19480_32451" tvg-name="YTS山形テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC3-051-400x400.png" group-title="JAPÃO",YTS山形テレビ
-https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-
-#EXTINF:-1 tvg-id="jcom_2_19496_32453" tvg-name="さくらんぼテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC5-081-400x400.png" group-title="JAPÃO",さくらんぼテレビ
-https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 
 #EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
 http://203.156.125.132:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
@@ -285,6 +279,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowr
 
 #EXTINF:-1 tvg-id="rch_85" tvg-name="演歌・歌謡" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/232_enka.png" group-title="JAPÃO",演歌・歌謡
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rch_36" tvg-name="将棋" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/205_shogi.png" group-title="JAPÃO",将棋
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rch_113" tvg-name="ぷれいば！ ～ゲーム専門チャンネル～" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/196_game_002.png" group-title="JAPÃO",ぷれいば！ ～ゲーム専門チャンネル～
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
