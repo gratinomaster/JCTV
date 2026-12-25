@@ -1,61 +1,64 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 25/12/2026 09:54:34
+Data de extração: 25/12/2026 18:20:53
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: 14
+A14
 
-Por Você
+Edição Especial - Roque Santeiro
+
+Roque Santeiro
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Em Ponto
+Estúdio i
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Os Suburbanos
+Vai Que Cola
 
-Jorge Vercillo
+Queijo-Jô
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Brasileiro De Futebol
+5. Autoclassificação etária: livre
+AL
 
-Santos X Botafogo
+Sessão sportv
+
+Alta Fidelidade – As Dez Maiores Torcidas Do Mundo - Corinthians
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Superliga Masculina De Vôlei
 
-New York Giants X Seattle Seahawks
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Santos X São Paulo
+Remo X Mirassol
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
-
-Fazendo A Festa
-
-Talles: Jogos de Tabuleiro
-   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
-
-9. Classificação etária: 12
+8. Classificação etária: 12
 12
 
-Força Do Querer, A
+Avisa Lá Que Eu Vou
 
-A Força Do Querer
+São Thomé Das Letras
+   URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
+
+9. Classificação etária: livre
+L
+
+O Profeta
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -69,7 +72,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Psicossomágico - Final 1
+Psicossomágico - Final 2
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
