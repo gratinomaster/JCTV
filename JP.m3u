@@ -49,6 +49,14 @@ http://203.156.125.132:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying&
 #EXTINF:-1 tvg-id="読売テレビ_jp" tvg-name="読売テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD5-101-400x400.png" group-title="JAPÃO",読売テレビ
 http://203.156.125.132:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 
+#EXTINF:-1 tvg-id="jcom_2_19456_32448" tvg-name="NHK山形総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC0-011-400x400.png" group-title="JAPÃO",NHK山形総合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/master.m3u8
+
+#EXTINF:-1 tvg-id="jcom_2_19480_32451" tvg-name="YTS山形テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC3-051-400x400.png" group-title="JAPÃO",YTS山形テレビ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+
 #EXTINF:-1 tvg-id="jcom_2_19488_32452" tvg-name="テレビユー山形" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC4-061-400x400.png" group-title="JAPÃO",テレビユー山形
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
@@ -333,7 +341,7 @@ https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_camng" tvg-name="キャンプ・アウトドアチャンネル" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/camng/channel_logo" group-title="JAPÃO",キャンプ・アウトドアチャンネル
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
 
-#EXTINF:-1 tvg-id="FastTV_entns" tvg-name="オリコンニュース" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" group-title="JAPÃO",オリコンニュース
+#EXTINF:-1 tvg-id="FastTV_entns" tvg-name="エンタメニュース POWERED BY ORICON NEWS" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" group-title="JAPÃO",エンタメニュース POWERED BY ORICON NEWS
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_bgolf" tvg-name="GOLF LIFE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/bgolf/channel_logo" group-title="JAPÃO",GOLF LIFE
