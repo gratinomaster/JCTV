@@ -1,71 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 25/12/2026 01:04:52
+Data de extração: 25/12/2026 09:54:34
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 12
+A12
 
-Quem Ama Cuida
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Jornal das Dez
+3. Ao vivo
+
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Vai Que Cola
+Os Suburbanos
 
-Vai Que Cola - Então É Natal - 4ª Temp
+Jorge Vercillo
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Campeonato Brasileiro De Futebol
 
-NFL
-
-Houston Texans X Philadelphia Eagles
+Santos X Botafogo
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Nfl
 
-Pré-Jogo
-
-NFL - Houston Texans X Philadelphia Eagles
+New York Giants X Seattle Seahawks
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Chapecoense X Santos
+Santos X São Paulo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Dog House Brasil
+Fazendo A Festa
 
-Namastê
+Talles: Jogos de Tabuleiro
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 12
+12
 
-Maria Mercedes
+Força Do Querer, A
 
-Capítulo 58
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2657
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -73,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-O Resgate
+Psicossomágico - Final 1
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
