@@ -1,11 +1,11 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ARGENTINA — canais verificados em 25/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 25/12/2026: todos os 66 links abaixo decodificaram vídeo (64 existentes preservados + 2 novos). Nenhum canal removido em 25/12/2026; Canal 7 Bahía Blanca já havia sido removido em 24/12/2026 por HTTP 404 e ausência de transmissão ao vivo oficial.
-# Adicionados em 25/12/2026: Canal 9 Litoral (Paraná, Entre Ríos) e Canal 3 Arroyito (Arroyito, Córdoba), canais de TV aberta local com streams HLS verificados e logotipos oficiais atuais; ambos ficaram com tvg-id vazio por não haver EPG público atual com programação de hoje para eles.
+# Testes ffmpeg em 25/12/2026: todos os 67 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes; 65 preservados + 2 novos). Removido em 25/12/2026: Canal 20 Villa María (HTTP 404; o player do site oficial ainda aponta para a mesma URL morta, sem alternativa HLS oficial). Canal 7 Bahía Blanca já havia sido removido em 24/12/2026 por HTTP 404 e ausência de transmissão ao vivo oficial.
+# Adicionados em 25/12/2026: RTS Televisión Santafesina (Santa Fe; stream HLS verificado, EPG real RtsTelevisionSantafesina.ar com programação hoje) e RTN Radio y Televisión del Neuquén (stream oficial media.neuquen.gov.ar verificado; sem EPG público atual, tvg-id vazio). Canal 9 Litoral e Canal 3 Arroyito, adicionados anteriormente em 25/12/2026, seguem com tvg-id vazio por não haver EPG público atual com programação de hoje.
 # Corrigido em 25/12/2026: Canal 5 Santa Fe estava com tvg-id="TelefeSantaFe.ar" (Telefe Santa Fe/Canal 13), que não corresponde a essa emissora; o tvg-id foi removido (vazio), sem usar ID desatualizado ou inventado.
-# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless; guia, open-epg e iptv-epg têm programação em 25/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 25/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
-# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; conferidos visualmente. Substituídos os logotipos desatualizados do Net TV (logotipo oficial atual N NET TV) e do Canal 2 Misiones (ícone oficial atual azul/verde 2); os demais logotipos foram conferidos como atuais (incluindo El Nueve, El Once TV Salta, Canal Luz, Telesol, Canal 7 Neuquén, Canal 20 Villa María, Canal 5 Santa Fe e adições).
+# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (HTTP 200): guia, open-epg e iptv-epg têm programação em 25/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 25/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
+# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Canal 8 Mar del Plata atualizado do favicon antigo (8 brilhante) para o logotipo oficial atual "Mi 8" (mi8.com.ar); Canal 2 Misiones mantido com o ícone oficial atual C2 (o mesmo do cabeçalho do site); Net TV com o logotipo atual; novos canais com logos oficiais atuais (RTS e RTN).
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
@@ -153,16 +153,13 @@ https://streamconex.com:19360/puan/puan.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Mar del Plata" tvg-logo="https://www.canal2mdp.com.ar/logo.jpg" tvg-id="" group-title="ARGENTINA",Canal 2 Mar del Plata
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 
-#EXTINF:-1 tvg-id="Canal8MardelPlata.ar" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://mi8.com.ar/wp-content/uploads/2025/02/cropped-favicon-1.png" group-title="ARGENTINA",Canal 8 Mar del Plata
+#EXTINF:-1 tvg-id="Canal8MardelPlata.ar" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://mi8.com.ar/wp-content/uploads/2023/02/Mi-8-alta-06.png" group-title="ARGENTINA",Canal 8 Mar del Plata
 https://canal8mdq.unpocodeawita.workers.dev
 
 #EXTINF:-1 tvg-id="Canal10MardelPlata.ar" tvg-name="Canal 10 Mar del Plata" tvg-logo="https://www.canal10mardelplata.tv/wp-content/themes/canal10/assets/img/logo-canal10.webp" group-title="ARGENTINA",Canal 10 Mar del Plata
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
 https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
-
-#EXTINF:-1 tvg-id="Canal20.ar" tvg-name="Canal 20 Villa María" tvg-logo="https://www.canal20villamaria.com.ar/logo2.png" group-title="ARGENTINA",Canal 20 Villa María
-https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Canal 3 Arroyito" tvg-logo="https://canal3.cespalarroyito.coop/img/logonegro.png" group-title="ARGENTINA",Canal 3 Arroyito
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
@@ -192,6 +189,9 @@ https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
 #EXTINF:-1 tvg-name="Aire de Santa Fe" tvg-logo="https://www.airedesantafe.com.ar/css-custom/268/redesign2026/favicons/apple-touch-icon.png" tvg-id="" group-title="ARGENTINA",Aire de Santa Fe
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 
+#EXTINF:-1 tvg-id="RtsTelevisionSantafesina.ar" tvg-name="RTS Televisión Santafesina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/rts-ar.png" group-title="ARGENTINA",RTS Televisión Santafesina
+https://canalsantaferts.argtelemax.workers.dev
+
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Litoral" tvg-logo="https://9digital.com.ar/wp-content/uploads/2024/03/logo-mi9-3d.png" group-title="ARGENTINA",Canal 9 Litoral
 https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/playlist.m3u8
 
@@ -206,6 +206,9 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 
 #EXTINF:-1 tvg-id="TelefeNeuquen.ar" tvg-name="Canal 7 Neuquén (Telefe)" tvg-logo="https://www.c7neuquen.com.ar/wp-content/themes/neuquentheme/img/logo3.png" group-title="ARGENTINA",Canal 7 Neuquén (Telefe)
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="RTN Radio y Televisión del Neuquén" tvg-logo="https://www.neuquen.gob.ar/wp-content/uploads/2024/09/rtn.png" group-title="ARGENTINA",RTN Radio y Televisión del Neuquén
+https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
 
 # ===== Radio / Musica / Outros =====
 
