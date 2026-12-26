@@ -1,10 +1,10 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
 # ARGENTINA — canais verificados em 26/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 26/12/2026: todos os 64 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes). Removidos em 26/12/2026 por estarem offline e sem alternativa HLS pública funcional verificada: C5N, LN+, Volver, Canal 4 Posadas e Canal 7 Jujuy. Cine.AR, América Sports, Canal de la Ciudad e Canal 4 San Juan foram recuperados com novos links/cabeçalhos verificados. Canal 20 Villa María e Canal 7 Bahía Blanca já haviam sido removidos em 25/12/2026 e 24/12/2026, respectivamente.
-# Adicionados em 26/12/2026: Canal 12 Misiones (Canal Doce Misiones; stream HLS oficial verificado com User-Agent/Referer, frame e logo oficiais conferidos) e Canal 34 San Juan (stream HLS verificado, frame e logo oficiais conferidos). Sem EPG público atual com programação de hoje, ambos ficam com tvg-id vazio.
-# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (HTTP 200): guia, open-epg e iptv-epg têm programação em 26/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 26/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
-# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Logos dos novos canais: Canal 12 Misiones (logo oficial "doce" do site canal12misiones.com) e Canal 34 San Juan (logo oficial 34 HD 6.11 TDA). Logos de Cine.AR, Cinecanal, Telemax e Canal 12 Misiones têm texto branco sobre fundo transparente (visíveis em players com tema escuro), conferidos em composição sobre fundo escuro.
+# Testes ffmpeg em 26/12/2026: todos os 66 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes). Removidos em 26/12/2026 por estarem offline e sem alternativa HLS pública funcional verificada: C5N, LN+, Volver e Canal 7 Jujuy. Cine.AR, América Sports, Canal de la Ciudad, Canal 4 San Juan e teleSUR foram recuperados com novos links/cabeçalhos verificados. Canal 20 Villa María e Canal 7 Bahía Blanca já haviam sido removidos em 25/12/2026 e 24/12/2026, respectivamente. A antiga entrada Canal 4 Posadas foi consolidada em Misiones Cuatro (mesma emissora), mantida com stream verificado e logo atualizado.
+# Adicionados em 26/12/2026: Canal 12 Misiones (Canal Doce Misiones; stream HLS oficial verificado com User-Agent/Referer, frame e logo oficiais conferidos), Canal 34 San Juan (stream HLS verificado, frame e logo oficiais conferidos), Canal 6 Posadas (stream HLS verificado, frame com marca 6 Digital e logo/ícone oficial do noticiasdel6.com) e Canal 7 Santiago del Estero (stream HLS verificado em 720p, logo oficial do canal7.tv). Sem EPG público atual com programação de hoje, todos ficam com tvg-id vazio.
+# EPG: as quatro fontes HTTPS existentes foram preservadas e verificadas por HTTPS (HTTP 200, gzip/XML válido): guia, open-epg e iptv-epg têm programação em 26/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 26/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
+# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Logos dos canais adicionados/atualizados: Canal 6 Posadas (ícone oficial do noticiasdel6.com), Canal 7 Santiago del Estero (logo oficial 7 HD do canal7.tv), Misiones Cuatro (logo 2023 do Wikimedia Commons), Canal 12 Misiones (logo oficial "doce" do site canal12misiones.com) e Canal 34 San Juan (logo oficial 34 HD 6.11 TDA). Logos de Cine.AR, Cinecanal, Telemax e Canal 12 Misiones têm texto branco sobre fundo transparente (visíveis em players com tema escuro), conferidos em composição sobre fundo escuro.
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
@@ -37,7 +37,7 @@ https://g1.vxral-hor.transport.edge-access.net/a14/ngrp:cronicatv_video1-100044_
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleSUR.ar" tvg-name="teleSUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TeleSUR_Logo.jpg" group-title="ARGENTINA",teleSUR 25.4 - TDA 25.4
-https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+http://181.78.211.244:8005/play/a0cc/index.m3u8
 
 #EXTINF:-1 tvg-id="RussiaToday.ar" tvg-name="RT en Español" tvg-logo="https://images.open-epg.com/16782373.png" group-title="ARGENTINA",RT en Español 25.5 - TDA 25.5
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
@@ -165,6 +165,9 @@ https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Misiones" tvg-logo="https://www.canal2misiones.com.ar/icon/apple-icon-180x180.png" tvg-id="" group-title="ARGENTINA",Canal 2 Misiones (Posadas)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 
+#EXTINF:-1 tvg-name="Canal 6 Posadas" tvg-logo="https://noticiasdel6.com/wp-content/uploads/2026/08/cropped-6-270x270.png" tvg-id="" group-title="ARGENTINA",Canal 6 Posadas
+https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Canal 12 Misiones" tvg-logo="https://www.canal12misiones.com/wp-content/themes/canal-doce-misiones-lab/assets/logo.png" tvg-id="" group-title="ARGENTINA",Canal 12 Misiones (Canal Doce)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.canal12misiones.com/en-vivo/ver-en-vivo/
@@ -181,6 +184,9 @@ https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="El Once TV (Salta)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elonce-ar.png" group-title="ARGENTINA",El Once TV (Salta)
 https://canal11saltatv.unpocodeawita.workers.dev
 
+#EXTINF:-1 tvg-name="Canal 7 Santiago del Estero" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" tvg-id="" group-title="ARGENTINA",Canal 7 Santiago del Estero
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Canal 5 Santa Fe" tvg-logo="https://www.c5sf.com/wp-content/uploads/2018/07/logoc5-460x268.png" group-title="ARGENTINA",Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
 
@@ -196,7 +202,7 @@ https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/playlist.m3u
 #EXTINF:-1 tvg-name="Vive TV (Rosario)" tvg-logo="https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png" tvg-id="" group-title="ARGENTINA",Vive TV (Rosario)
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 
-#EXTINF:-1 tvg-name="Misiones Cuatro" tvg-logo="https://misionescuatro.com/wp-content/uploads/2019/07/m4logo.png" tvg-id="" group-title="ARGENTINA",Misiones Cuatro
+#EXTINF:-1 tvg-name="Misiones Cuatro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Misiones_Cuatro_%28Logo_2023%29.png" tvg-id="" group-title="ARGENTINA",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Uniteve" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n1fbX7TLjTbh-nPgXMaKf3oNIhFVInZBLXvH9Ff4bPBHM=s400-c-k-c0x00ffffff-no-rj" tvg-id="" group-title="ARGENTINA",Uniteve
