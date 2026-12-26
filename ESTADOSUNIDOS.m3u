@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-us.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-us.xml.gz"
-EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="USA",Telemundo Puerto Rico
+#EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="USA",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="USA",Telemundo West
