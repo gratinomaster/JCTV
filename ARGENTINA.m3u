@@ -1,11 +1,10 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
-# ARGENTINA — canais verificados em 25/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 25/12/2026: todos os 67 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes; 65 preservados + 2 novos). Removido em 25/12/2026: Canal 20 Villa María (HTTP 404; o player do site oficial ainda aponta para a mesma URL morta, sem alternativa HLS oficial). Canal 7 Bahía Blanca já havia sido removido em 24/12/2026 por HTTP 404 e ausência de transmissão ao vivo oficial.
-# Adicionados em 25/12/2026: RTS Televisión Santafesina (Santa Fe; stream HLS verificado, EPG real RtsTelevisionSantafesina.ar com programação hoje) e RTN Radio y Televisión del Neuquén (stream oficial media.neuquen.gov.ar verificado; sem EPG público atual, tvg-id vazio). Canal 9 Litoral e Canal 3 Arroyito, adicionados anteriormente em 25/12/2026, seguem com tvg-id vazio por não haver EPG público atual com programação de hoje.
-# Corrigido em 25/12/2026: Canal 5 Santa Fe estava com tvg-id="TelefeSantaFe.ar" (Telefe Santa Fe/Canal 13), que não corresponde a essa emissora; o tvg-id foi removido (vazio), sem usar ID desatualizado ou inventado.
-# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (HTTP 200): guia, open-epg e iptv-epg têm programação em 25/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 25/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
-# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Canal 8 Mar del Plata atualizado do favicon antigo (8 brilhante) para o logotipo oficial atual "Mi 8" (mi8.com.ar); Canal 2 Misiones mantido com o ícone oficial atual C2 (o mesmo do cabeçalho do site); Net TV com o logotipo atual; novos canais com logos oficiais atuais (RTS e RTN).
+# ARGENTINA — canais verificados em 26/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
+# Testes ffmpeg em 26/12/2026: todos os 64 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes). Removidos em 26/12/2026 por estarem offline e sem alternativa HLS pública funcional verificada: C5N, LN+, Volver, Canal 4 Posadas e Canal 7 Jujuy. Cine.AR, América Sports, Canal de la Ciudad e Canal 4 San Juan foram recuperados com novos links/cabeçalhos verificados. Canal 20 Villa María e Canal 7 Bahía Blanca já haviam sido removidos em 25/12/2026 e 24/12/2026, respectivamente.
+# Adicionados em 26/12/2026: Canal 12 Misiones (Canal Doce Misiones; stream HLS oficial verificado com User-Agent/Referer, frame e logo oficiais conferidos) e Canal 34 San Juan (stream HLS verificado, frame e logo oficiais conferidos). Sem EPG público atual com programação de hoje, ambos ficam com tvg-id vazio.
+# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (HTTP 200): guia, open-epg e iptv-epg têm programação em 26/12/2026. A fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 26/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
+# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Logos dos novos canais: Canal 12 Misiones (logo oficial "doce" do site canal12misiones.com) e Canal 34 San Juan (logo oficial 34 HD 6.11 TDA). Logos de Cine.AR, Cinecanal, Telemax e Canal 12 Misiones têm texto branco sobre fundo transparente (visíveis em players com tema escuro), conferidos em composição sobre fundo escuro.
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
@@ -13,7 +12,7 @@
 http://45.179.152.42:8000/play/a03a
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.AR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-ar-ar.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
-http://200.50.155.180:8010/play/a0h12/index.m3u8
+http://45.179.152.42:8000/play/a003
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-name="TV Pública" tvg-logo="https://www.canal7.com.ar/apple-touch-icon.png" group-title="ARGENTINA",TV Pública 23.1 - TDA 23.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
@@ -36,12 +35,6 @@ https://g1.vxral-hor.transport.edge-access.net/a14/ngrp:cronicatv_video1-100044_
 
 #EXTINF:-1 tvg-name="UNIFE" tvg-logo="https://www.unifetv.com/logo.png" tvg-id="" group-title="ARGENTINA",UNIFE 25.1 - TDA 25.1
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
-
-#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/c5n-ar.png" group-title="ARGENTINA",C5N 25.2 - TDA 25.2
-http://200.50.155.180:8010/play/a0h22/index.m3u8
-
-#EXTINF:-1 tvg-id="LN+.ar" tvg-name="LN+" tvg-logo="https://images.open-epg.com/x979.png" group-title="ARGENTINA",LN+ 25.3 - TDA 25.3
-http://200.50.155.180:8010/play/a0h21/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleSUR.ar" tvg-name="teleSUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TeleSUR_Logo.jpg" group-title="ARGENTINA",teleSUR 25.4 - TDA 25.4
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
@@ -82,7 +75,7 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 # ===== Sinais nacionais (noticias / variedades / entretenimento) =====
 
 #EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="América Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-sports-ar.png" group-title="ARGENTINA",América Sports
-http://200.50.155.180:8010/play/a0h0d/index.m3u8
+http://45.179.152.42:8000/play/a03f
 
 #EXTINF:-1 tvg-id="MultivisionFederal.ar" tvg-name="Multivision Federal" tvg-logo="https://multivision.tv/wp-content/uploads/2025/08/cropped-icono-192x192.png" group-title="ARGENTINA",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
@@ -115,9 +108,6 @@ https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/P
 #EXTINF:-1 tvg-name="Canal 22" tvg-logo="https://canal22web.com/wp-content/uploads/2024/05/LOGO-CANAL-REBORDE-BLANCO-1.2.png" tvg-id="" group-title="ARGENTINA",Canal 22
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 
-#EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/volver-ar.png" group-title="ARGENTINA",Volver
-http://200.50.155.180:8010/play/a0h0l/index.m3u8
-
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-gourmet-ar.png" group-title="ARGENTINA",El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
@@ -125,12 +115,11 @@ https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 http://45.179.152.42:8000/play/a03o
 
 #EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://images.open-epg.com/16782271.png" group-title="ARGENTINA",Canal de la Ciudad
-http://200.50.155.180:8010/play/a0h1t/index.m3u8
+#EXTVLCOPT:http-user-agent=Android 8.0.0
+#EXTHTTP:{"user-agent":"Android 8.0.0"}
+https://g4.proy-hor.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
 
 # ===== Canais locais / provinciais =====
-
-#EXTINF:-1 tvg-name="Canal 4 Posadas" tvg-logo="https://canalcuatroposadas.com.ar/wp-content/uploads/2026/04/Logo-chico-2.png" tvg-id="" group-title="ARGENTINA",Canal 4 Posadas
-https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 13 La Rioja" tvg-logo="https://www.cruzandocaminos.ar/canales_provinciales/la_rioja/assets/logo-canal13.webp" tvg-id="" group-title="ARGENTINA",Canal 13 La Rioja
 https://stream.arcast.net/mp/mp/playlist.m3u8
@@ -142,7 +131,13 @@ https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 4 San Juan" tvg-logo="https://canal4sanjuan.com.ar/wp-content/uploads/2026/09/LOGO-CANAL-4-COLORES-300x200.png" tvg-id="" group-title="ARGENTINA",Canal 4 San Juan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://canal4sanjuan.com.ar/
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36","referer":"https://canal4sanjuan.com.ar/"}
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canal 34 San Juan" tvg-logo="https://cdn.m3u.cl/logo/1346_Canal_34_San_Juan.png" tvg-id="" group-title="ARGENTINA",Canal 34 San Juan
+https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 79 Mar del Plata" tvg-logo="https://canal79tv.com.ar/wp-content/uploads/2021/06/cropped-canal79.png" tvg-id="" group-title="ARGENTINA",Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
@@ -164,14 +159,17 @@ https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playl
 #EXTINF:-1 tvg-id="" tvg-name="Canal 3 Arroyito" tvg-logo="https://canal3.cespalarroyito.coop/img/logonegro.png" group-title="ARGENTINA",Canal 3 Arroyito
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
 
-#EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy (Telefe)" tvg-logo="https://canal7dejujuy.com.ar/wp-content/uploads/2026/11/canal7-siete-jujuy-logo.png" group-title="ARGENTINA",Canal 7 Jujuy (Telefe)
-https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
-
 #EXTINF:-1 tvg-name="Canal 4 Jujuy" tvg-logo="https://static-c4-1.s3.amazonaws.com/assets/img/logos/canalcuatro-logo-500x500.png" tvg-id="" group-title="ARGENTINA",Canal 4 Jujuy
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 2 Misiones" tvg-logo="https://www.canal2misiones.com.ar/icon/apple-icon-180x180.png" tvg-id="" group-title="ARGENTINA",Canal 2 Misiones (Posadas)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
+
+#EXTINF:-1 tvg-name="Canal 12 Misiones" tvg-logo="https://www.canal12misiones.com/wp-content/themes/canal-doce-misiones-lab/assets/logo.png" tvg-id="" group-title="ARGENTINA",Canal 12 Misiones (Canal Doce)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.canal12misiones.com/en-vivo/ver-en-vivo/
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36","referer":"https://www.canal12misiones.com/en-vivo/ver-en-vivo/"}
+https://g2.vxral-slo.transport.edge-access.net/a14/ngrp:c12_live01-100129_all/c12_live01-100129_720p.m3u8
 
 #EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-name="El Ocho TV (Tucumán)" tvg-logo="https://www.elocho.tv/resources/logos/512x512.png" group-title="ARGENTINA",El Ocho TV (Tucumán)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
