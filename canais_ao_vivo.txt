@@ -1,57 +1,61 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 26/12/2026 00:54:38
+Data de extração: 26/12/2026 09:26:56
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
-
-Quem Ama Cuida
-   URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
-
-3. GloboNews Em Pauta
-   URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
-
-4. Autoclassificação etária: 12
+2. Autoclassificação etária: 12
 A12
 
-Vai Que Cola
+Comédia Na Madruga - Vai Que Cola
+   URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-Vai Que Cola - O Méier Contra Ataca - 4° Temp
+3. Ao vivo
+
+Jornal GloboNews - Edição das 06h
+   URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
+
+4. Autoclassificação etária: livre
+AL
+
+Voz Da Consciência
+
+Arlindinho e Grupo Benzadeus
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. EXPLICA ATAQUES COM EVERALDO MARQUES
+5. Supercopa De Futebol Sub-17
+
+Corinthians X Athletico-Pr - Final
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Copa Intercontinental Da FIFA 2026™
+6. Giro Da Rodada
 
-Palmeiras X Toluca (Mex) - Quartas De Final - Doha, Catar
+Brasileirão 2026 - 38ª Rodada
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Vitória X Flamengo
+Santos X Vasco
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: 12
 A12
 
-No Fogo Com Bronze
+Dani-Se
 
-Nadando Na Brasa
+Cobranças
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 12
+12
 
-Deha - Entre O Bem E O Mal
+Força Do Querer, A
 
-Capítulo 17
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -65,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Dia Da Saudade
+Bordados
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
