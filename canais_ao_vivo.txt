@@ -1,72 +1,71 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 26/12/2026 17:20:01
+Data de extração: 26/12/2026 21:24:34
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 10
+A10
 
-Edição Especial - Roque Santeiro
-
-Roque Santeiro
+Caldeirão Com Mion
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 14
+14
 
-Vai Que Cola
+Sessão Nostalgia - Toma Lá Da
 
-Vai Que Cola - Com Quem Será? - 4° Temp
+A Mais Linda das Idades
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Autoclassificação etária: livre
-AL
+5. Ao vivo
 
-Sessão sportv
+NFL
 
-Artilheiros - 1ª Temporada - Zico
+Cincinnati Bengals X Indianapolis Colts
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Feminina De Vôlei
+6. Mundial De Clubes De Vôlei Feminino
 
-Brasília X Sesi Bauru
+Osasco X Nec Red Rockets Kawasaki
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-PR X Botafogo
+Bragantino X São Paulo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 14
-A14
+8. Autoclassificação etária: livre
+AL
 
-Angélica Ao Vivo T2
+Tempero De Família
 
-Anitta + Maisa + Convidado Surpresa
+Porcos E Cataplanas
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 10
-A10
+9. Autoclassificação etária: livre
+AL
 
-Final Feliz
+Dois Em Cena: Encontro De Gera
+
+Elisa Lucinda e Barbara Reis
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Classificação etária: 10
+10
 
-Malhação - Múltipla Escolha
+Malhação Id
 
-Temp. - Ep. 2657
+Temp. 17 - Ep. 185
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -74,7 +73,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Dia Dos Mortos - Final 2
+Câmera Indiscreta
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
