@@ -1,67 +1,72 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 26/12/2026 09:26:56
+Data de extração: 26/12/2026 17:20:01
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: 14
+A14
 
-Comédia Na Madruga - Vai Que Cola
+Edição Especial - Roque Santeiro
+
+Roque Santeiro
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews - Edição das 06h
+Jornal GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: livre
-AL
+4. Autoclassificação etária: 12
+A12
 
-Voz Da Consciência
+Vai Que Cola
 
-Arlindinho e Grupo Benzadeus
+Vai Que Cola - Com Quem Será? - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Supercopa De Futebol Sub-17
+5. Autoclassificação etária: livre
+AL
 
-Corinthians X Athletico-Pr - Final
+Sessão sportv
+
+Artilheiros - 1ª Temporada - Zico
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Superliga Feminina De Vôlei
 
-Brasileirão 2026 - 38ª Rodada
+Brasília X Sesi Bauru
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Santos X Vasco
+Athletico-PR X Botafogo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Autoclassificação etária: 14
+A14
 
-Dani-Se
+Angélica Ao Vivo T2
 
-Cobranças
+Anitta + Maisa + Convidado Surpresa
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Autoclassificação etária: 10
+A10
 
-Força Do Querer, A
-
-A Força Do Querer
+Final Feliz
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: livre
+L
 
-Malhação - 1998
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2657
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -69,7 +74,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Bordados
+Dia Dos Mortos - Final 2
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
