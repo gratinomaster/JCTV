@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 25/12/2026 18:20:53
+Data de extração: 26/12/2026 00:54:38
 Total de canais: 13
 ================================================================================
 
@@ -11,54 +11,47 @@ Total de canais: 13
 2. Autoclassificação etária: 14
 A14
 
-Edição Especial - Roque Santeiro
-
-Roque Santeiro
+Quem Ama Cuida
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Ao vivo
-
-Estúdio i
+3. GloboNews Em Pauta
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
 Vai Que Cola
 
-Queijo-Jô
+Vai Que Cola - O Méier Contra Ataca - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Autoclassificação etária: livre
-AL
-
-Sessão sportv
-
-Alta Fidelidade – As Dez Maiores Torcidas Do Mundo - Corinthians
+5. EXPLICA ATAQUES COM EVERALDO MARQUES
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Copa Intercontinental Da FIFA 2026™
 
-São José X Monte Carmelo
+Palmeiras X Toluca (Mex) - Quartas De Final - Doha, Catar
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Remo X Mirassol
+Vitória X Flamengo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Classificação etária: 12
-12
+8. Autoclassificação etária: 12
+A12
 
-Avisa Lá Que Eu Vou
+No Fogo Com Bronze
 
-São Thomé Das Letras
+Nadando Na Brasa
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Autoclassificação etária: 14
+A14
 
-O Profeta
+Deha - Entre O Bem E O Mal
+
+Capítulo 17
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Autoclassificação etária: livre
@@ -72,7 +65,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Psicossomágico - Final 2
+Dia Da Saudade
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
