@@ -26,29 +26,3 @@ http://186.33.57.100:8000/play/a13e/index.m3u8
 http://186.33.57.100:8000/play/a1yh/index.m3u8
 #EXTINF:-1 tvg-name="T13 En Vivo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/t13-cl.png" group-title="CHILE - TV Aberta" tvg-chno="13.2",T13 En Vivo
 https://redirector.dps.live/hls/t13/playlist.m3u8
-#EXTINF:-1 tvg-name="Tevex" tvg-logo="https://tevex.cl/brand/tevex-metadata.jpeg" group-title="CHILE - Negocios" tvg-chno="14.2",Tevex
-https://v2.tustreaming.cl/tevex/index.m3u8
-#EXTINF:-1 tvg-id="EnlaceTBN.cl" tvg-name="Enlace BPB" tvg-logo="https://iptv-epg.org/images/S1n20JrW69OwXj663DJEzSTf8yKNTuc6BI_yDh22khV07G1evNzXJoCbHORPnqrsFVMls6gbLLzpPx8LEjLm0l-RYPv-LOJvjLHS2524nE4x" group-title="CHILE - TV Aberta" tvg-chno="15.1",Enlace BPB
-https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
-#EXTINF:-1 tvg-name="Meganoticias Ahora" tvg-logo="https://static2-meganoticias.cdn.mdstrm.com/_common/images/logo-meganoticias-.png" group-title="CHILE - Noticias" tvg-chno="32",Meganoticias Ahora
-http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
-#EXTINF:-1 tvg-id="24Horas.cl" tvg-name="24 Horas" tvg-logo="https://iptv-epg.org/images/eeZewd70rE87Y22RjiKz34lmEwZSaZbPRUZ0LJQ8oMeUNwVvm52wBV2sk47hBccPwxRfoQFFnnmL1r3RgII-bEWcvP32qFUc9IgqXZhlKA" group-title="CHILE - Noticias",24 Horas
-http://186.33.57.100:8000/play/a2sy/index.m3u8
-#EXTINF:-1 tvg-id="13C.cl" tvg-name="13C" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/13c-cl.png" group-title="CHILE - Cultura",13C
-https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
-#EXTINF:-1 tvg-name="Puranoticia TV" tvg-logo="https://cdn.m3u.cl/logo/415_Puranoticia.png" group-title="CHILE - Noticias" tvg-chno="35",Puranoticia TV
-https://pnt.janusmedia.tv/hls/pnt.m3u8
-#EXTINF:-1 tvg-name="ITV Patagonia" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="CHILE - Regional" tvg-chno="45",ITV Patagonia
-https://redirector.dps.live/hls/itv/playlist.m3u8
-#EXTINF:-1 tvg-name="Santa María Televisión" tvg-logo="https://yt3.googleusercontent.com/GOfjylUzntQkvKQtqnvtJqJn2PayAazw2qEOaZDV71Am71NfUXPvtdqcf1hTnNznBl-8Ob8Atw=s900-c-k-c0x00ffffff-no-rj" group-title="CHILE - Regional" tvg-chno="48",Santa María Televisión
-https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Holvoet TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nudAMF0JIradgKHKoUbiuHPe8O1XInEHV_zEu4PF0=s900-c-k-c0x00ffffff-no-rj" group-title="CHILE - Regional" tvg-chno="49",Holvoet TV
-https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVU.cl" tvg-name="TVU" tvg-logo="https://iptv-epg.org/images/HAMfA9ibv8KrlTosFgk-TPI4JtY-9YrS0FGzlqfCrnoEAYVIQBg5tSN28BJ2YqYijDibHAsyZju-irDXwrswVR1NqGDOrp2GAr94" group-title="CHILE - Regional",TVU
-https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal9BioBio.cl" tvg-name="Canal 9 Bío Bío" tvg-logo="https://iptv-epg.org/images/ALOcZ2wDFGBN2iaGFvORdpJF7t5Pew60blIYb3rY2e0pwV_NkbfBIsnRQ11CV0GzXKL_RroFyL-3saH-lee8QPoAa7pBAgQbUnBKzlyjL-ZUM7pQ" group-title="CHILE - Regional",Canal 9 Bío Bío
-https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ViaX.cl" tvg-name="Vía X" tvg-logo="https://iptv-epg.org/images/RbdLjQWdo-ZaQ03dAAVNTjTkPlfiCJ9I3qVyiojTPM28KLzKMIbT1fBcolYGAiV4snxik0G2DD-JH-0mTiYbhJBLrS5iTKWeuDhP5Q" group-title="CHILE - Musica",Vía X
-http://45.170.130.224:8000/play/a025/index.m3u8
-#EXTINF:-1 tvg-id="TV.Chile.cl" tvg-name="TV Chile" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s16046_h15_ab.png" group-title="CHILE - Internacional",TV Chile
-https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
