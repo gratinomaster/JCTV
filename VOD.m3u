@@ -1,4 +1,42 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/linformatiu-24-12-2026_17375046.png" group-title="VOD",L'Informatiu - 24/12/2026
+https://ztnr.rtve.es/ztnr/17375046.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/linformatiu-23-12-2026_17375043.png" group-title="VOD",L'Informatiu - 23/12/2026
+https://ztnr.rtve.es/ztnr/17375043.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/2026-ano-cambios_17375027.png" group-title="VOD",2026, año de cambios
+https://ztnr.rtve.es/ztnr/17375027.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/21-horas-26-12-26_17375015.png" group-title="VOD",Telediario - 21 horas - 26/12/26
+https://ztnr.rtve.es/ztnr/17375015.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/israel-mata-menos-ocho-palestinos-gaza-mientras-siguen-disturbios-tel-aviv-contra-gobierno-eisenkot_17375008.png" group-title="VOD",Israel mata al menos a ocho palestinos en Gaza mientras siguen los disturbios en Tel Aviv contra el Gobierno de Eisenkot
+https://ztnr.rtve.es/ztnr/17375008.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/temor-se-extiende-calles-cuba-ante-posibilidad-operacion-militar-estadounidense-como-venezuela_17375005.png" group-title="VOD",El temor se extiende en las calles de Cuba ante la posibilidad de una operación militar estadounidense como la de Venezuela
+https://ztnr.rtve.es/ztnr/17375005.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/primera-huelga-nacional-riders_17374442.png" group-title="VOD",Primera huelga nacional de 'riders'
+https://ztnr.rtve.es/ztnr/17374442.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/discurso-del-rey-felipe-vi-navidad-2026_17374440.png" group-title="VOD",El discurso del rey Felipe VI de Navidad 2026: un dron, dos salas y un Belén gigante
+https://ztnr.rtve.es/ztnr/17374440.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/mensaje-navidad-rey-2026-abrazo_17374428.png" group-title="VOD",El mensaje de Navidad del rey 2026: el abrazo como eje y una llamada al "respeto" en el nuevo ciclo político
+https://ztnr.rtve.es/ztnr/17374428.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/rey-fija-para-28-29-diciembre-consultas-para-proponer-candidato-investidura_17373040.png" group-title="VOD",El rey fija para el 28 y 29 de diciembre las consultas para proponer un candidato a la investidura
+https://ztnr.rtve.es/ztnr/17373040.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/catedral-santiago-redescobre-historia-coleccion-tapices_17372644.png" group-title="VOD",A catedral de Santiago redescobre a historia da súa colección de tapices
+https://ztnr.rtve.es/ztnr/17372644.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/muere-clint-eastwood-icono-hollywood-96-anos_17372426.png" group-title="VOD",Muere Clint Eastwood, icono de Hollywood, a los 96 años
+https://ztnr.rtve.es/ztnr/17372426.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/insolitas-maravillas-galerias-colecciones-reales_17369793.png" group-title="VOD",Las 'Insólitas maravillas' de las Galerías de Colecciones Reales
+https://ztnr.rtve.es/ztnr/17369793.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/carmen-maura-goya-honor-2027_17369673.png" group-title="VOD",Carmen Maura, Goya de Honor como referente intergeneracional
+https://ztnr.rtve.es/ztnr/17369673.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/linformatiu-20-12-2026_17368176.png" group-title="VOD",L'Informatiu 20/12/2026
+https://ztnr.rtve.es/ztnr/17368176.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/sabotaje-ruso-explicacion-posible-explosiones-serbia_17359284.png" group-title="VOD",Sabotaje ruso: ¿una explicación posible a las explosiones en Serbia?
+https://ztnr.rtve.es/ztnr/17359284.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/raphael-descubre-especial-raphael-inphinito-datosrtve_17356512.png" group-title="VOD",Raphael descubre el especial 'Raphael Inphinito' de DatosRTVE
+https://ztnr.rtve.es/ztnr/17356512.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/miriam-gonzalez-ingenieria-investiga-cancer-inteligencia-artificial_17350184.png" group-title="VOD",Miriam González, la ingenieria que investiga su cáncer con IA
+https://ztnr.rtve.es/ztnr/17350184.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/v/policia-del-arte_16991678.png" group-title="VOD",La policía del arte
+https://ztnr.rtve.es/ztnr/16991678.m3u8
 #EXTINF:-1 tvg-logo="https://img.rtve.es/v/libros-importan-iniciativa-zaragozana-lleva-compartir-historias-hicieron-volar_17374976.png" group-title="VOD",'Libros que Importan': la iniciativa zaragozana que lleva a compartir aquellas historias que nos hicieron volar
 https://ztnr.rtve.es/ztnr/17374976.m3u8
 #EXTINF:-1 tvg-logo="https://img.rtve.es/v/loferta-torrons-renova-gracies-innovacio_17374850.png" group-title="VOD",L'oferta de torrons es renova gràcies a la innovació
