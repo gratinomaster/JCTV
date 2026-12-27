@@ -56,15 +56,6 @@ https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="MTV.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
 https://streaming.onnethn.com/MTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ar:.Al.Jadeed.ae" tvg-name="Al Jadeed" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/al-jadeed-lb.png" group-title="LÍBANO - TV Aberta",Al Jadeed (Líbano, Beirute, TV aberta)
-http://185.9.2.18/chid_391/mono.m3u8
-
-#EXTINF:-1 tvg-id="mtvhd.lb" tvg-name="MTV Lebanon" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/mtv-lebanon-lb.png" group-title="LÍBANO - TV Aberta",MTV Lebanon (Líbano, Beirute, TV aberta)
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-
-#EXTINF:-1 tvg-id="LBC.ae" tvg-name="LBC International" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/lbc-international-lb.png" group-title="LÍBANO - TV Aberta",LBC International (Líbano, Beirute, TV aberta)
-http://185.9.2.18/chid_521/index.m3u8
-
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - reality/entretenimento (Bachelor Suomi)
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 
