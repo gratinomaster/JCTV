@@ -1,0 +1,10 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ar:.Al.Jadeed.ae" tvg-name="Al Jadeed" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/al-jadeed-lb.png" group-title="NEWS WORLD",Al Jadeed (Líbano, Beirute, TV aberta)
+http://185.9.2.18/chid_391/mono.m3u8
+
+#EXTINF:-1 tvg-id="mtvhd.lb" tvg-name="MTV Lebanon" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/mtv-lebanon-lb.png" group-title="NEWS WORLD",MTV Lebanon (Líbano, Beirute, TV aberta)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+
+#EXTINF:-1 tvg-id="LBC.ae" tvg-name="LBC International" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/lbc-international-lb.png" group-title="NEWS WORLD",LBC International (Líbano, Beirute, TV aberta)
+http://185.9.2.18/chid_521/index.m3u8
