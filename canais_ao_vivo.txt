@@ -1,65 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 27/12/2026 12:41:45
+Data de extração: 27/12/2026 19:26:51
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 10
-A10
+2. Autoclassificação etária: 12
+A12
 
-Viver Sertanejo
+A Grande Família
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. Pequenas Empresas &amp; Grandes Negócios
+3. GloboNews Especial
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 16
-16
+4. Autoclassificação etária: 12
+A12
 
-O Verão Que Mudou A Minha Vida
+Vai Que Cola
 
-Vestido de Verão
+Vai Que Cola - Méier.Doc - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Brasileiro De Futebol
+5. Ao vivo
 
-Fluminense X Cruzeiro
+Amistoso De Futebol
+
+Jogo Das Celebridades
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Superliga Masculina De Vôlei
+6. Ao vivo
 
-São José X Monte Carmelo
+Jogo Das Celebridades
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Bahia X Athletico-PR
+Bahia X Palmeiras
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 14
-A14
+8. Autoclassificação etária: livre
+AL
 
-Angélica Ao Vivo T2
+Dog House Brasil
 
-Anitta + Maisa + Convidado Surpresa
+Namastê
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: livre
-L
+9. Classificação etária: 14
+14
 
-Tropicaliente
+Belíssima
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Autoclassificação etária: livre
+AL
 
-Malhação Id
-
-Temp. 17 - Ep. 186
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Dia Dos Mortos - Final 1
+Primo Ludovico
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
