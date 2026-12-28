@@ -1,17 +1,17 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" x-tvg-url="https://raw.githubusercontent.com/norbeex34/epg-argentina/main/epg/guia.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://anbustamante.github.io/argentina-epg/epg.xml.gz" cache=500 deinterlace=1 aspect-ratio=16:9
 
-# ARGENTINA — canais verificados em 27/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
-# Testes ffmpeg em 27/12/2026: todos os 67 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes). Removidos em 27/12/2026 por estarem offline e sem alternativa HLS pública funcional verificada: Canal 2 Misiones (Posadas) (Stream open failed) e Canal 34 San Juan (HTTP 403/429 no teste final). Removidos em 26/12/2026 por estarem offline e sem alternativa HLS pública funcional verificada: C5N, LN+, Volver e Canal 7 Jujuy. Cine.AR, América Sports, Canal de la Ciudad, Canal 4 San Juan e teleSUR foram recuperados com novos links/cabeçalhos verificados. Canal 20 Villa María e Canal 7 Bahía Blanca já haviam sido removidos em 25/12/2026 e 24/12/2026, respectivamente. A antiga entrada Canal 4 Posadas foi consolidada em Misiones Cuatro (mesma emissora), mantida com stream verificado e logo atualizado. A antiga entrada Canal 4 Jujuy foi removida porque o stream transmitia o Canal DHE (canaldhe.com), não o Canal 4 Jujuy.
-# Adicionados em 26/12/2026: Canal 12 Misiones (Canal Doce Misiones; stream HLS oficial verificado com User-Agent/Referer, frame e logo oficiais conferidos), Canal 6 Posadas (stream HLS verificado, frame com marca 6 Digital e logo/ícone oficial do noticiasdel6.com) e Canal 7 Santiago del Estero (stream HLS verificado em 720p, logo atual do site oficial canal7.tv). Adicionados em 27/12/2026: Canal 9 Resistencia (N9; stream HLS verificado em 720p, frame com marca N9/Chaco e logo oficial via Wikimedia Commons), San Luis + (Canal 13 San Luis; stream HLS verificado em 720p, frame com ident visual San Luis+ e logo oficial 2024 via Wikimedia Commons), 13 MAX (Corrientes; stream HLS verificado em 1280x704, frame com marca 13 MAX e logo oficial via Wikimedia Commons) e TV Pública Fueguina (Ushuaia; stream HLS verificado em 1080p, frame com programação local de Ushuaia e logo oficial TVPF de tvpublicafueguina.com). Sem EPG público atual com programação de hoje, todos os canais adicionados ficam com tvg-id vazio.
-# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (Chromium, download/XML válido) e por HTTPS (HTTP 200, gzip/XML válido): guia (26–31/12/2026), open-epg (26–29/12/2026) e iptv-epg (26/12/2026–03/01/2027) têm programação em 27/12/2026; a fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os 37 tvg-id preenchidos existem em ao menos uma fonte com programação em 27/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio.
-# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem SVG e sem i.imgur.com; todos conferidos visualmente e por HTTP. Logos dos canais adicionados/atualizados: Canal 6 Posadas (ícone oficial do noticiasdel6.com), Misiones Cuatro (logo 2023 do Wikimedia Commons), Canal 12 Misiones (logo oficial "doce" do site canal12misiones.com), Canal 9 Resistencia (logo oficial 2022 via Wikimedia Commons), San Luis + (logo oficial 2024 via Wikimedia Commons), 13 MAX (logo oficial via Wikimedia Commons), TV Pública Fueguina (ícone oficial TVPF de tvpublicafueguina.com), Canal 7 Santiago del Estero (logo atual HD do site canal7.tv, substituindo a miniatura SVG) e Canal 8 Mar del Plata (ícone oficial "8" de mi8.com.ar, com contraste em fundo escuro). Em 27/12/2026 foram substituídos os logos quebrados de Canal 79 Mar del Plata/Puan, Canal 2 Mar del Plata, Canal 7 Salta e Power Max Radio TV (imagens de perfil oficiais no Facebook) e os logos de baixo contraste de Canal 3 Arroyito (logo2.png oficial do site, fundo azul) e Canal 7 Neuquén (imagem oficial no Facebook, fundo azul). Logos de Cine.AR, Cinecanal, Telemax e Canal 12 Misiones têm texto branco sobre fundo transparente (visíveis em players com tema escuro), conferidos em composição sobre fundo escuro.
+# ARGENTINA — canais verificados em 28/12/2026; TDT/TDA na ordem do line-up nacional (22.1 a 36.3), seguida dos canais nacionais, locais/provinciais e rádios/música.
+# Testes ffmpeg em 28/12/2026: todos os 68 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes). Removido em 28/12/2026 por estar offline e sem alternativa HLS pública funcional verificada: Canal 4 San Juan (HTTP 404; o player do site oficial aponta para a mesma URL indisponível). Removidos em 27/12/2026: Canal 2 Misiones (Posadas) (Stream open failed) e Canal 34 San Juan (HTTP 403/429 no teste final). Removidos em 26/12/2026: C5N, LN+, Volver e Canal 7 Jujuy. Cine.AR, América Sports, Canal de la Ciudad e teleSUR foram recuperados com novos links/cabeçalhos verificados. Net TV passou a usar o endpoint DPS US (unlimited1-us), estável nos testes, pois o endpoint CL anterior apresentava timeouts intermitentes. Canal 20 Villa María e Canal 7 Bahía Blanca já haviam sido removidos em 25/12/2026 e 24/12/2026, respectivamente. A antiga entrada Canal 4 Posadas foi consolidada em Misiones Cuatro (mesma emissora), mantida com stream verificado e logo atualizado. A antiga entrada Canal 4 Jujuy foi removida porque o stream transmitia o Canal DHE (canaldhe.com), não o Canal 4 Jujuy.
+# Adicionados em 26/12/2026: Canal 12 Misiones (Canal Doce Misiones; stream HLS oficial verificado com User-Agent/Referer, frame e logo oficiais conferidos), Canal 6 Posadas (stream HLS verificado, frame com marca 6 Digital e logo/ícone oficial do noticiasdel6.com) e Canal 7 Santiago del Estero (stream HLS verificado em 720p, logo atual do site oficial canal7.tv). Adicionados em 27/12/2026: Canal 9 Resistencia (N9; stream HLS verificado em 720p, frame com marca N9/Chaco e logo oficial via Wikimedia Commons), San Luis + (Canal 13 San Luis; stream HLS verificado em 720p, frame com ident visual San Luis+ e logo oficial 2024 via Wikimedia Commons), 13 MAX (Corrientes; stream HLS verificado em 1280x704, frame com marca 13 MAX e logo oficial via Wikimedia Commons) e TV Pública Fueguina (Ushuaia; stream HLS verificado em 1080p, frame com programação local de Ushuaia e logo oficial TVPF de tvpublicafueguina.com). Adicionados em 28/12/2026: Canal 2 Gualeguay (Gualeguay, Entre Ríos; stream HLS oficial verificado em 1080p, frame com marca Canal 2 e logo oficial do site canal2gualeguay.com.ar) e Canal 4 Esquel (Esquel/Trevelín, Chubut; stream HLS oficial verificado em 720p, frame com marca Canal 4 Esquel-Trevelín e logo oficial do site canal4esquel.com.ar). Sem EPG público atual com programação de hoje, os canais locais adicionados ficam com tvg-id vazio.
+# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (Chromium, fetch/download e XML válido) e por HTTPS (HTTP 200, gzip/XML válido) em 28/12/2026: guia (26–31/12/2026), open-epg (26–29/12/2026) e iptv-epg (26/12/2026–03/01/2027) têm programação em 28/12/2026; a fonte anbustamante.github.io está desatualizada (última programação em 21/12/2026) e foi mantida no cabeçalho. Todos os tvg-id preenchidos existem em ao menos uma fonte com programação em 28/12/2026; canais locais/rádios sem EPG atual público ficaram com tvg-id vazio. Em 28/12/2026 foram corrigidos os tvg-id CineAr.ar (agora CINE.ar, exato no open-epg) e AmericaTV.ar (agora AmericaTV.ar@SD, exato no guia), ambos com programação hoje.
+# Logos: PNG/JPEG/WEBP servidos por HTTPS, sem vetoriais e sem imagens de compartilhamento; todos os 68 logos foram baixados, conferidos por HTTP/ffprobe e conferidos visualmente em 28/12/2026. Logos dos canais adicionados/atualizados em 26–27/12/2026: Canal 6 Posadas (ícone oficial do noticiasdel6.com), Misiones Cuatro (logo 2023 do Wikimedia Commons), Canal 12 Misiones (logo oficial "doce" do site canal12misiones.com), Canal 9 Resistencia (logo oficial 2022 via Wikimedia Commons), San Luis + (logo oficial 2024 via Wikimedia Commons), 13 MAX (logo oficial via Wikimedia Commons), TV Pública Fueguina (ícone oficial TVPF de tvpublicafueguina.com), Canal 7 Santiago del Estero (logo atual HD do site canal7.tv, substituindo a miniatura vetorial) e Canal 8 Mar del Plata (ícone oficial "8" de mi8.com.ar, com contraste em fundo escuro); substituídos os logos quebrados de Canal 79 Mar del Plata/Puan, Canal 2 Mar del Plata, Canal 7 Salta e Power Max Radio TV (imagens de perfil oficiais no Facebook) e os logos de baixo contraste de Canal 3 Arroyito (logo2.png oficial do site, fundo azul) e Canal 7 Neuquén (imagem oficial no Facebook, fundo azul). Logos de Cine.AR, Cinecanal, Telemax, 13 MAX e Canal 12 Misiones têm texto claro/escuro sobre fundo transparente (conferidos em composição sobre fundo escuro). Em 28/12/2026: Canal 2 Gualeguay (logo oficial logoc2gualeguay-x1.png) e Canal 4 Esquel (logo oficial logo-canal-2.png).
 
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/encuentro-ar.png" group-title="ARGENTINA",Encuentro 22.1 - TDA 22.1
 http://45.179.152.42:8000/play/a03a
 
-#EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.AR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-ar-ar.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
+#EXTINF:-1 tvg-id="CINE.ar" tvg-name="Cine.AR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-ar-ar.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
 http://45.179.152.42:8000/play/a003
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-name="TV Pública" tvg-logo="https://www.canal7.com.ar/apple-touch-icon.png" group-title="ARGENTINA",TV Pública 23.1 - TDA 23.1
@@ -49,7 +49,7 @@ https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-name="Net TV" tvg-logo="https://www.canalnet.tv/_templates/globals/img/favicons/icons/icon-512x512.png" group-title="ARGENTINA",Net TV 27.2 - TDA 27.2
-https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/eltrece-ar.png" group-title="ARGENTINA",El Trece 33.1 - TDA 33.1
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
@@ -60,7 +60,7 @@ http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elnueve-ar.png" group-title="ARGENTINA",El Nueve 35.1 - TDA 35.1
 http://38.65.175.84:8000/play/a0ql/index.m3u8
 
-#EXTINF:-1 tvg-id="AmericaTV.ar" tvg-name="America TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-ar.png" group-title="ARGENTINA",América 36.1 - TDA 36.1
+#EXTINF:-1 tvg-id="AmericaTV.ar@SD" tvg-name="America TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-ar.png" group-title="ARGENTINA",América 36.1 - TDA 36.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
@@ -130,12 +130,6 @@ https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Telesol (Canal 5 San Juan)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tls-telesol-ar.png" tvg-id="" group-title="ARGENTINA",Telesol (Canal 5 San Juan)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal 4 San Juan" tvg-logo="https://canal4sanjuan.com.ar/wp-content/uploads/2026/09/LOGO-CANAL-4-COLORES-300x200.png" tvg-id="" group-title="ARGENTINA",Canal 4 San Juan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://canal4sanjuan.com.ar/
-#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36","referer":"https://canal4sanjuan.com.ar/"}
-https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
-
 #EXTINF:-1 tvg-name="San Luis + (Canal 13 San Luis)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/San_Luis_%2B_%28Logo_2024%29.png" tvg-id="" group-title="ARGENTINA",San Luis + (Canal 13 San Luis)
 https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
 
@@ -199,6 +193,9 @@ https://canalsantaferts.argtelemax.workers.dev
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Litoral" tvg-logo="https://9digital.com.ar/wp-content/uploads/2024/03/logo-mi9-3d.png" group-title="ARGENTINA",Canal 9 Litoral
 https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Canal 2 Gualeguay" tvg-logo="https://canal2gualeguay.com.ar/wp-content/uploads/2020/08/logoc2gualeguay-x1.png" tvg-id="" group-title="ARGENTINA",Canal 2 Gualeguay
+https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Vive TV (Rosario)" tvg-logo="https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png" tvg-id="" group-title="ARGENTINA",Vive TV (Rosario)
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 
@@ -216,6 +213,9 @@ https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Pública Fueguina (Ushuaia)" tvg-logo="https://tvpublicafueguina.com/assets/img/favicon.png" group-title="ARGENTINA",TV Pública Fueguina (Ushuaia)
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
+
+#EXTINF:-1 tvg-name="Canal 4 Esquel" tvg-logo="https://canal4esquel.com.ar/wp-content/uploads/2025/05/logo-canal-2.png" tvg-id="" group-title="ARGENTINA",Canal 4 Esquel
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 
 # ===== Radio / Musica / Outros =====
 
