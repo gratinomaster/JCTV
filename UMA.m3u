@@ -4,6 +4,7 @@
 # Adicionados 2 canais FTA de reality/entretenimento com temporadas novas de 2026 no EPG: MTV Sub (Finlândia, Suurmestari: Comeback) e Liv (Finlândia, Remppa vai muutto Suomi).
 # Revalidação em 27/12/2026: bbb.txt conferido — Elita 10 (TV Pink, Sérvia) segue no ar desde 05/09/2026 e Gran Hermano 3 (Chile, nova estreia) está ativo na Chilevisión (TV aberta 11.1) e no GH Chile 24h; nenhum HLS público oficial verificável foi achado para Elita 10/TV Pink (Apollon/Pink exige login) nem para Mix TV Argentina (Kuarzo/Flow 85; "Atrapados" não consta da Mix TV — é transmissão do canal CTRL 24-7 no YouTube e "Atrapados en el acto" está na grade da MTV, já presente). Nada foi inventado. Os 17 links decodificaram vídeo+áudio com FFmpeg; tokens da TVI e TVI Reality renovados via vtoken.iol.pt em 27/12/2026 05:11 UTC (validade 1440 min, ~28/12 05:11 UTC). Logos: todos HTTP 200 raster PNG/JPEG (sem SVG/i.imgur.com); MTV3 passou para o PNG oficial do tv-logos via jsDelivr (Wikimedia retornava HTTP 429). Os 12 tvg-id preenchidos existem no EPG com grade de 27/12/2026; GH Chile 24h e CHV Streaming seguem sem ID real no EPG (vazios, sem invenção). Nova revalidação em 27/12/2026 às 15:20 UTC: tokens da TVI e TVI Reality renovados via services.iol.pt/matrix (validade 1440 min, ~28/12 15:20 UTC); os 17 links seguem decodificando vídeo+áudio com FFprobe/FFmpeg, todos os logos responderam HTTP 200 em PNG raster (sem SVG/i.imgur.com) e os 12 tvg-id reais mantêm grade de 27/12/2026. O sinal 24 horas do Big Brother Suomi existe apenas no MTV Katsomo (login/assinatura) e não foi adicionado; Bigg Boss Kannada 13 tem final hoje (27/12) e Colors Kannada HD permanece sem transmissão de temporada antiga rotulada; nenhuma reprise de temporada antiga foi adicionada.
 # Em 27/12/2026 (2ª atualização — bbb.txt + Beirute): bbb.txt integrado com os nomes reais — "Elita 10" é Zadruga 10: Elita (reality da TV Pink, Sérvia, no ar desde 05/09/2026) e "Chile — Gran Hermano 3 (Nova estreia!)" é o GH Chile 3 da Chilevisión (TV aberta 11.1), com sinal 24h oficial no GH Chile 24h (já presente). Nenhuma reprise de temporada antiga foi adicionada; não há HLS público oficial verificável para o sinal 24h da Elita 10/TV Pink (Apollon/Pink exige login) nem para Big Brother Suomi 24h (MTV Katsomo exige login). Adicionados 3 canais de TV aberta de Beirute, todos com stream FFmpeg, logo raster oficial tv-logos (HTTP 200) e programação de hoje no EPG: Al Jadeed (tvg-id ar:.Al.Jadeed.ae no AE1), MTV Lebanon (tvg-id mtvhd.lb no epg-lb) e LBC International (tvg-id LBC.ae no AE1). Fontes EPG epg-lb (HTTPS, gzip/XML válido) e AE1 (HTTPS, gzip/XML válido) adicionadas ao cabeçalho preservando todas as fontes anteriores. Adicionados também 2 canais FTA de reality/entretenimento com grade de hoje no FI1: Nelonen (Bachelor Suomi) e JIM (Suomen huutokauppakeisari, Kapen keittiökaappaus). Validação final: os 22 links decodificaram vídeo+áudio com FFprobe/FFmpeg; todos os logos responderam HTTP 200 em PNG raster (sem SVG/i.imgur.com); os 17 tvg-id únicos preenchidos existem no EPG com programação de 27/12/2026. GH Chile 24h e CHV Streaming seguem sem ID real no EPG (vazios, sem invenção).
+# Em 28/12/2026: os 3 canais de Beirute (Al Jadeed, MTV Lebanon e LBC International) foram efetivamente inseridos no corpo da lista, com streams HLS verificados em FFprobe/FFmpeg (1080p, vídeo+áudio), logos PNG raster do tv-logos via jsDelivr (HTTP 200, sem SVG/i.imgur.com) e tvg-id reais com grade de 28/12/2026 (ar:.Al.Jadeed.ae e LBC.ae no AE1; mtvhd.lb no epg-lb). Corrigidos os tvg-id reais do Telefe (telefe.ar) e da MTV (mtv.ar), ambos com grade de 28/12/2026 no epg-ar. Adicionados 2 canais FTA chilenos de reality/entretenimento, priorizando TV aberta: TVN (Canal.TVN.(Chile).cl) e Mega (Canal.Mega.(Chile).cl), com grade de 28/12/2026 no CL1, streams FFprobe/FFmpeg OK (1080p, vídeo+áudio) e logos oficiais PNG (HTTP 200). Os 3 canais de Beirute e os 2 novos chilenos passaram em FFprobe; 15 dos 17 links anteriores também decodificaram vídeo+áudio, e os outros 2 (GH Chile 24h e CHV Streaming) responderam HTTP 302/200 no redirector oficial com segmentos .ts HTTP 200 via HTTPS (o ffprobe não concluiu o handshake TLS com o CDN neste ambiente, mas os sinais oficiais estão ativos e foram preservados). Nenhuma reprise de temporada antiga foi adicionada; não há HLS público oficial verificável para o 24h da Elita 10/TV Pink.
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
 https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjcvMjAyNiAzOjIwOjIgUE0maGFzaF92YWx1ZT1LaHh4dkpqU1lFZ01Zb1JVQ25ObDVRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWQ2NjRkYWUtNzIzNS00M2Y3LTk3MTktZDU0MDM3YWQyNjJl
@@ -32,7 +33,7 @@ https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13 Chile" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 Chile (Chile, TV aberta) - reality/entretenimento
 http://186.33.57.100:8000/play/a1yh/index.m3u8
 
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Tz61AgQgLnVqlncp10DGUSosMGVKi_nQy2C95320CeSEh2PNAJEXgk3AObXyzRdl5WfaGWDZ5tT2G4CaWbwovR9Kdou40TtQK2EMAkWgVRcjSg" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano; grade de hoje com MasterChef Celebrity
+#EXTINF:-1 tvg-id="telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano; grade de hoje com MasterChef Celebrity
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada HD (Índia) - Bigg Boss Kannada 13
@@ -53,7 +54,7 @@ https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="Vizion Plus" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/albania/vizion-plus-al.png" group-title="REALITY",Vizion Plus (Albânia, TV aberta) - canal generalista
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 
-#EXTINF:-1 tvg-id="MTV.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
+#EXTINF:-1 tvg-id="mtv.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
 https://streaming.onnethn.com/MTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - reality/entretenimento (Bachelor Suomi)
@@ -61,5 +62,20 @@ https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, TV aberta) - reality/entretenimento (Suomen huutokauppakeisari, Kapen keittiökaappaus)
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
+
+#EXTINF:-1 tvg-id="Canal.TVN.(Chile).cl" tvg-name="TVN" tvg-chno="7.1" tvg-logo="https://www.tvn.cl/tvn/site/artic/20260909/imag/foto_0000000120260909180338/tvn_vertical_180x80.png" group-title="REALITY",TVN (Chile, TV aberta 7.1) - reality/entretenimento
+https://iptv.bitred.cl/tvn/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Mega.(Chile).cl" tvg-name="Mega" tvg-chno="9.1" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/logo-mega-.png" group-title="REALITY",Mega (Chile, TV aberta 9.1) - reality/entretenimento
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ar:.Al.Jadeed.ae" tvg-name="Al Jadeed" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/al-jadeed-lb.png" group-title="NEWS WORLD",Al Jadeed (Líbano, Beirute, TV aberta)
+http://185.9.2.18/chid_391/mono.m3u8
+
+#EXTINF:-1 tvg-id="mtvhd.lb" tvg-name="MTV Lebanon" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/mtv-lebanon-lb.png" group-title="NEWS WORLD",MTV Lebanon (Líbano, Beirute, TV aberta)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+
+#EXTINF:-1 tvg-id="LBC.ae" tvg-name="LBC International" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/lbc-international-lb.png" group-title="NEWS WORLD",LBC International (Líbano, Beirute, TV aberta)
+http://185.9.2.18/chid_521/index.m3u8
 
 
