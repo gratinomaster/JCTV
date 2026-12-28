@@ -1,10 +1,17 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz"
 
+
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
 https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
 
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
 https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
+
+#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3
+http://186.33.57.100:8000/play/a13e/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24 horas da casa)
+https://redirector.rudo.video/hls/ghcl/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026)
 http://186.33.57.100:8000/play/a13e/index.m3u8
@@ -15,64 +22,18 @@ http://181.78.79.131:8000/play/a0r0
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 3) - Gran Hermano 3
 http://181.79.87.130:8000/play/a0cy/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24 horas da casa) - GH Chile 3
-https://redirector.rudo.video/hls/ghcl/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="CHV Streaming" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_73e1b62f02da3d96b9ff20a070b0949e1796518881.png" group-title="REALITY",CHV Streaming (canal oficial Chilevisión/Rudo de eventos/streaming; no teste exibiu CHV Noticias ao vivo)
 https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13 Chile" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 Chile (Chile, TV aberta) - reality/entretenimento
-http://186.33.57.100:8000/play/a1yh/index.m3u8
-
-#EXTINF:-1 tvg-id="telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano; grade de hoje com MasterChef Celebrity
+#EXTINF:-1 tvg-id="telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina) - emissora do Gran Hermano
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada HD (Índia) - Bigg Boss Kannada 13
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.HD.in" tvg-name="Colors HD" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/colors-in.png" group-title="REALITY",Colors HD (Índia) - reality/entretenimento
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother Suomi 2026–2027 (estreia em 27/12/2026)
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia) - Big Brother Suomi 2026–2027
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - reality/entretenimento (Suurmestari: Comeback 2026)
-https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/liv-fi.png" group-title="REALITY",Liv (Finlândia, TV aberta) - reality/entretenimento (Remppa vai muutto Suomi 2026)
-https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
-
-#EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="Vizion Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/albania/vizion-plus-al.png" group-title="REALITY",Vizion Plus (Albânia, TV aberta) - canal generalista
-https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
-
-#EXTINF:-1 tvg-id="mtv.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
-https://streaming.onnethn.com/MTV/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - reality/entretenimento (Bachelor Suomi)
-https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
-
-#EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, TV aberta) - reality/entretenimento (Suomen huutokauppakeisari, Kapen keittiökaappaus)
-https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
-
-#EXTINF:-1 tvg-id="Hero.fi" tvg-name="Hero" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/hero-fi.png" group-title="REALITY",Hero (Finlândia, TV aberta FTA) - reality/entretenimento (MasterChef Australia, The Voice of Finland)
-https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
-
-#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta FTA) - entretenimento/reality (L/over – ikuisesti minun, Maria Kallio)
-https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
-
-#EXTINF:-1 tvg-id="Canal.TVN.(Chile).cl" tvg-name="TVN" tvg-chno="7.1" tvg-logo="https://www.tvn.cl/tvn/site/artic/20260909/imag/foto_0000000120260909180338/tvn_vertical_180x80.png" group-title="REALITY",TVN (Chile, TV aberta 7.1) - reality/entretenimento
-https://iptv.bitred.cl/tvn/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Mega.(Chile).cl" tvg-name="Mega" tvg-chno="9.1" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/logo-mega-.png" group-title="REALITY",Mega (Chile, TV aberta 9.1) - reality/entretenimento
-https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ar:.Al.Jadeed.ae" tvg-name="Al Jadeed" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/al-jadeed-lb.png" group-title="NEWS WORLD",Al Jadeed (Líbano, Beirute, TV aberta)
-http://185.9.2.18/chid_391/mono.m3u8
-
-#EXTINF:-1 tvg-id="mtvhd.lb" tvg-name="MTV Lebanon" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/mtv-lebanon-lb.png" group-title="NEWS WORLD",MTV Lebanon (Líbano, Beirute, TV aberta)
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-
-#EXTINF:-1 tvg-id="LBC.ae" tvg-name="LBC International" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/lbc-international-lb.png" group-title="NEWS WORLD",LBC International (Líbano, Beirute, TV aberta)
-http://185.9.2.18/chid_521/index.m3u8
 
 
