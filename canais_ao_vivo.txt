@@ -1,65 +1,65 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 28/12/2026 10:52:47
+Data de extração: 28/12/2026 21:59:28
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
+2. Autoclassificação etária: 12
+A12
 
-Fantástico
+Lá Na Minha Terra
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Em Ponto
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Humor Multishow
+O Dono Do Lar
 
-Café Bebeto
+O Tênis
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Troca De Passes
+5. Ao vivo
+
+Tá Na Área
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Superliga Masculina De Vôlei
 
-San Francisco 49ers X Los Angeles Chargers
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Corinthians X Vasco
+Remo X Palmeiras
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Santa Ajuda
+Cozinha Prática Com Rita Lobo
 
-Closet, Quarto de Hóspedes e Escritório
+Manjar de Coco
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 14
-14
-
-Belíssima
-   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
-
-10. Classificação etária: livre
+9. Classificação etária: livre
 L
 
-Malhação - Múltipla Escolha
+Tropicaliente
+   URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-Temp. - Ep. 2660
+10. Autoclassificação etária: livre
+AL
+
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Vovó Limpeza
+A Farinha Do Chef
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
