@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz" x-tvg-url="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz"
-
-#EXTM3U url-tvg="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz" x-tvg-url="https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz"
 # NEWS WORLD — feeds oficiais dos EUA e redes internacionais de notícias, revisados em 28/12/2026.
 # Ordem: governo dos EUA (Casa Branca, Capitólio, Pentágono), redes nacionais dos EUA, notícias internacionais, negócios e clima.
 # Em 28/12/2026 a lista foi saneada: de 919 entradas antigas ficaram apenas canais testados e curados, sem duplicatas de URL/canal, sem links HTTP inseguros, sem #EXTINF órfão, sem logos SVG/i.imgur.com/gstatic/Wikimedia SVG e sem tvg-id incompatíveis com o EPG. Todos os 55 links finais decodificaram vídeo com áudio em FFprobe/FFmpeg.
