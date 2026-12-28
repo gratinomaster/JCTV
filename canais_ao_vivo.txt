@@ -1,17 +1,17 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 27/12/2026 19:26:51
+Data de extração: 28/12/2026 00:34:55
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Autoclassificação etária: livre
+AL
 
-A Grande Família
+Domingão Do Huck
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. GloboNews Especial
@@ -22,44 +22,49 @@ A12
 
 Vai Que Cola
 
-Vai Que Cola - Méier.Doc - 4° Temp
+Vai Que Cola - Subúrbio Adventure - 4° Temp
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Autoclassificação etária: livre
+AL
 
-Amistoso De Futebol
+Sessão sportv
 
-Jogo Das Celebridades
+Zico - O Samurai De Quintino
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Ao vivo
+6. Campeonato Brasileiro De Futebol
 
-Jogo Das Celebridades
+Grêmio X Palmeiras
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Bahia X Palmeiras
+Fluminense X Flamengo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Dog House Brasil
+Bem Juntinhos
 
-Namastê
+Esperança
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 14
-14
+9. Classificação etária: 12
+12
 
-Belíssima
+Força Do Querer, A
+
+A Força Do Querer
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: livre
+L
 
-Malhação - 1998
+Malhação - Múltipla Escolha
+
+Temp. - Ep. 2660
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -67,7 +72,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Primo Ludovico
+Os Pais De Berenice
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
