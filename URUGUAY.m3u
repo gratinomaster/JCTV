@@ -36,22 +36,5 @@ https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
 #EXTINF:-1 tvg-id="[VTVMUR].VTV.PLUS.uy" tvg-name="VTV Plus" tvg-logo="https://graph.facebook.com/vtvuruguay/picture?type=large" group-title="URUGUAY - TV Aberta",VTV Plus (Uruguay)
 http://186.33.57.100:8000/play/a1st/index.m3u8
 
-#EXTINF:-1 tvg-id="[TVN].TVN.uy" tvg-name="TVN" tvg-logo="https://dtil.tmsimg.com/assets/s16526_ll_h15_ab.png?w=360&h=270" group-title="URUGUAY - TV Aberta",TVN (Chile, TV aberta)
-https://iptv.bitred.cl/tvn/index.m3u8
 
-#EXTINF:-1 tvg-id="[CAN26SD].Canal.26.uy" tvg-name="Canal 26" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/canal-26-ar.png" group-title="URUGUAY - TV Aberta",Canal 26 (Argentina, TV aberta, notícias)
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1 tvg-id="AMERICA.TV.uy" tvg-name="América TV" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/america-ar.png" group-title="URUGUAY - TV Aberta",América TV (Argentina, TV aberta, Canal 2)
-http://181.115.239.66:8000/play/a00i/index.m3u8
-
-#EXTINF:-1 tvg-id="[CARA].Caracol.TV.Canal.1.uy" tvg-name="Caracol Televisión" tvg-logo="https://caracol-brightspot.s3.us-west-2.amazonaws.com/cf/3b/85a87fa34e7ea6a1e855b5dd19d4/ctv.png" group-title="URUGUAY - TV Aberta",Caracol Televisión (Colômbia, TV aberta, Canal 1)
-http://181.78.21.171:8000/play/a07x/index.m3u8
-
-#EXTINF:-1 tvg-id="LA.RED.uy" tvg-name="La Red" tvg-logo="https://iptv-epg.org/images/-fj9SLlX9-HlWIE_f4xvGFc3sZDo4G4DECdxCvWSyRPTl9mavQcWnnsRRvux5ylYDqjmgFlZlC3zsj4cl1vz-zqQ_U1TCq90KxBrB90" group-title="URUGUAY - TV Aberta",La Red (Chile, TV aberta)
-https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
-
-#EXTINF:-1 tvg-id="TV.PUBLICA.uy" tvg-name="TV Pública" tvg-logo="https://www.canal7.com.ar/apple-touch-icon.png" group-title="URUGUAY - TV Aberta",TV Pública (Argentina, TV aberta, Canal 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
-#EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
-https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_480p.m3u8
