@@ -1,4 +1,5 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz"
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz"
+# Em 28/12/2026 (atualização Cuba + FTA): removido o sinal alternativo 1 da Chilevisión (http://45.162.193.35/CHILEVISION/index.m3u8) por timeout persistente; os demais sinais da Chilevisión seguem verificados. Adicionados 3 canais de TV de Cuba com sinal oficial Teveo (referrer/UA via #EXTVLCOPT) e grade de 28/12/2026 no novo EPG epg-cu (HTTPS, gzip/XML válido; preservadas todas as fontes anteriores): Cubavisión (cubavision.cu), Canal Caribe (sem ID real no EPG, campo vazio) e Cubavisión Internacional (cubavisioninternacional.cu). Adicionados 2 canais FTA finlandeses de reality/entretenimento com grade de 28/12/2026 no FI1 e logos PNG raster: Hero (Hero.fi; MasterChef Australia, The Voice of Finland) e MTV Ava (MTV.Ava.fi; L/over – ikuisesti minun, Maria Kallio). Revalidação em 28/12/2026 às 15:46 UTC: tokens da TVI e TVI Reality renovados via vtoken.iol.pt/matrix (validade 1440 min, ~29/12 15:46 UTC); streams novos e existentes testados com FFprobe/FFmpeg (vídeo+áudio), exceto GH Chile 24h e CHV Streaming, que responderam HTTP 302/200 no redirector oficial e seguem ativos via HTTPS (handshake TLS do CDN não conclui neste ambiente). Logos novos e existentes HTTP 200 em PNG/JPEG raster (sem SVG/i.imgur.com); o logo do Vizion Plus foi trocado para raw.githubusercontent.com (o jsDelivr retornava 403). bbb.txt conferido: Elita 10/TV Pink segue sem HLS público oficial (Apollon exige login) e GH Chile 3 permanece na Chilevisión e no GH Chile 24h; nenhuma reprise de temporada antiga adicionada.
 # Em 26/12/2026: bbb.txt — Elita 10 (TV Pink, Sérvia) está no ar desde 05/09/2026, mas segue sem HLS público e sem ID EPG verificáveis (Apollon/Pink exige login); Chile — Gran Hermano 3 (nova estreia) está ativo na Chilevisión (11.1) e no GH Chile 24h.
 # Mix TV Argentina (Kuarzo, Flow 85; "Atrapados" é do canal CTRL 24-7 no YouTube, não da Mix TV) segue sem HLS público e sem ID EPG verificáveis. Revalidação em 26/12/2026: links decodificaram vídeo+áudio com FFprobe, logos em PNG/JPEG 200 (tv-logos via jsDelivr) e IDs reais do EPG com grade de 26/12/2026.
 # Adicionados 2 canais FTA de reality/entretenimento com temporadas novas de 2026 no EPG: MTV Sub (Finlândia, Suurmestari: Comeback) e Liv (Finlândia, Remppa vai muutto Suomi).
@@ -7,16 +8,13 @@
 # Em 28/12/2026: os 3 canais de Beirute (Al Jadeed, MTV Lebanon e LBC International) foram efetivamente inseridos no corpo da lista, com streams HLS verificados em FFprobe/FFmpeg (1080p, vídeo+áudio), logos PNG raster do tv-logos via jsDelivr (HTTP 200, sem SVG/i.imgur.com) e tvg-id reais com grade de 28/12/2026 (ar:.Al.Jadeed.ae e LBC.ae no AE1; mtvhd.lb no epg-lb). Corrigidos os tvg-id reais do Telefe (telefe.ar) e da MTV (mtv.ar), ambos com grade de 28/12/2026 no epg-ar. Adicionados 2 canais FTA chilenos de reality/entretenimento, priorizando TV aberta: TVN (Canal.TVN.(Chile).cl) e Mega (Canal.Mega.(Chile).cl), com grade de 28/12/2026 no CL1, streams FFprobe/FFmpeg OK (1080p, vídeo+áudio) e logos oficiais PNG (HTTP 200). Os 3 canais de Beirute e os 2 novos chilenos passaram em FFprobe; 15 dos 17 links anteriores também decodificaram vídeo+áudio, e os outros 2 (GH Chile 24h e CHV Streaming) responderam HTTP 302/200 no redirector oficial com segmentos .ts HTTP 200 via HTTPS (o ffprobe não concluiu o handshake TLS com o CDN neste ambiente, mas os sinais oficiais estão ativos e foram preservados). Nenhuma reprise de temporada antiga foi adicionada; não há HLS público oficial verificável para o 24h da Elita 10/TV Pink.
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
-https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjcvMjAyNiAzOjIwOjIgUE0maGFzaF92YWx1ZT1LaHh4dkpqU1lFZ01Zb1JVQ25ObDVRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWQ2NjRkYWUtNzIzNS00M2Y3LTk3MTktZDU0MDM3YWQyNjJl
+https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
 
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
-https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjcvMjAyNiAzOjIwOjIgUE0maGFzaF92YWx1ZT1LaHh4dkpqU1lFZ01Zb1JVQ25ObDVRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWQ2NjRkYWUtNzIzNS00M2Y3LTk3MTktZDU0MDM3YWQyNjJl
+https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026)
 http://186.33.57.100:8000/play/a13e/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 1) - Gran Hermano 3
-http://45.162.193.35/CHILEVISION/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 2, MPEG-TS direto) - Gran Hermano 3
 http://181.78.79.131:8000/play/a0r0
@@ -51,7 +49,7 @@ https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/liv-fi.png" group-title="REALITY",Liv (Finlândia, TV aberta) - reality/entretenimento (Remppa vai muutto Suomi 2026)
 https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="Vizion Plus" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/albania/vizion-plus-al.png" group-title="REALITY",Vizion Plus (Albânia, TV aberta) - canal generalista
+#EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="Vizion Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/albania/vizion-plus-al.png" group-title="REALITY",Vizion Plus (Albânia, TV aberta) - canal generalista
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 
 #EXTINF:-1 tvg-id="mtv.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
@@ -63,11 +61,32 @@ https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, TV aberta) - reality/entretenimento (Suomen huutokauppakeisari, Kapen keittiökaappaus)
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
 
+#EXTINF:-1 tvg-id="Hero.fi" tvg-name="Hero" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/hero-fi.png" group-title="REALITY",Hero (Finlândia, TV aberta FTA) - reality/entretenimento (MasterChef Australia, The Voice of Finland)
+https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
+
+#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta FTA) - entretenimento/reality (L/over – ikuisesti minun, Maria Kallio)
+https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
+
 #EXTINF:-1 tvg-id="Canal.TVN.(Chile).cl" tvg-name="TVN" tvg-chno="7.1" tvg-logo="https://www.tvn.cl/tvn/site/artic/20260909/imag/foto_0000000120260909180338/tvn_vertical_180x80.png" group-title="REALITY",TVN (Chile, TV aberta 7.1) - reality/entretenimento
 https://iptv.bitred.cl/tvn/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Mega.(Chile).cl" tvg-name="Mega" tvg-chno="9.1" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/logo-mega-.png" group-title="REALITY",Mega (Chile, TV aberta 9.1) - reality/entretenimento
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="cubavision.cu" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="REALITY",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
+#EXTVLCOPT:http-referrer=https://teveo.cu/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Canal Caribe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Canal_Caribe2023.svg/500px-Canal_Caribe2023.svg.png" group-title="REALITY",Canal Caribe (Cuba, TV aberta, canal informativo) - sinal oficial Teveo
+#EXTVLCOPT:http-referrer=https://teveo.cu/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="cubavisioninternacional.cu" tvg-name="Cubavisión Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cvinternacional.png" group-title="REALITY",Cubavisión Internacional (Cuba, sinal internacional) - sinal oficial Teveo
+#EXTVLCOPT:http-referrer=https://teveo.cu/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ar:.Al.Jadeed.ae" tvg-name="Al Jadeed" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/lebanon/al-jadeed-lb.png" group-title="NEWS WORLD",Al Jadeed (Líbano, Beirute, TV aberta)
 http://185.9.2.18/chid_391/mono.m3u8
