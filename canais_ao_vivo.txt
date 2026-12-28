@@ -1,7 +1,7 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 28/12/2026 00:34:55
+Data de extração: 28/12/2026 10:52:47
 Total de canais: 13
 ================================================================================
 
@@ -11,52 +11,47 @@ Total de canais: 13
 2. Autoclassificação etária: livre
 AL
 
-Domingão Do Huck
+Fantástico
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Especial
+3. Ao vivo
+
+GloboNews Em Ponto
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
-A12
+4. Classificação etária: 12
+12
 
-Vai Que Cola
+Humor Multishow
 
-Vai Que Cola - Subúrbio Adventure - 4° Temp
+Café Bebeto
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Autoclassificação etária: livre
-AL
-
-Sessão sportv
-
-Zico - O Samurai De Quintino
+5. Troca De Passes
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Campeonato Brasileiro De Futebol
+6. Nfl
 
-Grêmio X Palmeiras
+San Francisco 49ers X Los Angeles Chargers
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Fluminense X Flamengo
+Corinthians X Vasco
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Bem Juntinhos
+Santa Ajuda
 
-Esperança
+Closet, Quarto de Hóspedes e Escritório
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 12
-12
+9. Classificação etária: 14
+14
 
-Força Do Querer, A
-
-A Força Do Querer
+Belíssima
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: livre
@@ -72,7 +67,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Os Pais De Berenice
+Vovó Limpeza
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
