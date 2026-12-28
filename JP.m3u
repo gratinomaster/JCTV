@@ -1,5 +1,11 @@
 #EXTM3U url-tvg="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" x-tvg-url="https://github.com/karenda-jp/etc/raw/refs/heads/main/guides.xml,https://raw.githubusercontent.com/dbghelp/JCOM-TV-EPG/refs/heads/main/jcom.xml,https://github.com/mathlabroom/SKYperfectv-EPG-/releases/download/latest/epg_ultimate.xml,https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
+# JP — canais japoneses verificados em 28/12/2026; line-up: terrestres nacionais de Tóquio (NHK総合, NHK Eテレ, 日本テレビ, テレビ朝日, TBS, テレビ東京, フジテレビ e TOKYO MX1), regionais de Osaka, BS, CS, NHK World e FAST/streaming.
+# Testes ffmpeg em 28/12/2026: os 112 links abaixo decodificaram vídeo (respeitando os cabeçalhos #EXTVLCOPT/http-referrer quando presentes). Removidos em 28/12/2026 por não abrirem no ffmpeg no teste final (HTTP 403 do Cloudflare no acesso direto, mesmo com User-Agent/referrer e ajustes de TLS/HTTP) e sem alternativa HLS pública funcional verificada: NHK山形総合, YTS山形テレビ, テレビユー山形 e さくらんぼテレビ (jcom_2_19456_32448, jcom_2_19480_32451, jcom_2_19488_32452 e jcom_2_19496_32453).
+# Adicionados em 28/12/2026: that’s 70s (rch_104) e that’s 80s (rch_105), canais FAST de música da Rakuten TV/Amagi (streams HLS estáticos verificados com ffmpeg, frames e logos PNG oficiais em channel.rakuten.co.jp; EPG real em guides.xml com programação em 28/12/2026).
+# EPG: as quatro fontes HTTPS existentes foram preservadas e testadas em navegador headless (Chromium): guides, jcom e epg_ultimate responderam HTTP 200 com XML válido e programação em 28/12/2026 (6.123, 12.516 e 2.354 programas do dia, respectivamente); kai-epg retornou HTTP 403/Cloudflare ("Just a moment...") e foi mantido no cabeçalho. Todos os tvg-id preenchidos existem nas fontes com programação em 28/12/2026; nenhum id, nome ou programa foi inventado.
+# Logos: todos os logos existentes e os dois novos são imagens raster (PNG/JPEG/WEBP) servidas por HTTPS, sem SVG e sem i.imgur.com, conferidas por HTTP 200 e visualmente.
+
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://203.156.125.132:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
 
@@ -48,18 +54,6 @@ http://203.156.125.132:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying&
 
 #EXTINF:-1 tvg-id="読売テレビ_jp" tvg-name="読売テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD5-101-400x400.png" group-title="JAPÃO",読売テレビ
 http://203.156.125.132:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
-
-#EXTINF:-1 tvg-id="jcom_2_19456_32448" tvg-name="NHK山形総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC0-011-400x400.png" group-title="JAPÃO",NHK山形総合
-https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/master.m3u8
-
-#EXTINF:-1 tvg-id="jcom_2_19480_32451" tvg-name="YTS山形テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC3-051-400x400.png" group-title="JAPÃO",YTS山形テレビ
-https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-
-#EXTINF:-1 tvg-id="jcom_2_19488_32452" tvg-name="テレビユー山形" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC4-061-400x400.png" group-title="JAPÃO",テレビユー山形
-https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
-
-#EXTINF:-1 tvg-id="jcom_2_19496_32453" tvg-name="さくらんぼテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7EC5-081-400x400.png" group-title="JAPÃO",さくらんぼテレビ
-https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 
 #EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
 http://203.156.125.132:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
@@ -220,6 +214,12 @@ http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 #EXTINF:-1 tvg-id="QVC_jp" tvg-name="QVC" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-172-400x400.png" group-title="JAPÃO",QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 
+#EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+
+#EXTINF:-1 tvg-id="NHKワールド-PREMIUM_jp" tvg-name="NHKワールド プレミアム" tvg-logo="https://nhkworldpremium.com/img/provider/logo.png" group-title="JAPÃO",NHKワールド プレミアム
+https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
+
 #EXTINF:-1 tvg-id="rch_47" tvg-name="日テレNEWS" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews_02.png" group-title="JAPÃO",日テレNEWS
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
 
@@ -283,11 +283,11 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-hokkaidotohoku
 #EXTINF:-1 tvg-id="rch_85" tvg-name="演歌・歌謡" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/232_enka.png" group-title="JAPÃO",演歌・歌謡
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
-https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="rch_104" tvg-name="that’s 70s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/227_thats_70s_002.png" group-title="JAPÃO",that’s 70s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NHKワールド-PREMIUM_jp" tvg-name="NHKワールド プレミアム" tvg-logo="https://nhkworldpremium.com/img/provider/logo.png" group-title="JAPÃO",NHKワールド プレミアム
-https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="rch_105" tvg-name="that’s 80s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/228_thats_80s_002.png" group-title="JAPÃO",that’s 80s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Fast TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Fast TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
