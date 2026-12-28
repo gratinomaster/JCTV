@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="cubavision.cu" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="REALITY",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
+#EXTINF:-1 tvg-id="cubavision.cu" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Canal Caribe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Canal_Caribe2023.svg/500px-Canal_Caribe2023.svg.png" group-title="REALITY",Canal Caribe (Cuba, TV aberta, canal informativo) - sinal oficial Teveo
+#EXTINF:-1 tvg-id="" tvg-name="Canal Caribe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Canal_Caribe2023.svg/500px-Canal_Caribe2023.svg.png" group-title="CUBA",Canal Caribe (Cuba, TV aberta, canal informativo) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="cubavisioninternacional.cu" tvg-name="Cubavisión Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cvinternacional.png" group-title="REALITY",Cubavisión Internacional (Cuba, sinal internacional) - sinal oficial Teveo
+#EXTINF:-1 tvg-id="cubavisioninternacional.cu" tvg-name="Cubavisión Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cvinternacional.png" group-title="CUBA",Cubavisión Internacional (Cuba, sinal internacional) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
