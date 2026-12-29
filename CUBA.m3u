@@ -1,15 +1,23 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="cubavision.cu" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz"
+# Canais de Cuba revalidados em 29/12/2026; IDs de EPG somente quando compatíveis com o PT1 (Cubavisión Internacional), os demais ficam vazios para não inventar identificadores.
+
+#EXTINF:-1 tvg-id="" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Canal Caribe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Canal_Caribe2023.svg/500px-Canal_Caribe2023.svg.png" group-title="CUBA",Canal Caribe (Cuba, TV aberta, canal informativo) - sinal oficial Teveo
+#EXTINF:-1 tvg-id="" tvg-name="Canal Caribe" tvg-logo="https://cdn.teveo.cu/media/live/video/poster-HD-j8tjRPYZt2gkQQXt.jpg" group-title="CUBA",Canal Caribe (Cuba, TV aberta, canal informativo) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="cubavisioninternacional.cu" tvg-name="Cubavisión Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cvinternacional.png" group-title="CUBA",Cubavisión Internacional (Cuba, sinal internacional) - sinal oficial Teveo
+#EXTINF:-1 tvg-id="Cubavisión.Internacional.pt" tvg-name="Cubavisión Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cvinternacional.png" group-title="CUBA",Cubavisión Internacional (Cuba, sinal internacional) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Prensa Latina TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/LOGO_PRENSA_LATINA.png" group-title="CUBA",Prensa Latina TV (Cuba, canal informativo)
+https://eu1.servers10.com:8081/8192/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Radio y Televisión Martí" tvg-logo="https://www.martinoticias.com/Content/responsive/OCB/es-CU/img/logo-print_color.png?cb=244" group-title="CUBA",Radio y Televisión Martí (Cuba, canal informativo internacional)
+https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
