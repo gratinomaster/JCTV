@@ -1,5 +1,9 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz"
-# Canais de Cuba revalidados em 29/12/2026; IDs de EPG somente quando compatíveis com o PT1 (Cubavisión Internacional), os demais ficam vazios para não inventar identificadores.
+# Canais de Cuba revalidados em 29/12/2026 com testes FFmpeg; EPG PT1 preservado, com ID real somente em Cubavisión Internacional (Cubavisión.Internacional.pt, com programação de hoje).
+# 3 sinais oficiais Teveo (Cubavisión, Canal Caribe e Cubavisión Internacional) e 2 canais informativos internacionais (Prensa Latina TV e Radio y Televisión Martí), todos verificados.
+# Multivisión e Tele Rebelde constam no catálogo Teveo, mas os HLS oficiais retornaram 403/geobloqueio fora de Cuba em 29/12/2026; não foram incluídos para não deixar entradas mortas.
+# Os demais canais ficam com tvg-id vazio por falta de EPG real compatível com o PT1; nenhum ID foi inventado.
+# Fontes: https://teveo.cu/live/video/G9bkUAyaJDwyJh5S ; https://teveo.cu/live/video/d8wmFxA7rPfyctms ; https://teveo.cu/live/video/AKDdWvMTYzfsfnNJ ; https://eu1.servers10.com:8081/8192/index.m3u8 ; https://www.martinoticias.com/ ; https://epgshare01.online/
 
 #EXTINF:-1 tvg-id="" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/

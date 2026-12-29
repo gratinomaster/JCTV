@@ -1,41 +1,39 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz"
-# bbb.txt (29/12/2026): Elita 10 é Zadruga 10: Elita (TV Pink 10, Sérvia), no ar desde 05/09/2026; sem HLS público oficial verificável (Apollon/Pink exige login), então nenhum link ou ID foi inventado. Chile — Gran Hermano 3 (estreia em 15/12/2026) está coberto pela Chilevisión (TV aberta 11.1) e pelo Gran Hermano Chile 24h.
-# Cuba: 3 canais com sinais oficiais Teveo verificados; IDs só quando há EPG real compatível (Cubavisión Internacional no PT1). Nenhuma reprise de temporada antiga foi incluída.
+# UMA — Big Brother / Gran Hermano e canais de Cuba; revalidado em 29/12/2026 com testes FFmpeg.
+# bbb.txt (29/12/2026): Elita 10 é Zadruga 10: Elita (TV Pink 10, Sérvia), no ar desde 05/09/2026; sem HLS público oficial verificável (Apollon/Pink exige login), então nenhum link ou ID foi inventado.
+# Chile: Gran Hermano 3 estreou em 15/12/2026 na Chilevisión (TV aberta 11.1) e tem sinal oficial 24h da casa no Gran Hermano Chile 24h.
+# Sem reprises de temporadas encerradas: os canais indianos sem Bigg Boss em exibição em 29/12/2026 foram removidos; a fonte IN4 do cabeçalho foi preservada por regra.
+# Portugal: Big Brother All Stars na TVI (TDT 4) e sinal 24h da casa na TVI Reality (até 31/12/2026); EPG PT1 confere a programação de hoje.
+# Finlândia: MTV3, MTV Sub e MTV Ava (TV aberta) exibem Big Brother Suomi; o EPG FI1 confere a programação de hoje nos três canais.
+# Cuba (3 canais): Cubavisión, Canal Caribe e Cubavisión Internacional, com sinais oficiais Teveo verificados; só Cubavisión Internacional tem ID real compatível no EPG PT1.
+# As 12 fontes de EPG do cabeçalho foram preservadas; epg-cu.xml.gz e epg-lb.xml.gz seguem 404 na origem e não são usados em nenhum tvg-id.
+# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://github.com/thomraider12/canaistvpt ; https://www.chilevision.cl/ ; https://redirector.rudo.video/ ; https://telefe.com/ ; https://www.mtv.fi/ ; https://www.mtvkaista.fi/ ; https://teveo.cu/live/video/G9bkUAyaJDwyJh5S ; https://teveo.cu/live/video/d8wmFxA7rPfyctms ; https://teveo.cu/live/video/AKDdWvMTYzfsfnNJ ; https://epgshare01.online/
 
-#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
-https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (até 31/12/2026)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 
-#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
-https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjgvMjAyNiAzOjQ2OjA3IFBNJmhhc2hfdmFsdWU9UlM2RnF1YXlRVGgzcmV6TUFEZFZEdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTY1YjE0ZWI1LTk5ZTUtNDFiNC1hODcwLTY4NjBlOGJiMDgyMQ==
+#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24h da casa (até 31/12/2026)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (estreou em 15/12/2026)
+#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (desde 15/12/2026)
 http://186.33.57.100:8000/play/a13e/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24 horas da casa) - Gran Hermano 3
+#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24h da casa) - Gran Hermano 3
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="CHV Streaming" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_73e1b62f02da3d96b9ff20a070b0949e1796518881.png" group-title="REALITY",CHV Streaming (canal oficial Chilevisión/Rudo de eventos/streaming; no teste exibiu CHV Noticias ao vivo)
+#EXTINF:-1 tvg-id="" tvg-name="CHV Streaming" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_73e1b62f02da3d96b9ff20a070b0949e1796518881.png" group-title="REALITY",CHV Streaming (Chilevisión/Rudo, sinal oficial de eventos e streaming; sem grade própria no EPG)
 https://redirector.rudo.video/hls/chveventos2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 2, MPEG-TS direto) - Gran Hermano 3
-http://181.78.79.131:8000/play/a0r0
-
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1, sinal alternativo 3) - Gran Hermano 3
-http://181.79.87.130:8000/play/a0cy/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina) - emissora do Gran Hermano
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.KANNADA.HD.in" tvg-name="Colors Kannada HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="REALITY",Colors Kannada HD (Índia) - canal generalista de entretenimento
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother Suomi 2026–2027
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta) - Big Brother Suomi (em exibição em 29/12/2026)
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - entretenimento e reality
+#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta) - Big Brother Suomi (em exibição em 29/12/2026)
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta) - entretenimento e reality
+#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta) - Big Brother Suomi (em exibição em 29/12/2026)
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="" tvg-name="Cubavisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cubavisi%C3%B3n.png" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
