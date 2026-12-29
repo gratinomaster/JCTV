@@ -1,71 +1,67 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 29/12/2026 14:47:33
+Data de extração: 29/12/2026 21:45:25
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 14
+A14
 
-Autoclassificação etária: 10
-A10
+Vale a Pena Ver De Novo: A Dona do Pedaço
 
-Encontro Com Patrícia Poeta
+A Dona do Pedaço
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Conexão GloboNews
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Tô De Graça
+O Dono Do Lar
 
-Meu Peito Tá Capenga
+Lavou Tá Novo
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Redação sportv
+Tá Na Área
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Copa Intercontinental Da FIFA 2026™
+6. Nfl
 
-Palmeiras X Toluca (Mex) - Quartas De Final - Doha, Catar
+New York Giants X Seattle Seahawks
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Remo X São Paulo
+Chapecoense X Flamengo
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: livre
+AL
 
-Food Truck - A Batalha
+Cozinha Prática Com Rita Lobo
 
-Comida Japonesa
+Lasanha de Bacalhau
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Classificação etária: livre
+L
 
-Escolha Do Público (Batalha De Novelas)
-
-O Cravo E A Rosa
+Tropicaliente
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Autoclassificação etária: livre
+AL
 
-Malhação Id
-
-Temp. 17 - Ep. 192
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -73,7 +69,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-A Febre
+Prima Petúnia
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
