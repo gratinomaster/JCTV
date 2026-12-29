@@ -1,37 +1,97 @@
 #EXTM3U
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261228105118e233t0492.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261228205118e362t0343.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Sociedade Civil de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16075/p16075_1_20261228161004e194t1423d_lo.mp4,/h264/512x384/p16075/p16075_1_20261228161004e194t1423d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Jornal 2 de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261228220729e355t4481.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",24 Horas de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261228000000e356t9193.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Madeira Global Episódio 7 - de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16432/p16432_1_20261228222147e007t8200.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Conversas com Ciência de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16228/p16228_1_20261228220748et8661.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal Madeira de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/telejmadeira/tjmadeira_1_20261228213146e360t6018.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261228211948et7133.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 21 de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261228220141e356t9509.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Meteorologia Açores de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16231/p16231_1_20261228205945et6802.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Jornal d´ África de 28 dez 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16533/p16533_1_20261228200141e196t9740.mp4,.urlset/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informatiu-balear/01785479643225.png" group-title="VOD",Informatiu Balear 2 - 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SBALCOM/mp4/7/3/1798469508237.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376490
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 14/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/1/4/1797350616141.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17359058
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 15/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/7/9/1797351897597.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17359070
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 16/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/2/3/1797434121732.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360873
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 17/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/8/5/1797519243158.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364674
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 18/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/9/7/1797606583279.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366494
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/8/7/1797865671478.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369492
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 22/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/6/1/1797951323316.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17371134
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 24/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/3/6/1798120488663.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17373931
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 1 – 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/1/2/1798469492021.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376513
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 – 15/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/8/0/1797351978108.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17359068
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 – 21/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/6/9/1797865770296.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17369488
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –14/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/2/3/1797260103532.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17357157
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –16/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/4/2/1797434232024.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17360869
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –17/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/5/2/1797519415225.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17364669
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –18/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/2/6/1797606797062.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17366492
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –22/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/2/4/1797951451242.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17371129
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –23/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/0/9/1798039526590.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17372605
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –24/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/4/1/1798124162014.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17373927
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/3/6/1798469660363.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376505
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-de-madrid/01795092083240.png" group-title="VOD",Informativo Madrid 2 –29/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SINMA01/mp4/6/9/1798555916996.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377736
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/informativo-telerioja/1679482206433.png" group-title="VOD",Informativo Telerioja 2 - 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SRIOCOM/mp4/5/6/1798469706665.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376511
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu/01786954920413.png" group-title="VOD",L'Informatiu 2 - 29/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_CINFTIU/mp4/9/4/1798556591949.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377800
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana/01780316327485.png" group-title="VOD",L'Informatiu Comunitat Valenciana 2 - 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SVALCOM/mp4/6/7/1798472505576.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376746
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Amiga, no me sueltes
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/8/2/1793716835128.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17297977
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Autocuidado: ¿Quién puede permitírselo?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/5/4/1792505225845.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17274715
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Hogar, ¿dulce hogar?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/6/2/1797434578426.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376615
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",La "buena" educación
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/9/2/1797333637129.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17358866
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Mi cuerpo, ¿tu opinión?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/6/1/1795533851116.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17328504
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Nacer rico, 'nepo babies' y meritocracia
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/7/5/1796132496457.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17339170
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Prevenir y curar: la sanidad en juego
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/4/2/1794232092724.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17306579
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",Vivienda: ¿Derecho o negocio?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/9/0/1793024382909.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17264658
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",¿Cuánto dura el fin del mundo?
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/2/8/1793120329882.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17285721
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/no-solo-debate/01791534780674.png" group-title="VOD",¿Protestar sin molestar? Huelga y activismo
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/SHO_NOSENT/mp4/3/3/1796126875433.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17308476
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-andalucia/1635232485325.png" group-title="VOD",Noticias de Andalucía 2 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SANDA01/mp4/3/5/1798556333053.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377780
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-aragon/1678710080436.png" group-title="VOD",Noticias Aragón 2 29/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SARGO01/mp4/2/4/1798556126242.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377759
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-de-castilla-y-leon/01785480143747.png" group-title="VOD",Noticias Castilla y León 2
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCYLCOM/mp4/4/6/1798469659964.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376503
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-de-castilla-la-mancha/1665475460825.png" group-title="VOD",Noticias de Castilla-La Mancha 2 - 29/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCAST01/mp4/5/5/1798556159055.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377765
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-de-extremadura/1681210914402.png" group-title="VOD",Noticias de Extremadura 2 - 29/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SEXTR01/mp4/3/8/1798556108183.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377756
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/noticias-region-de-murcia/01795072653999.png" group-title="VOD",Noticias Murcia 2 - 28/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SMURC01/mp4/7/4/1798470877947.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376587
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/panorama-regional/01795012532368.png" group-title="VOD",Panorama Regional 2 - 28/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SASTCOM/mp4/1/4/1798473361441.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376711
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecanarias/01796032558738.png" group-title="VOD",Telecanarias - 27/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCANCOM/mp4/4/2/1798377799424.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17375316
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telecantabria/1681384487784.png" group-title="VOD",TeleCantabria 2 - 28/12/26
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SCNTCOM/mp4/5/0/1798469686705.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376509
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telediario-1/01756711292534.png" group-title="VOD",Chile, un año del terremoto
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_STDINTE/mp4/7/7/0000000011877.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=1031335
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenavarra/1678776912635.png" group-title="VOD",Telenavarra 2 - 28/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SNAVCOM/mp4/9/8/1798469465689.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376507
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telenorte-pais-vasco/01770105285878.png" group-title="VOD",Telenorte 2 País Vasco - 28/12/2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SPVACOM/mp4/0/0/1798469694200.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376515
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/telexornal-galicia/1635232210015.png" group-title="VOD",Telexornal Galicia 2 29-12-2026
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SGALCOM/mp4/6/5/1798556280756.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17377782
+#EXTINF:-1 tvg-logo="https://img.rtve.es/imagenes/voleibol/1606824857108.png" group-title="VOD",El recital de Farahani al saque, clave en la cuarta Supercopa seguida para el Guaguas
+https://rtvehlsvodlote7.rtve.es/mediavodv2/resources/TE_SVOLYBO/mp4/2/3/1798486986032.mp4/video.m3u8?hls_no_audio_only=true&hls_client_manifest_version=3&idasset=17376984
