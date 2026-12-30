@@ -1,5 +1,7 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz"
 # Elita 10 (Zadruga 10: Elita, TV Pink 10, Sérvia, no ar desde 05/09/2026): sem sinal HLS público verificado em 30/12/2026; não incluído para não inventar link.
+# Gran Hermano Uruguay 24/7: sinal oficial da casa incorporado na página oficial do Canal 10 (canal10.com.uy), testado com FFmpeg em 30/12/2026; fica com tvg-id vazio por não haver EPG real compatível.
+# Nelonen (Finlândia, TV aberta): reality/entretenimento, testado com FFmpeg em 30/12/2026 e associado ao ID real Nelonen.fi (programação de hoje no EPG FI1).
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (até 31/12/2026)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
@@ -12,6 +14,9 @@ http://186.33.57.100:8000/play/a13e/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24h da casa) - Gran Hermano 3
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://www.canal10.com.uy/css-custom/229/images/gh-gran-hermano-uruguay.png" group-title="REALITY",Gran Hermano Uruguay 24/7 (Canal 10, sinal oficial 24h da casa) - Gran Hermano Uruguay
+https://cdnw1.zetatv.com.uy/vod_cache/_definst_/vod_cache/amlst:94/348300/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina) - emissora do Gran Hermano
 http://200.115.120.1:8000/play/ca016/index.m3u8
@@ -30,4 +35,7 @@ https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="Hero.fi" tvg-name="Hero" tvg-chno="14" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/hero-fi.png" group-title="REALITY",Hero (Finlândia, TV aberta 14) - MasterChef Australia e Paratiisihotelli Ruotsi 2.0 (em exibição em 30/12/2026)
 https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
+
+#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta) - reality/entretenimento (em exibição em 30/12/2026)
+https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 
