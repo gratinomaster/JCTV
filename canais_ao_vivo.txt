@@ -1,69 +1,69 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 30/12/2026 13:42:16
+Data de extração: 30/12/2026 21:03:29
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: livre
-AL
+2. Autoclassificação etária: 14
+A14
 
-Bom Dia Brasil
+Vale a Pena Ver De Novo: A Dona do Pedaço
+
+A Dona do Pedaço
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews Radar
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 10
-10
+4. Autoclassificação etária: 12
+A12
 
-Chaves
+Top Tvz
 
-Os Toureadores
+Olivia Dean - Man I Need
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Ao vivo
 
-Redação sportv
+Tá Na Área
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
 6. Nfl
 
-New York Giants X Seattle Seahawks
+Tennessee Titans X Las Vegas Raiders
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Vitória X Botafogo
+Internacional X Atlético-MG
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Mais Cor, Por Favor!
+Tempero De Família
 
-Festa de Final de Ano das Blogueiras
+Brasileirinho
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
 9. Autoclassificação etária: 14
 A14
 
-Deha - Entre O Bem E O Mal
+Maria Mercedes
 
-Capítulo 20
+Capítulo 62
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2664
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Classificação etária: livre
@@ -71,7 +71,7 @@ L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Prima Petúnia
+O Hologramador
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
