@@ -11,6 +11,8 @@
 
 # Atualização 30/12/2026 (terceira verificação): readicionados os dois canais nacionais de notícias que faltavam na ordem TDA 25.2/25.3, ambos com stream verificado em ffmpeg (múltiplos testes) e primeiro frame conferido visualmente: C5N 25.2 (tvg-id C5N.ar com programação hoje no open-epg e iptv-epg; stream HLS http://neospaxy.top:8080/8931757852918979/919aa5d4030f/9989, frame com marca C5N.com; logo PNG atual https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/c5n-ar.png) e LN+ 25.3 (tvg-id LaNacion+.ar com programação hoje no open-epg; stream HLS https://primexclusive.day:443/1444576/5450985/13662, frame com marca LN+ e programação jornalística; logo oficial atual https://graph.facebook.com/lanacionmas/picture?type=large). 24/7 Canal de Noticias passou a usar o endpoint HLS do player oficial https://panel.host-live.com:443/hls/cn247tv/cn247tv.m3u8 (frame com marca 247 conferido). Canal 2 Mar del Plata teve o logo substituído pelo atual do site oficial https://www.canal2mdp.com.ar/logo.jpg (JPEG 700x622, conferido visualmente). Todos os 76 links, incluindo os novos e alterados, decodificaram vídeo em ffmpeg; todos os 76 logos (HTTPS, raster) foram baixados e validados; todos os tvg-id preenchidos existem em pelo menos uma das fontes EPG com programação em 30/12/2026; as quatro URLs EPG foram carregadas em Chromium headless com fetch/decompressão/XML válido, e a fonte anbustamante.github.io confirmou-se desatualizada (últimos programas em 21/12/2026), mantida conforme exigência.
 
+# Atualização 31/12/2026: todos os 76 links existentes foram retestados em ffmpeg e decodificaram vídeo (com os cabeçalhos #EXTVLCOPT/#EXTHTTP quando presentes); nenhum canal precisou ser removido por estar offline. Primeiros frames foram capturados e conferidos visualmente. Corrigida a entrada que estava rotulada como "El Once TV (Salta)" e usava logo do El Once (Paraná): o stream é da Telefe Salta (Canal 11), com marca Telefe Salta no ar; nome, tvg-name e logo foram corrigidos para Telefe Salta (Canal 11), mantendo o tvg-id real TelefeSalta.ar@SD (programação em 31/12/2026 no guia). Adicionados dois canais argentinos relevantes do mesmo estilo da lista, ambos com streams HLS verificados em ffmpeg em múltiplos testes, primeiro frame conferido visualmente com a marca correta, tvg-id real com programação em 31/12/2026 no open-epg/iptv-epg e logos oficiais PNG atuais: Film & Arts (tvg-id FilmAndArts.ar; stream oficial https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8; logo oficial https://fa-media.s3.amazonaws.com/downloads/set_web_logo_picture-/l5mbaxk7qo_fa-logo.png) e Cine Latino (tvg-id CineLatino.ar; stream oficial https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8; logo oficial https://cinelatino.com/wp-content/uploads/sites/2/2025/04/Logo_CL_dark.png). Os quatro links EPG HTTPS existentes no cabeçalho foram mantidos e testados em Chromium headless com fetch, descompressão gzip, XML válido e contagem de programas em 31/12/2026: guia (1748 programas hoje), open-epg (6154), iptv-epg (3926); anbustamante.github.io continua desatualizado (17–21/12/2026, 0 programas hoje) e foi preservado no cabeçalho. Todos os tvg-id preenchidos foram validados contra pelo menos uma fonte EPG com programação em 31/12/2026; todos os 78 logos (HTTPS, raster, sem vetoriais e sem imagens de compartilhamento) foram baixados e validados por HTTP/ffprobe e conferidos visualmente; não há #EXTINF sem link.
+
 # ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/encuentro-ar.png" group-title="ARGENTINA",Encuentro 22.1 - TDA 22.1
@@ -118,6 +120,12 @@ http://200.115.120.1:8000/play/ca091/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.ar" tvg-name="Cinecanal" tvg-logo="https://images.open-epg.com/16782277.png" group-title="ARGENTINA",Cinecanal
 http://138.121.15.230:9002/CINECANAL/index.m3u8
 
+#EXTINF:-1 tvg-id="FilmAndArts.ar" tvg-name="Film & Arts" tvg-logo="https://fa-media.s3.amazonaws.com/downloads/set_web_logo_picture-/l5mbaxk7qo_fa-logo.png" group-title="ARGENTINA",Film & Arts
+https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CineLatino.ar" tvg-name="Cine Latino" tvg-logo="https://cinelatino.com/wp-content/uploads/sites/2/2025/04/Logo_CL_dark.png" group-title="ARGENTINA",Cine Latino
+https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CanalOrbe21.ar" tvg-name="Orbe 21" tvg-logo="https://canalorbe21.com/wp-content/uploads/2024/08/Orbe21-ID-2024-logotipo-simbolo-positivo-e1725056726176.png" group-title="ARGENTINA",Orbe 21
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 
@@ -203,7 +211,7 @@ https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlis
 #EXTINF:-1 tvg-name="Canal 7 Salta" tvg-logo="https://graph.facebook.com/canal7salta.tv/picture?type=large" tvg-id="" group-title="ARGENTINA",Canal 7 Salta
 https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 
-#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="El Once TV (Salta)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elonce-ar.png" group-title="ARGENTINA",El Once TV (Salta)
+#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="Telefe Salta" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelefe_Salta_%25282018%2529.png%2F960px-Telefe_Salta_%25282018%2529.png&output=png&w=440" group-title="ARGENTINA",Telefe Salta (Canal 11)
 https://canal11saltatv.unpocodeawita.workers.dev
 
 #EXTINF:-1 tvg-name="Canal 7 Santiago del Estero" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" tvg-id="" group-title="ARGENTINA",Canal 7 Santiago del Estero
