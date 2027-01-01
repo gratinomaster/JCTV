@@ -1,32 +1,32 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 01/01/2027 05:27:03
+Data de extração: 01/01/2027 14:31:12
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 12
-A12
+2. Ao vivo
 
-Por Você
+Autoclassificação etária: 10
+A10
+
+Encontro Com Patrícia Poeta
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews
+GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Ao vivo
+4. Classificação etária: 12
+12
 
-Autoclassificação etária: 12
-A12
+Cine Hahaha
 
-Show Da Virada
-
-Pedro Sampaio
+Mallandro – O Errado Que Deu Certo
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Autoclassificação etária: livre
@@ -34,33 +34,33 @@ AL
 
 Sessão sportv
 
-1995: No Tempo Dos Bad Boys 1
+A Reinvenção Do Flamengo - Segurando a Onda - Ep. 2
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Copa Intercontinental Da FIFA 2026™
 
-Dallas Cowboys X Los Angeles Rams
+Palmeiras X Mamelodi Sundowns Fc (Afr) - Semifinal
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Flamengo X Fluminense
+Vasco X Corinthians
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 10
-A10
+8. Autoclassificação etária: livre
+AL
 
-Eliana
+Admirável Móvel Novo
 
-Dilsinho e Família
+Cabeça de Leão
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 14
-A14
+9. Classificação etária: 10
+10
 
-Deha - Entre O Bem E O Mal
+Escolha Do Público (Batalha De Novelas)
 
-Capítulo 22
+O Cravo E A Rosa
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
 10. Classificação etária: 10
@@ -68,7 +68,7 @@ Capítulo 22
 
 Malhação Id
 
-Temp. 17 - Ep. 197
+Temp. 17 - Ep. 198
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Autoclassificação etária: livre
@@ -76,7 +76,7 @@ AL
 
 D.P.A.- Detetives Do Prédio Azul
 
-Operação Plástico Não
+Patas de Barata
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
