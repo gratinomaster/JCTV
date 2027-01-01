@@ -1,6 +1,7 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz"
 # Elita 10 (bbb.txt: no ar desde 05/09/2026): sem sinal HLS público verificado em 01/01/2027; não incluído para não inventar link.
 # Gran Hermano Chile 3 (Chilevisión, nova estreia): canal principal e sinal oficial 24h da casa (Rudo) testados com FFmpeg em 01/01/2027.
+# Canal 13 e La Red (Chile, TV aberta): adicionados como 2 canais relevantes do mesmo estilo (entretenimento/reality), com EPG CL1 real e programação de hoje em 01/01/2027.
 # Gran Hermano Uruguai: o sinal 24/7 oficial do Canal 10 exige login/geo/paywall; o link de vod_cache usado antes era apenas um clipe VOD (com #EXT-X-ENDLIST), não um sinal 24/7, e foi removido.
 # Big Brother Suomi (Finlândia): em exibição em 01/01/2027 no EPG FI1 (MTV3, MTV Sub e MTV Ava); os sinais 24/7 do MTV Katsomo exigem login/assinatura e não foram incluídos. Canais lineares de TV aberta preservados.
 # Hero (404) e TVI Reality (reprises de Big Brother All Stars, temporada encerrada em 31/12/2026) foram removidos.
@@ -15,6 +16,12 @@ http://186.33.57.100:8000/play/a13e/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24h da casa) - Gran Hermano 3
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 (Chile, TV aberta) - entretenimento/reality
+http://186.33.57.100:8000/play/a1yh/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.La.Red.(Chile).cl" tvg-name="La Red" tvg-logo="https://www.lared.cl/wp-content/themes/lared2021/img/logo-bajada-verde.png?e=202210241111" group-title="REALITY",La Red (Chile, TV aberta) - entretenimento
+http://186.33.57.100:8000/play/a2sz/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano
 http://181.224.255.210:8001/play/a0q5

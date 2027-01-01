@@ -1,9 +1,10 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz" x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz" tvg-rec="28" catchup-days="28" catchup="shift"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" tvg-rec="28" catchup-days="28" catchup="shift"
 # Atualizado e validado com FFmpeg em 01/01/2027; canais offline removidos, links substitutos testados e IDs verificados no EPG de hoje.
 # UK Freeview TV: BBC One/Two/Four, ITV2/3/4, Channel 4/5, E4 e S4C usam links alternativos testados apos os antigos falharem; BBC Three usa o unico link testado.
 # UK Freeview Radio: endpoints BBC antigos (a.files.bbci.co.uk) retornavam 403/410; substituidos pelos fluxos HLS atuais testados.
-# Novos canais FTA relevantes: GB News HD e Al Jazeera English HD (Freeview, com programacao de hoje no EPG).
-# KBS World usa EPG PT1 (KBS.World.HD.pt) e parlamento NZ/India Today usam NZ1/IN4; Turquia usa TR1 quando existe ID compativel.
+# Canais FTA relevantes: GB News HD, Al Jazeera English HD, PBS America e True Crime UK (Freeview, com programacao de hoje no EPG).
+# KBS World removido: o link exibia promocao da Cinerama (nao KBS) e o unico alternativo publico testado estava inacessivel.
+# Parlamento NZ/India Today usam NZ1/IN4; Turquia usa TR1/AL1 conforme o ID real compativel com a programacao de hoje.
 #EXTINF:-1 tvg-id="BBCOneLondonHD.uk" tvg-name="BBC One London HD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="UK | Freeview TV",BBC One London HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
@@ -63,6 +64,12 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-80s-uk.png" group-title="UK | Freeview TV",Now 80s
 https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PBSAmerica.uk" tvg-name="PBS America" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/pbs-america-uk.png" group-title="UK | Freeview TV",PBS America
+http://185.19.191.2:8090/PBS/index.m3u8
+
+#EXTINF:-1 tvg-id="TrueCrime.uk" tvg-name="True Crime UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/true-crime-uk.png" group-title="UK | Freeview TV",True Crime UK
+https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8
 
 #EXTINF:-1 tvg-id="BBCR1.uk" tvg-name="BBC Radio 1" tvg-chno="700" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-1.png" group-title="UK | Freeview Radio",BBC Radio 1
 https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8
@@ -136,10 +143,10 @@ https://direct.sharp-stream.com/twruk.mp3
 #EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-name="Kanal D HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="Türkiye",Kanal D HD
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
-#EXTINF:-1 tvg-id="" tvg-name="Kanal 7 Avrupa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-avrupa-tr.png" group-title="Türkiye",Kanal 7 Avrupa
+#EXTINF:-1 tvg-id="Kanal.7.al" tvg-name="Kanal 7 Avrupa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-avrupa-tr.png" group-title="Türkiye",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Euro D" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/euro-d-tr.png" group-title="Türkiye",Euro D
+#EXTINF:-1 tvg-id="Euro.D.al" tvg-name="Euro D" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/euro-d-tr.png" group-title="Türkiye",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TGRT.HABER.tr" tvg-name="TGRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-haber-tr.png" group-title="Türkiye",TGRT Haber
@@ -147,9 +154,6 @@ https://canli.tgrthaber.com/tgrt.m3u8
 
 #EXTINF:-1 tvg-id="LA7.HD.it" tvg-name="LA7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/la7-it.png" group-title="Italy",LA7 HD
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
-
-#EXTINF:-1 tvg-id="KBS.World.HD.pt" tvg-name="KBS World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/kbs-world-int.png" group-title="South Korea",KBS World HD
-https://stream8.cinerama.uz/1448/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Parliament.TV.(NZ).nz" tvg-name="Parliament TV (NZ)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/new-zealand/parliament-tv-nz.png" group-title="New Zealand",Parliament TV (NZ)
 https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
