@@ -1,32 +1,32 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 01/01/2027 14:31:12
+Data de extração: 01/01/2027 21:35:39
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Ao vivo
+2. Autoclassificação etária: 14
+A14
 
-Autoclassificação etária: 10
-A10
+Vale a Pena Ver De Novo: A Dona do Pedaço
 
-Encontro Com Patrícia Poeta
+A Dona do Pedaço
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-GloboNews
+Jornal GloboNews Edição das 18h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Classificação etária: 12
-12
+4. Autoclassificação etária: 12
+A12
 
-Cine Hahaha
+O Dono Do Lar
 
-Mallandro – O Errado Que Deu Certo
+Entrando numa Fria
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
 5. Autoclassificação etária: livre
@@ -34,41 +34,39 @@ AL
 
 Sessão sportv
 
-A Reinvenção Do Flamengo - Segurando a Onda - Ep. 2
+Léo Batista, a voz marcante - Episódio
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Copa Intercontinental Da FIFA 2026™
+6. Superliga Masculina De Vôlei
 
-Palmeiras X Mamelodi Sundowns Fc (Afr) - Semifinal
+São José X Monte Carmelo
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Vasco X Corinthians
+Corinthians X Mirassol
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
 8. Autoclassificação etária: livre
 AL
 
-Admirável Móvel Novo
+Cozinha Prática Com Rita Lobo
 
-Cabeça de Leão
+Nhoque De Ricota Com Limão Siciliano E Tomilho Servido Com Saladinha Crua De Espinafre
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Classificação etária: 10
-10
+9. Autoclassificação etária: livre
+AL
 
-Escolha Do Público (Batalha De Novelas)
+Loucos Por Novelas
 
-O Cravo E A Rosa
+O Ship Perfeito
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: 10
-10
+10. Autoclassificação etária: livre
+AL
 
-Malhação Id
-
-Temp. 17 - Ep. 198
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Autoclassificação etária: livre
@@ -76,7 +74,7 @@ AL
 
 D.P.A.- Detetives Do Prédio Azul
 
-Patas de Barata
+O Chapéu Da Memória
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
