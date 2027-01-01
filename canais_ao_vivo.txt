@@ -1,69 +1,74 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 31/12/2026 21:12:56
+Data de extração: 01/01/2027 05:27:03
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Autoclassificação etária: 14
-A14
+2. Autoclassificação etária: 12
+A12
 
-Vale a Pena Ver De Novo: A Dona do Pedaço
-
-A Dona do Pedaço
+Por Você
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
 3. Ao vivo
 
-Jornal GloboNews Edição das 18h
+Jornal GloboNews
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
-4. Autoclassificação etária: 12
+4. Ao vivo
+
+Autoclassificação etária: 12
 A12
 
-Tvz Faz A Sua Festa
+Show Da Virada
 
-Miley - Bass Persuades
+Pedro Sampaio
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Ao vivo
+5. Autoclassificação etária: livre
+AL
 
-sportv News
+Sessão sportv
+
+1995: No Tempo Dos Bad Boys 1
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Giro Da Rodada
+6. Nfl
 
-Brasileirão 2026 - 38ª Rodada
+Dallas Cowboys X Los Angeles Rams
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Athletico-Pr X Bahia
+Flamengo X Fluminense
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: livre
-AL
+8. Autoclassificação etária: 10
+A10
 
-Cozinha Prática Com Rita Lobo
+Eliana
 
-Happy Hour a Dois
+Dilsinho e Família
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: livre
-AL
+9. Autoclassificação etária: 14
+A14
 
-As Crianças Que Amamos
+Deha - Entre O Bem E O Mal
 
-Deborah Secco
+Capítulo 22
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Autoclassificação etária: livre
-AL
+10. Classificação etária: 10
+10
 
-Malhação - 1998
+Malhação Id
+
+Temp. 17 - Ep. 197
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
 11. Autoclassificação etária: livre
@@ -71,7 +76,7 @@ AL
 
 D.P.A.- Detetives Do Prédio Azul
 
-Um doce Amargo
+Operação Plástico Não
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
