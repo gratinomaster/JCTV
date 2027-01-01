@@ -1,9 +1,15 @@
-#EXTM3U x-tvg-url="https://epg.one/epg.xml.gz"
+#EXTM3U url-tvg="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz" x-tvg-url="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz"
+# Atualizado e validado com FFmpeg em 01/01/2027.
+# KCTV: fontes ativas em 1080p (koryocdn e intchoson) e 576p (nknews MPD), com EPG real KCTV do Koryo Front e programação de hoje.
+# Mansudae TV: URL antiga /mansudae/index.m3u8 retornava 403; substituída por /mansudae/89132171/video.m3u8, testada em 1080p. Sem EPG compatível disponível, por isso tvg-id vazio.
+# Ryongnamsan TV: link antigo em IP 122.202.129.136:1935 recusava conexão e foi removido; preservada a fonte koryocdn com EPG Ryongnamsan de hoje.
+# KCS/Coreia Esportes: link antigo em IP 122.202.129.136:1935 recusava conexão e o logo i.imgur.com foi removido; preservado o canal de esportes em koryocdn com EPG SportsTV.
+# Adicionados Arirang TV (emissora pública internacional da Coreia do Sul) e EBS 1TV (TV aberta educativa da Coreia do Sul), ambos com EPG de hoje em epgshare KR1 e logos PNG oficiais.
 
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
 
-#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/kctv-logo.png",Korean Central Television (KCTV) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television (KCTV)" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (1080p) [Not 24/7]
 https://stream.intchoson.com/kctv/main_stream.m3u8
 
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
@@ -11,28 +17,17 @@ https://stream.intchoson.com/kctv/main_stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://streamer.nknews.org/tvdash/stream.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Mansudae TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/Mansudae_Television_logo.png/revision/latest?cb=20260924042654&format=original" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana) (1080p)
+https://live.koryocdn.org/mansudae/89132171/video.m3u8
 
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/ryongnamsan-logo.png",Ryongnamsan Television SD (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan Television (1080p) [Not 24/7]
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 
-#EXTINF:-1 tvg-id="SportsTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/sports-logo.png",Sports Television (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="SportsTV" tvg-name="Sports Television" tvg-logo="https://koryofront.org/sports-logo.png" group-title="🇰🇵 Coreia do Norte",Sports Television (Athletic TV) (1080p) [Not 24/7]
 https://live.koryocdn.org/sports/index.m3u8
 
-#EXTINF:-1 tvg-id="Mansudae" tvg-name="Mansudae TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mansudae_TV_logo.png" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana)
-https://live.koryocdn.org/mansudae/index.m3u8
+#EXTINF:-1 tvg-id="Arirang.Korea.kr" tvg-name="Arirang TV" tvg-logo="https://www.arirang.com/images/logo192.png" group-title="🇰🇷 Coreia do Sul",Arirang TV (Coreia do Sul, emissora pública internacional) (1080p)
+https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan TV" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan TV (Educação)
-http://122.202.129.136:1935/live/ch4/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-id="KCS" tvg-name="KCS" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="🇰🇵 Coreia do Norte",Coreia Esportes (KCS)
-http://122.202.129.136:1935/live/ch3/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS.kr" tvg-name="EBS 1TV" tvg-logo="https://m.ebs.co.kr/common/img/ebs_logo.png" group-title="🇰🇷 Coreia do Sul",EBS 1TV (Coreia do Sul, TV aberta educativa) (400p)
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
