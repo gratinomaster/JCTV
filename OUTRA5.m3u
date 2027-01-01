@@ -1,162 +1,38 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" tvg-rec="28" catchup-days="28" catchup="shift"
-# Atualizado e validado com FFmpeg em 01/01/2027; canais offline removidos, links substitutos testados e IDs verificados no EPG de hoje.
-# UK Freeview TV: BBC One/Two/Four, ITV2/3/4, Channel 4/5, E4 e S4C usam links alternativos testados apos os antigos falharem; BBC Three usa o unico link testado.
-# UK Freeview Radio: endpoints BBC antigos (a.files.bbci.co.uk) retornavam 403/410; substituidos pelos fluxos HLS atuais testados.
-# Canais FTA relevantes: GB News HD, Al Jazeera English HD, PBS America e True Crime UK (Freeview, com programacao de hoje no EPG).
-# KBS World removido: o link exibia promocao da Cinerama (nao KBS) e o unico alternativo publico testado estava inacessivel.
-# Parlamento NZ/India Today usam NZ1/IN4; Turquia usa TR1/AL1 conforme o ID real compativel com a programacao de hoje.
-#EXTINF:-1 tvg-id="BBCOneLondonHD.uk" tvg-name="BBC One London HD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="UK | Freeview TV",BBC One London HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTM3U x-tvg-url="https://epg.one/epg.xml.gz"
 
-#EXTINF:-1 tvg-id="BBCTwoHD.uk" tvg-name="BBC Two HD" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-two-uk.png" group-title="UK | Freeview TV",BBC Two HD
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
+https://live.koryocdn.org/kctv/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV1London.uk" tvg-name="ITV1 London HD" tvg-chno="3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png" group-title="UK | Freeview TV",ITV1 London HD
-http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/kctv-logo.png",Korean Central Television (KCTV) (1080p) [Not 24/7]
+https://stream.intchoson.com/kctv/main_stream.m3u8
 
-#EXTINF:-1 tvg-id="Channel4London.uk" tvg-name="Channel 4 London HD" tvg-chno="4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png" group-title="UK | Freeview TV",Channel 4 London HD
-http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
+#EXTVLCOPT:http-referrer=https://kcnawatch.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://streamer.nknews.org/tvdash/stream.mpd
 
-#EXTINF:-1 tvg-id="5.uk" tvg-name="Channel 5 HD" tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png" group-title="UK | Freeview TV",Channel 5 HD
-http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCThreeHD.uk" tvg-name="BBC Three HD" tvg-chno="7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-three-uk.png" group-title="UK | Freeview TV",BBC Three HD
-http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCFourHD.uk" tvg-name="BBC Four HD" tvg-chno="9" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK | Freeview TV",BBC Four HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ITV2.uk" tvg-name="ITV2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-uk.png" group-title="UK | Freeview TV",ITV2 HD
-http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-uk.png" group-title="UK | Freeview TV",ITV3 HD
-http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-uk.png" group-title="UK | Freeview TV",ITV4 HD
-http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
-#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png" group-title="UK | Freeview TV",E4
-http://85.237.89.70:9590/uk-s/E4/index.m3u8
 
-#EXTINF:-1 tvg-id="UAndDave.uk" tvg-name="U&Dave" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/TV/U%26Dave.png" group-title="UK | Freeview TV",U&Dave
-http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="S4C.uk" tvg-name="S4C" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/s4c-uk.png" group-title="UK | Freeview TV",S4C
-http://85.237.89.70:9590/uk-s/S4C/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News HD" tvg-chno="231" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png" group-title="UK | Freeview TV",BBC News HD
-https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/ryongnamsan-logo.png",Ryongnamsan Television SD (720p) [Not 24/7]
+https://live.koryocdn.org/ryongnamsan/index.m3u8
 
-#EXTINF:-1 tvg-id="SkyNews.uk" tvg-name="Sky News HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" group-title="UK | Freeview TV",Sky News HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sky_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/sports-logo.png",Sports Television (720p) [Not 24/7]
+https://live.koryocdn.org/sports/index.m3u8
 
-#EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gb-news-uk.png" group-title="UK | Freeview TV",GB News HD
-https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/GB_NEWS.m3u8
+#EXTINF:-1 tvg-id="Mansudae" tvg-name="Mansudae TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mansudae_TV_logo.png" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana)
+https://live.koryocdn.org/mansudae/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png" group-title="UK | Freeview TV",Al Jazeera English HD
-https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan TV" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan TV (Educação)
+http://122.202.129.136:1935/live/ch4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="France24English.fr" tvg-name="France 24 English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-24-fr.png" group-title="UK | Freeview TV",France 24 English HD
-https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World Japan HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="UK | Freeview TV",NHK World Japan HD
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-80s-uk.png" group-title="UK | Freeview TV",Now 80s
-https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PBSAmerica.uk" tvg-name="PBS America" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/pbs-america-uk.png" group-title="UK | Freeview TV",PBS America
-http://185.19.191.2:8090/PBS/index.m3u8
-
-#EXTINF:-1 tvg-id="TrueCrime.uk" tvg-name="True Crime UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/true-crime-uk.png" group-title="UK | Freeview TV",True Crime UK
-https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8
-
-#EXTINF:-1 tvg-id="BBCR1.uk" tvg-name="BBC Radio 1" tvg-chno="700" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-1.png" group-title="UK | Freeview Radio",BBC Radio 1
-https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR1X.uk" tvg-name="BBC Radio 1Xtra" tvg-chno="701" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-1Xtra.png" group-title="UK | Freeview Radio",BBC Radio 1Xtra
-https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR2.uk" tvg-name="BBC Radio 2" tvg-chno="702" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-2.png" group-title="UK | Freeview Radio",BBC Radio 2
-https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR3.uk" tvg-name="BBC Radio 3" tvg-chno="703" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-3.png" group-title="UK | Freeview Radio",BBC Radio 3
-https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR4FM.uk" tvg-name="BBC Radio 4 FM" tvg-chno="704" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-4.png" group-title="UK | Freeview Radio",BBC Radio 4 FM
-https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR5L.uk" tvg-name="BBC Radio 5 Live" tvg-chno="705" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-5-Live.png" group-title="UK | Freeview Radio",BBC Radio 5 Live
-https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR6M.uk" tvg-name="BBC Radio 6 Music" tvg-chno="707" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-6-Music.png" group-title="UK | Freeview Radio",BBC Radio 6 Music
-https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCR4EX.uk" tvg-name="BBC Radio 4 Extra" tvg-chno="708" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-4-Extra.png" group-title="UK | Freeview Radio",BBC Radio 4 Extra
-https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRAsianNetwork.uk" tvg-name="BBC Asian Network" tvg-chno="709" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Asian-Network.png" group-title="UK | Freeview Radio",BBC Asian Network
-https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCWorldService.uk" tvg-name="BBC World Service" tvg-chno="710" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-World-Service.png" group-title="UK | Freeview Radio",BBC World Service
-https://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRScotland.uk" tvg-name="BBC Radio Scotland" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-Scotland.png" group-title="UK | Freeview Radio",BBC Radio Scotland
-https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRWales.uk" tvg-name="BBC Radio Wales" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-Wales.png" group-title="UK | Freeview Radio",BBC Radio Wales
-https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRUlster.uk" tvg-name="BBC Radio Ulster" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-Ulster.png" group-title="UK | Freeview Radio",BBC Radio Ulster
-https://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRadioCymru.uk" tvg-name="BBC Radio Cymru" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-Cymru.png" group-title="UK | Freeview Radio",BBC Radio Cymru
-https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRadioCymru2.uk" tvg-name="BBC Radio Cymru 2" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-Cymru-2.png" group-title="UK | Freeview Radio",BBC Radio Cymru 2
-https://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRadioLondon.uk" tvg-name="BBC Radio London" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-London.png" group-title="UK | Freeview Radio",BBC Radio London
-https://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="BBCRadioGaidhael.uk" tvg-name="BBC Radio nan Gàidheal" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/BBC-Radio-nan-Gaidheal.png" group-title="UK | Freeview Radio",BBC Radio nan Gàidheal
-https://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8
-
-#EXTINF:-1 tvg-id="SmoothRadio.uk" tvg-name="Smooth Radio" tvg-chno="718" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/Smooth-Radio.png" group-title="UK | Freeview Radio",Smooth Radio
-https://media-ice.musicradio.com/SmoothUKMP3
-
-#EXTINF:-1 tvg-id="CapitalRadio.uk" tvg-name="Capital" tvg-chno="724" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/Capital.png" group-title="UK | Freeview Radio",Capital
-https://media-ice.musicradio.com/CapitalUKMP3
-
-#EXTINF:-1 tvg-id="HeartRadio.uk" tvg-name="Heart Radio" tvg-chno="728" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/Heart.png" group-title="UK | Freeview Radio",Heart Radio
-https://media-ice.musicradio.com/HeartUKMP3
-
-#EXTINF:-1 tvg-id="ClassicFM.uk" tvg-name="Classic FM" tvg-chno="731" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/Classic-FM.png" group-title="UK | Freeview Radio",Classic FM
-https://media-ice.musicradio.com/ClassicFMMP3
-
-#EXTINF:-1 tvg-id="LBCRadio.uk" tvg-name="LBC" tvg-chno="732" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/Radio/LBC.png" group-title="UK | Freeview Radio",LBC
-https://media-ice.musicradio.com/LBCUKMP3
-
-#EXTINF:-1 tvg-id="" tvg-name="Trans World Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0f/Trans_World_Radio_logo.png" group-title="UK | Radio",Trans World Radio
-https://direct.sharp-stream.com/twruk.mp3
-
-#EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-name="Kanal D HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="Türkiye",Kanal D HD
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-
-#EXTINF:-1 tvg-id="Kanal.7.al" tvg-name="Kanal 7 Avrupa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-avrupa-tr.png" group-title="Türkiye",Kanal 7 Avrupa
-https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Euro.D.al" tvg-name="Euro D" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/euro-d-tr.png" group-title="Türkiye",Euro D
-https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TGRT.HABER.tr" tvg-name="TGRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-haber-tr.png" group-title="Türkiye",TGRT Haber
-https://canli.tgrthaber.com/tgrt.m3u8
-
-#EXTINF:-1 tvg-id="LA7.HD.it" tvg-name="LA7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/la7-it.png" group-title="Italy",LA7 HD
-https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
-
-#EXTINF:-1 tvg-id="Parliament.TV.(NZ).nz" tvg-name="Parliament TV (NZ)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/new-zealand/parliament-tv-nz.png" group-title="New Zealand",Parliament TV (NZ)
-https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
-
-#EXTINF:-1 tvg-id="INDIA.TODAY.in" tvg-name="India Today" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-today-in.png" group-title="India",India Today
-https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/live_720p/chunks.m3u8
+#EXTINF:-1 tvg-id="KCS" tvg-name="KCS" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="🇰🇵 Coreia do Norte",Coreia Esportes (KCS)
+http://122.202.129.136:1935/live/ch3/playlist.m3u8
