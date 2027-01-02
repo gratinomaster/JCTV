@@ -1,10 +1,4 @@
 #EXTM3U url-tvg="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz" x-tvg-url="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz"
-# Atualizado e validado com FFmpeg em 01/01/2027.
-# KCTV: fontes ativas em 1080p (koryocdn e intchoson) e 576p (nknews MPD), com EPG real KCTV do Koryo Front e programação de hoje.
-# Mansudae TV: URL antiga /mansudae/index.m3u8 retornava 403; substituída por /mansudae/89132171/video.m3u8, testada em 1080p. Sem EPG compatível disponível, por isso tvg-id vazio.
-# Ryongnamsan TV: link antigo em IP 122.202.129.136:1935 recusava conexão e foi removido; preservada a fonte koryocdn com EPG Ryongnamsan de hoje.
-# KCS/Coreia Esportes: link antigo em IP 122.202.129.136:1935 recusava conexão e o logo i.imgur.com foi removido; preservado o canal de esportes em koryocdn com EPG SportsTV.
-# Adicionados Arirang TV (emissora pública internacional da Coreia do Sul) e EBS 1TV (TV aberta educativa da Coreia do Sul), ambos com EPG de hoje em epgshare KR1 e logos PNG oficiais.
 
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
