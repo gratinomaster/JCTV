@@ -233,9 +233,6 @@ https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-o
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="NEWS WORLD",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="NEWS WORLD",CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-
 #EXTINF:-1 tvg-id="HLN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" group-title="NEWS WORLD",HLN
 http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
 
