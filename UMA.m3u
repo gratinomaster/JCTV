@@ -1,16 +1,15 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz"
-# Elita 10 (TV Pink, Sérvia, no ar desde 05/09/2026): temporada atual, sem reprises de temporadas antigas; nenhum sinal HLS público verificável foi encontrado em 02/01/2027, então não foi incluído para não inventar link.
-# Gran Hermano Chile 3 (Chilevisión, nova estreia): canal principal e sinal oficial 24h da casa (Rudo, transmissão contínua sem #EXT-X-ENDLIST) preservados; o redirector 24h responde e entrega segmentos ao vivo, com timeouts intermitentes no FFmpeg em 02/01/2027.
+# Elita 10 (TV Pink, Sérvia, no ar desde 05/09/2026): temporada atual, sem reprises de temporadas antigas; nenhum sinal HLS público verificável foi encontrado em 02/01/2027 (o player Apollon/Pink exige login), então não foi incluído para não inventar link.
+# Gran Hermano Chile 3 (Chilevisión, nova estreia): canal principal (TV aberta 11.1) e sinal oficial 24h da casa (Rudo, transmissão contínua sem #EXT-X-ENDLIST) preservados; o redirector 24h responde e entrega segmentos .ts ao vivo, com timeouts intermitentes no FFmpeg em 02/01/2027.
 # EPG: todos os tvg-id preenchidos possuem programação de hoje (02/01/2027) nas fontes declaradas; o sinal 24h de Gran Hermano Chile fica com tvg-id vazio por não ter ID real compatível.
-# Canal 13 e La Red (Chile, TV aberta): adicionados como 2 canais relevantes do mesmo estilo (entretenimento/reality), com EPG CL1 real e programação de hoje em 01/01/2027.
+# Canais relevantes do mesmo estilo (reality/entretenimento), priorizando TV aberta: Canal 13 e La Red (Chile), ABC TV Sydney e ABC Entertains (Austrália), todos com EPG real e programação de hoje.
 # Gran Hermano Uruguai: o sinal 24/7 oficial do Canal 10 exige login/geo/paywall; o link de vod_cache usado antes era apenas um clipe VOD (com #EXT-X-ENDLIST), não um sinal 24/7, e foi removido.
-# Big Brother Suomi (Finlândia): em exibição em 01/01/2027 no EPG FI1 (MTV3, MTV Sub e MTV Ava); os sinais 24/7 do MTV Katsomo exigem login/assinatura e não foram incluídos. Canais lineares de TV aberta preservados.
+# Big Brother Suomi (Finlândia): em exibição em 02/01/2027 no EPG FI1 (MTV3, MTV Sub e MTV Ava); os sinais 24/7 do MTV Katsomo exigem login/assinatura e não foram incluídos. Canais lineares de TV aberta preservados.
 # Hero (404) e TVI Reality (reprises de Big Brother All Stars, temporada encerrada em 31/12/2026) foram removidos.
-# Telefe: link anterior recusava conexão; substituído por link alternativo testado com FFmpeg em 01/01/2027.
-# ABC TV e ABC Entertains (Austrália, TV aberta): adicionados como 2 canais relevantes de entretenimento, com EPG AU1 real e programação de hoje em 01/01/2027.
-# CNN Brasil e Band News (Brasil, notícias): adicionados com links HLS HTTPS testados com FFmpeg em 02/01/2027, EPG BR real com programação de hoje e logos PNG em CDN.
+# Telefe: link anterior recusava conexão; substituído por link alternativo testado com FFmpeg em 02/01/2027.
+# EPG: as fontes epg-lb.xml.gz e epg-cu.xml.gz retornam página HTML 404 atualmente; as URLs originais foram preservadas no cabeçalho.
 
-#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TV aberta TDT 4) - 1ª Companhia (entretenimento/reality, em exibição em 01/01/2027)
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TV aberta TDT 4) - 1ª Companhia (entretenimento/reality, temporada atual)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (nova estreia)
@@ -28,19 +27,19 @@ http://186.33.57.100:8000/play/a2sz/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano
 http://181.224.255.210:8001/play/a0q5
 
-#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-chno="3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta 3) - Big Brother Suomi (em exibição em 01/01/2027)
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-chno="3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv3-fi.png" group-title="REALITY",MTV3 (Finlândia, TV aberta 3) - Big Brother Suomi (em exibição em 02/01/2027)
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, TV aberta 4) - entretenimento/reality
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-chno="6" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta 6) - Big Brother Suomi (em exibição em 01/01/2027)
+#EXTINF:-1 tvg-id="MTV.Sub.fi" tvg-name="MTV Sub" tvg-chno="6" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-sub-fi.png" group-title="REALITY",MTV Sub (Finlândia, TV aberta 6) - Big Brother Suomi (em exibição em 02/01/2027)
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="Kutonen.fi" tvg-name="Kutonen" tvg-chno="10" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/kutonen-fi.png" group-title="REALITY",Kutonen (Finlândia, TV aberta 10) - entretenimento/reality
 https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
 
-#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-chno="13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta 13) - Big Brother Suomi (em exibição em 01/01/2027)
+#EXTINF:-1 tvg-id="MTV.Ava.fi" tvg-name="MTV Ava" tvg-chno="13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/nordic/finland/mtv-ava-fi.png" group-title="REALITY",MTV Ava (Finlândia, TV aberta 13) - Big Brother Suomi (em exibição em 02/01/2027)
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="ABCSydney.au" tvg-name="ABC TV Sydney" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/abc-au.png" group-title="REALITY",ABC TV Sydney (Austrália, TV aberta, sinal Sydney) - entretenimento/geral

@@ -1,11 +1,12 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz"
-# ARABIC — canais de notícias árabes; atualizado em 04/12/2026.
+# ARABIC — canais de notícias árabes; atualizado em 02/01/2027.
 # Al Hadath (notícias 24h do grupo Al Arabiya) e Al Ekhbariya (notícias FTA da Arábia Saudita) foram adicionados após teste com FFmpeg; os dois decodificam vídeo e conferem com as emissoras.
-# EPG preservado: AE1 e IL1. Os IDs Al.Jazeera.HD.ae, Al.Arabiya.HD.ae, Al.Hadath.ae, Sky.News.Arabia.HD.ae, Saudi.Al.Ekhbariya.HD.ae, BBC.Arabic.ae e France.24.Arabic.ae têm programação em 04/12/2026 no AE1.
-# Ordem: notícias pan-arabes e internacionais, com os canais FTA agrupados por relevância; os novos canais usam os números 415 e 425 para não deslocar os existentes.
-# Logos em PNG raster servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://www.aljazeera.net/live ; https://www.alhadath.net/ ; https://www.alarabiya.net/ ; https://www.skynewsarabia.com/live ; https://www.alekhbariya.net/ ; https://www.bbc.com/arabic ; https://www.france24.com/ar/
-# Em 28/12/2026: os 7 canais existentes foram revalidados em FFprobe/FFmpeg (vídeo+áudio) com grade de 28/12/2026 no AE1 e logos PNG raster HTTP 200. Adicionados 2 canais de notícias árabes FTA relevantes, com streams oficiais/HTTPS verificados (1080p, vídeo+áudio), IDs reais com grade de 28/12/2026 no AE1 e logos PNG raster do tv-logos (HTTP 200): TRT Arabi (tvg-id TRT.Arabiya.ae, n.º 445) e CNBC Arabia (tvg-id CNBC.Arabiya.ae, n.º 450). Fontes EPG AE1 e IL1 preservadas.
+# EPG preservado: AE1 e IL1. Todos os tvg-id preenchidos têm programação em 02/01/2027 no AE1.
+# Ordem: notícias pan-arabes e internacionais, agrupadas por relevância; canais adicionados usam novos números para não deslocar os existentes.
+# Logos em PNG raster servidos por HTTPS; sem vetores e sem i.imgur.com.
+# Fontes: https://www.aljazeera.net/live ; https://www.alhadath.net/ ; https://www.alarabiya.net/ ; https://www.skynewsarabia.com/live ; https://www.alekhbariya.net/ ; https://www.bbc.com/arabic ; https://www.france24.com/ar/ ; https://tv-trtarabi.medya.trt.com.tr/ ; https://www.cnbcarabia.com/ ; https://asharq.com/ ; https://www.dw.com/ar/
+# Em 28/12/2026: os 7 canais existentes foram revalidados em FFprobe/FFmpeg (vídeo+áudio) com grade de 28/12/2026 no AE1 e logos PNG raster HTTP 200. Adicionados TRT Arabi (tvg-id TRT.Arabiya.ae, n.º 445) e CNBC Arabia (tvg-id CNBC.Arabiya.ae, n.º 450).
+# Em 02/01/2027: os 9 canais existentes foram revalidados com FFmpeg e grade de hoje no AE1; o logo do Al Ekhbariya foi trocado por PNG HTTPS acessível (o host antigo está com certificado expirado). Adicionados Asharq News (tvg-id Asharq.News.HD.ae, n.º 455) e DW Arabic (tvg-id DW.Arabia.HD.ae, n.º 460), com streams HTTPS testados em FFmpeg, EPG real com programação de hoje no AE1 e logos PNG raster HTTP 200. Fontes EPG AE1 e IL1 preservadas.
 
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="400" tvg-id="Al.Jazeera.HD.ae" tvg-name="Al Jazeera Arabic" tvg-logo="https://www.aljazeera.net/images/logo_aja.png",Al Jazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
@@ -19,7 +20,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a2
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="420" tvg-id="Sky.News.Arabia.HD.ae" tvg-name="Sky News Arabia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/sky-news-arabia-mea.png",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 
-#EXTINF:-1 group-title="NEWS WORLD" tvg-chno="425" tvg-id="Saudi.Al.Ekhbariya.HD.ae" tvg-name="Al Ekhbariya" tvg-logo="https://www.alekhbariya.net/assets/images/300x200_logo.png",Al Ekhbariya
+#EXTINF:-1 group-title="NEWS WORLD" tvg-chno="425" tvg-id="Saudi.Al.Ekhbariya.HD.ae" tvg-name="Al Ekhbariya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/%D8%A7%D9%84%D9%82%D9%86%D8%A7.png",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="430" tvg-id="BBC.Arabic.ae" tvg-name="BBC Arabic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/bbc-arabic-int.png",BBC Arabic
@@ -33,3 +34,9 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="450" tvg-id="CNBC.Arabiya.ae" tvg-name="CNBC Arabia" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/cnbc-arabiya-mea.png",CNBC Arabia
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
+
+#EXTINF:-1 group-title="NEWS WORLD" tvg-chno="455" tvg-id="Asharq.News.HD.ae" tvg-name="Asharq News" tvg-logo="https://asharq.com/assets/asharq-logo.png",Asharq News
+https://live-news.asharq.com/asharq.m3u8
+
+#EXTINF:-1 group-title="NEWS WORLD" tvg-chno="460" tvg-id="DW.Arabia.HD.ae" tvg-name="DW Arabic" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/dw-int.png",DW Arabic
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
