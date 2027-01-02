@@ -9,25 +9,3 @@
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
 
-#EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television (KCTV)" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (1080p) [Not 24/7]
-https://stream.intchoson.com/kctv/main_stream.m3u8
-
-#EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
-#EXTVLCOPT:http-referrer=https://kcnawatch.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://streamer.nknews.org/tvdash/stream.mpd
-
-#EXTINF:-1 tvg-id="" tvg-name="Mansudae TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/Mansudae_Television_logo.png/revision/latest?cb=20260924042654&format=original" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana) (1080p)
-https://live.koryocdn.org/mansudae/89132171/video.m3u8
-
-#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan Television (1080p) [Not 24/7]
-https://live.koryocdn.org/ryongnamsan/index.m3u8
-
-#EXTINF:-1 tvg-id="SportsTV" tvg-name="Sports Television" tvg-logo="https://koryofront.org/sports-logo.png" group-title="🇰🇵 Coreia do Norte",Sports Television (Athletic TV) (1080p) [Not 24/7]
-https://live.koryocdn.org/sports/index.m3u8
-
-#EXTINF:-1 tvg-id="Arirang.Korea.kr" tvg-name="Arirang TV" tvg-logo="https://www.arirang.com/images/logo192.png" group-title="🇰🇷 Coreia do Sul",Arirang TV (Coreia do Sul, emissora pública internacional) (1080p)
-https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EBS.kr" tvg-name="EBS 1TV" tvg-logo="https://m.ebs.co.kr/common/img/ebs_logo.png" group-title="🇰🇷 Coreia do Sul",EBS 1TV (Coreia do Sul, TV aberta educativa) (400p)
-https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
