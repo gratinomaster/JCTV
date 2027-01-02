@@ -1,5 +1,13 @@
 #EXTM3U url-tvg="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz" x-tvg-url="https://epg.one/epg.xml.gz,https://koryofront.org/api/epg,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz"
+# KCTV (Coreia do Norte, TV estatal) preservada: HLS HTTPS testado com FFmpeg em 02/01/2027 (1080p) e EPG KORYO com programação de hoje.
+# Ryongnamsan TV e Sports TV (Coreia do Norte, TV estatal aberta): adicionadas como 2 canais relevantes do mesmo estilo, com HLS HTTPS testados com FFmpeg em 02/01/2027 (1080p), logos PNG e tvg-ids reais com entradas de hoje no EPG KORYO.
 
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
+
+#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan Television (Coreia do Norte, TV estatal/educativa) (1080p)
+https://live.koryocdn.org/ryongnamsan/index.m3u8
+
+#EXTINF:-1 tvg-id="SportsTV" tvg-name="Sports Television" tvg-logo="https://koryofront.org/sports-logo.png" group-title="🇰🇵 Coreia do Norte",Sports Television (Coreia do Norte, TV estatal esportiva) (1080p)
+https://live.koryocdn.org/sports/index.m3u8
 
