@@ -1,70 +1,75 @@
 ================================================================================
 CANAIS AO VIVO - GLOBOPLAY
 ================================================================================
-Data de extração: 02/01/2027 04:55:01
+Data de extração: 02/01/2027 13:02:37
 Total de canais: 13
 ================================================================================
 
 1. Associar operadora
    URL: https://alf.globo.com/6828?url=https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-2. Lá Na Minha Terra
+2. Autoclassificação etária: livre
+AL
+
+É de Casa
    URL: https://globoplay.globo.com/tv-globo/ao-vivo/7832875/
 
-3. GloboNews Em Pauta
+3. Ao vivo
+
+Jornal GloboNews - Edição das 10h
    URL: https://globoplay.globo.com/globonews/ao-vivo/6461772/
 
 4. Autoclassificação etária: 12
 A12
 
-Os Suburbanos
+Vila, A
 
-Tande
+Choco Rique
    URL: https://globoplay.globo.com/multishow/ao-vivo/9479865/
 
-5. Campeonato Brasileiro De Futebol
+5. Sessão sportv
 
-Atlético-MG X Vasco
+Cruzeiro X Palmeiras
    URL: https://globoplay.globo.com/sportv/ao-vivo/9045469/
 
-6. Nfl
+6. Copa Intercontinental Da FIFA 2026™
 
-New York Giants X Seattle Seahawks
+Palmeiras X Mamelodi Sundowns Fc (Afr) - Semifinal
    URL: https://globoplay.globo.com/ge-tv/ao-vivo/14782312/
 
 7. Campeonato Brasileiro de Futebol
 
-Flamengo X Athletico-PR
+Santos X Grêmio
    URL: https://globoplay.globo.com/premiere/ao-vivo/9553134/
 
-8. Autoclassificação etária: 12
-A12
+8. Classificação etária: 14
+14
 
-Assim Como A Gente
+Que História É Essa, Porchat?
 
-Vera Fischer e Paolla Oliveira
+Especial de Ano Novo
    URL: https://globoplay.globo.com/gnt/ao-vivo/9311314/
 
-9. Autoclassificação etária: 10
-A10
+9. Autoclassificação etária: 14
+A14
 
-Final Feliz
+Maria Mercedes
+
+Capítulo 65
    URL: https://globoplay.globo.com/globoplay-novelas/ao-vivo/8904966/
 
-10. Classificação etária: livre
-L
+10. Autoclassificação etária: livre
+AL
 
-Malhação - Múltipla Escolha
-
-Temp. - Ep. 2670
+Malhação - 1998
    URL: https://globoplay.globo.com/malhacao-fast/ao-vivo/14849876/
 
-11. Autoclassificação etária: livre
-AL
+11. Classificação etária: livre
+L
 
 D.P.A.- Detetives Do Prédio Azul
 
-Roupas Roubadas
+Vorki Star
    URL: https://globoplay.globo.com/dpa-fast/ao-vivo/14849855/
 
 12. Sinal gratuito
