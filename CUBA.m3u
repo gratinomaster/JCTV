@@ -1,10 +1,4 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"
-# Canais de Cuba revalidados em 01/01/2027 com testes FFmpeg; EPG original PT1 preservado e ES1 adicionado com vírgula para IDs reais com programação de hoje (Cubavisión.Internacional.es, teleSUR.es, Canal.24.horas.es e Canal.Sur.Andalucía.es).
-# 3 sinais oficiais Teveo de emissoras cubanas preservados (Cubavisión, Canal Caribe e Cubavisión Internacional), além de 2 informativos internacionais de origem cubana (Prensa Latina TV e Radio y Televisión Martí), teleSUR, teleSUR English e RT en Español.
-# 2 canais relevantes do mesmo estilo adicionados, priorizando TV aberta: Canal 24 Horas e Canal Sur Andalucía (Espanha, TV aberta, informação/geral), com EPG ES1 real e programação de hoje.
-# Multivisión, Tele Rebelde, Canal Educativo, Canal Clave e Canal Habana constam no catálogo Teveo, mas os HLS oficiais retornaram 403/geobloqueio fora de Cuba em 01/01/2027; os mirrors Picta (tv.picta.cu) também retornam 403; não foram incluídos para não deixar entradas mortas. O EPGFULL.xml.gz contém PrensaLatinaTV.cu sem programas, então não foi usado como EPG ativo.
-# Os demais canais ficam com tvg-id vazio por falta de EPG real compatível com programação de hoje; nenhum ID foi inventado.
-# Fontes: https://teveo.cu/live/video/G9bkUAyaJDwyJh5S ; https://teveo.cu/live/video/d8wmFxA7rPfyctms ; https://teveo.cu/live/video/AKDdWvMTYzfsfnNJ ; https://eu1.servers10.com:8081/8192/index.m3u8 ; https://www.martinoticias.com/ ; https://www.telesurtv.net/ ; https://actualidad.rt.com/ ; https://www.tvcubana.icrt.cu/ ; https://epgshare01.online/
 
 #EXTINF:-1 tvg-id="" tvg-name="Cubavisión" tvg-logo="https://www.tvcubana.icrt.cu/images/canales/cv.jpg" group-title="CUBA",Cubavisión (Cuba, TV aberta) - sinal oficial Teveo
 #EXTVLCOPT:http-referrer=https://teveo.cu/
@@ -26,18 +20,3 @@ https://eu1.servers10.com:8081/8192/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Radio y Televisión Martí" tvg-logo="https://www.martinoticias.com/Content/responsive/OCB/es-CU/img/logo-print_color.png?cb=244" group-title="CUBA",Radio y Televisión Martí (Cuba, canal informativo internacional)
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
-
-#EXTINF:-1 tvg-id="teleSUR.es" tvg-name="teleSUR" tvg-logo="https://ikona.telesurtv.net/content/uploads/2024/05/cropped-Logo_56x32_xTelesurx-04-300x300-1.png" group-title="CUBA",teleSUR (América Latina, sinal em espanhol) - emissora com participação cubana, transmitida em Cuba
-https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="teleSUR English" tvg-logo="https://ikona.telesurtv.net/content/uploads/2024/05/cropped-Logo_56x32_xTelesurx-04-300x300-1.png" group-title="CUBA",teleSUR English (América Latina, sinal internacional em inglês)
-https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="RT en Español" tvg-logo="https://actualidad-rt.com/static/img/logo112x112.png" group-title="CUBA",RT en Español (Rússia, canal informativo em espanhol)
-https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Canal.24.horas.es" tvg-name="Canal 24 Horas" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/24h-es.png" group-title="CUBA",Canal 24 Horas (Espanha, TV aberta, canal informativo 24h do grupo RTVE)
-https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Sur.Andalucía.es" tvg-name="Canal Sur Andalucía" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/canal-sur-andalucia-es.png" group-title="CUBA",Canal Sur Andalucía (Espanha, TV aberta, emissora pública regional andaluza)
-https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
