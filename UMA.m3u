@@ -1,16 +1,26 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz"
-# Elita 10 (TV Pink, Sérvia, no ar desde 05/09/2026): temporada atual, sem reprises de temporadas antigas; nenhum sinal HLS público verificável foi encontrado em 02/01/2027 (o player Apollon/Pink exige login), então não foi incluído para não inventar link.
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://iptv-epg.org/files/epg-cl.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://iptv-epg.org/files/epg-ar.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://iptv-epg.org/files/epg-br.xml.gz,https://iptv-epg.org/files/epg-lb.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz,https://iptv-epg.org/files/epg-cu.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz"
+# Elita 10 (TV Pink, Sérvia, no ar desde 05/09/2026): temporada atual, sem reprises de temporadas antigas; o sinal 24h e o player oficial ficam no Apollon (apollon.ott.solutions), que exige conta/login e assinatura; nenhum sinal HLS público verificável foi encontrado em 02/01/2027, então não foi incluído para não inventar link.
 # Gran Hermano Chile 3 (Chilevisión, nova estreia): canal principal (TV aberta 11.1) e sinal oficial 24h da casa (Rudo, transmissão contínua sem #EXT-X-ENDLIST) preservados; o redirector 24h responde e entrega segmentos .ts ao vivo, com timeouts intermitentes no FFmpeg em 02/01/2027.
 # EPG: todos os tvg-id preenchidos possuem programação de hoje (02/01/2027) nas fontes declaradas; o sinal 24h de Gran Hermano Chile fica com tvg-id vazio por não ter ID real compatível.
-# Canais relevantes do mesmo estilo (reality/entretenimento), priorizando TV aberta: Canal 13 e La Red (Chile), ABC TV Sydney e ABC Entertains (Austrália), todos com EPG real e programação de hoje.
+# Canais relevantes do mesmo estilo (reality/entretenimento), priorizando TV aberta: além de Canal 13, La Red, ABC TV Sydney e ABC Entertains, foram adicionados Mega (Chile, TDT 9.1) e TVN (Chile, TDT 7.1), todos com EPG real e programação de hoje.
 # Gran Hermano Uruguai: o sinal 24/7 oficial do Canal 10 exige login/geo/paywall; o link de vod_cache usado antes era apenas um clipe VOD (com #EXT-X-ENDLIST), não um sinal 24/7, e foi removido.
 # Big Brother Suomi (Finlândia): em exibição em 02/01/2027 no EPG FI1 (MTV3, MTV Sub e MTV Ava); os sinais 24/7 do MTV Katsomo exigem login/assinatura e não foram incluídos. Canais lineares de TV aberta preservados.
 # Hero (404) e TVI Reality (reprises de Big Brother All Stars, temporada encerrada em 31/12/2026) foram removidos.
 # Telefe: link anterior recusava conexão; substituído por link alternativo testado com FFmpeg em 02/01/2027.
 # EPG: as fontes epg-lb.xml.gz e epg-cu.xml.gz retornam página HTML 404 atualmente; as URLs originais foram preservadas no cabeçalho.
+# Em 02/01/2027: todos os canais foram revalidados com FFmpeg; os canais do Chile seguem o line-up do TDT (4.1 La Red, 7.1 TVN, 9.1 Mega, 11.1 Chilevisión, 13.1 Canal 13); Mega e TVN usam HLS HTTPS, EPG real com programação de hoje em epg-cl e logos PNG HTTPS.
 
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TV aberta TDT 4) - 1ª Companhia (entretenimento/reality, temporada atual)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+
+#EXTINF:-1 tvg-id="Canal.La.Red.(Chile).cl" tvg-name="La Red" tvg-chno="4.1" tvg-logo="https://www.lared.cl/wp-content/themes/lared2021/img/logo-bajada-verde.png?e=202210241111" group-title="REALITY",La Red (Chile, TV aberta 4.1) - entretenimento
+http://186.33.57.100:8000/play/a2sz/index.m3u8
+
+#EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN" tvg-chno="7.1" tvg-logo="https://iptv-epg.org/images/BVk8UwTw-9CrhRNDYZ3Ljyj3YB_fOMhcxZPI0yvNzN5zv9dQu7boKQ6zII0kxacl3PTAxLK7ffPHNKsi-vnyoL-mAYLNeCihbobB" group-title="REALITY",TVN (Chile, TV aberta 7.1) - entretenimento/geral
+https://iptv.bitred.cl/tvn/index.m3u8
+
+#EXTINF:-1 tvg-id="Mega.cl" tvg-name="Mega" tvg-chno="9.1" tvg-logo="https://static-mega.cdn.mdstrm.com/_common/images/logo-mega-.png" group-title="REALITY",Mega (Chile, TV aberta 9.1) - entretenimento
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - Gran Hermano 3 (nova estreia)
 http://186.33.57.100:8000/play/a13e/index.m3u8
@@ -18,11 +28,8 @@ http://186.33.57.100:8000/play/a13e/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Chile 24h" tvg-logo="https://assets.rudo.video/assets/chv/live/logoApi_fa3805b73f0bf2a68529f1a323c2fd271797378175.png" group-title="REALITY",Gran Hermano Chile 24h (Chilevisión/Rudo, sinal oficial 24h da casa) - Gran Hermano 3
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 (Chile, TV aberta) - entretenimento/reality
+#EXTINF:-1 tvg-id="Canal.13.de.Chile.cl" tvg-name="Canal 13" tvg-chno="13.1" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/chile/canal13-cl.png" group-title="REALITY",Canal 13 (Chile, TV aberta 13.1) - entretenimento/reality
 http://186.33.57.100:8000/play/a1yh/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.La.Red.(Chile).cl" tvg-name="La Red" tvg-logo="https://www.lared.cl/wp-content/themes/lared2021/img/logo-bajada-verde.png?e=202210241111" group-title="REALITY",La Red (Chile, TV aberta) - entretenimento
-http://186.33.57.100:8000/play/a2sz/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/argentina/telefe-ar.png" group-title="REALITY",Telefe (Argentina, TV aberta) - emissora do Gran Hermano
 http://181.224.255.210:8001/play/a0q5
@@ -47,5 +54,3 @@ https://c.mjh.nz/abc-nsw.m3u8
 
 #EXTINF:-1 tvg-id="ABCEntertainsSydney.au" tvg-name="ABC Entertains" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/abc-entertains-au.png" group-title="REALITY",ABC Entertains (Austrália, TV aberta) - entretenimento
 https://c.mjh.nz/abc-me.m3u8
-
-
