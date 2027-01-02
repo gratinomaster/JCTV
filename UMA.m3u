@@ -49,8 +49,4 @@ https://c.mjh.nz/abc-nsw.m3u8
 #EXTINF:-1 tvg-id="ABCEntertainsSydney.au" tvg-name="ABC Entertains" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/abc-entertains-au.png" group-title="REALITY",ABC Entertains (Austrália, TV aberta) - entretenimento
 https://c.mjh.nz/abc-me.m3u8
 
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/brazil/cnn-brasil-br.png" group-title="NOTÍCIAS",CNN Brasil (Brasil, notícias 24h)
-https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="Band News" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/brazil/band-news-br.png" group-title="NOTÍCIAS",Band News (Brasil, notícias 24h)
-https://cdn-6.nxplay.com.br/BAND_NEWS/index.m3u8
